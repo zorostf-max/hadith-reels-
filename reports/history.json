@@ -42,5 +42,27 @@
       "note": "vidIQ out of credits"
     },
     "telegram_message_id": 529
+  },
+  {
+    "date": "2026-11-29",
+    "period": "2026-11-23/2026-11-29",
+    "instagram": {
+      "followers": null,
+      "views": 1693,
+      "reels": 7,
+      "avg_skip_rate_pct": 60.1
+    },
+    "youtube": {
+      "subscribers": null,
+      "views": 1513,
+      "videos": 5
+    },
+    "tiktok": {
+      "followers": null,
+      "total_likes": null,
+      "views": null,
+      "note": "vidIQ out of credits"
+    },
+    "telegram_message_id": 612
   }
 ]
