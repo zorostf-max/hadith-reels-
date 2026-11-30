@@ -37,7 +37,11 @@
     "notes": [
       "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen."
     ],
-    "preview_message_ids": [],
+    "preview_message_ids": [
+      615,
+      616,
+      617
+    ],
     "messages": []
   },
   "rejected_notes": {},
@@ -81,10 +85,14 @@
       "script_message_ids": [
         585
       ],
-      "preview_message_ids": [],
+      "preview_message_ids": [
+        618,
+        619
+      ],
       "notes": [
         "2026-11-26: S1 wrote ep05 (وفاة آمنة بالأبواء وكفالة عبد المطلب) from الرحيق المختوم «إلى أمّه الحنون» + «إلى جدّه العطوف» (Ibn Hisham's mat report as quoted there); closing line → Thursday + follow line. Script queued to owner. Sent: msg 585.",
-        "2026-11-30 S2: owner approved the script (msg 589 'Ok', reply to 585). 3 new images (abwa, kaaba_mat, mecca_dusk; gpt-image-2.5-sunburst, 1 take each; checked: no people/faces/text). 19 clips eleven_v4, 1 take each; s01b/s06b («عُمَر») and s03 («أُمّ أَيْمَن») had bracket directions — s01b/s06b trimmed (s03's bracket was not voiced). check_vowel: أُمّ = u; عُمَر unclear/a-like (pharyngeal ع), a once-only regeneration was blocked, owner asked to listen. Rendered 150.2 s, 12.9 MB."
+        "2026-11-30 S2: owner approved the script (msg 589 'Ok', reply to 585). 3 new images (abwa, kaaba_mat, mecca_dusk; gpt-image-2.5-sunburst, 1 take each; checked: no people/faces/text). 19 clips eleven_v4, 1 take each; s01b/s06b («عُمَر») and s03 («أُمّ أَيْمَن») had bracket directions — s01b/s06b trimmed (s03's bracket was not voiced). check_vowel: أُمّ = u; عُمَر unclear/a-like (pharyngeal ع), a once-only regeneration was blocked, owner asked to listen. Rendered 150.2 s, 12.9 MB.",
+        "2026-11-30 S2: preview sent (video msg 618, approval msg 619). Hadith batch previews are msgs 615-617 just before — a reply_to 619/618 is for the seerah, a reply_to 617 (or 615/616) for the batch."
       ],
       "messages": [
         {
@@ -93,7 +101,8 @@
           "text": "Ok",
           "reply_to_message_id": 585
         }
-      ]
+      ],
+      "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
     },
     "compilation_overrides": {
       "2026-11-22": [
