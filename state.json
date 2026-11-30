@@ -1,5 +1,5 @@
 {
-  "next_hadith": 23,
+  "next_hadith": 25,
   "published": [
     1,
     2,
@@ -25,103 +25,20 @@
     22
   ],
   "pending_batch": {
-    "publish_date": "2026-11-30",
+    "publish_date": "2026-12-02",
     "hadiths": [
-      21,
-      22
+      23,
+      24
     ],
-    "status": "done",
-    "approved": [
-      21,
-      22
-    ],
+    "status": "awaiting",
+    "approved": [],
     "rejected": [],
-    "scheduled": {
-      "21": {
-        "slot": "2026-11-30T10:00:00+03:00",
-        "theme": "morning",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 447243242,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=417009742860009532"
-          },
-          "tiktok": {
-            "id": 447243388,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-9176711414261592742"
-          },
-          "threads": {
-            "id": 447243395,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-6224258658111634321"
-          },
-          "fb_story": {
-            "id": 447243402,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8388625335823319393"
-          }
-        },
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=417009742860009532",
-        "youtube_title": "ما الشيء الذي يكرهه المؤمن كما يكره أن يُلقى في النار؟ | الحديث 21 من صحيح البخاري",
-        "first_comment": true,
-        "telegram_jobs": [
-          "20261130T062938-000-channel-bukhari-021.json",
-          "20261130T062938-001-channel-bukhari-021-text.json"
-        ]
-      },
-      "22": {
-        "slot": "2026-11-30T18:00:00+03:00",
-        "theme": "night",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 447243664,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3489137296295282726"
-          },
-          "tiktok": {
-            "id": 447243673,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7573289908905817000"
-          },
-          "threads": {
-            "id": 447243682,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4438471390675681452"
-          },
-          "fb_story": {
-            "id": 447243690,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=5825357591406462010"
-          }
-        },
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3489137296295282726",
-        "youtube_title": "من الذين يُخرجهم الله من النار بعدما اسودّوا؟ | الحديث 22 من صحيح البخاري",
-        "first_comment": true,
-        "telegram_jobs": [
-          "20261130T062938-002-channel-bukhari-022.json",
-          "20261130T062938-003-channel-bukhari-022-text.json"
-        ]
-      }
-    },
-    "video_commit": "f90742a045fd1dc31d6161cab0ad4ee9cf9d912b",
+    "scheduled": {},
     "notes": [
-      "2026-11-27 A: no Ibn Uthaymeen sharh found for h21/h22 (his alathar.net Bukhari lessons go 03a h20 -> h25), used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02). Texts verified vs binbaz.org.sa + hadithprophet.com. h21 54.8 s, h22 53.6 s (pauses tightened; h22 pt0 audio cut after «إلا الكافر», full point on screen + caption; matn abridged in video, full in caption).",
-      "2026-11-30 B: owner replied «Ok» to msg 603 (06:08Z) → both approved. h21 10:00 morning, h22 18:00 night: IG Reel+YT Short+FB Reel (first comment) + TikTok + Threads + FB Story, all accepted by Metricool; channel jobs queued."
+      "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen."
     ],
-    "preview_message_ids": [
-      601,
-      602,
-      603
-    ],
-    "messages": [
-      {
-        "message_id": 607,
-        "date_utc": "2026-11-27T17:19:21Z",
-        "text": "Ok",
-        "reply_to_message_id": null,
-        "note": "not a reply to the batch; likely for the story script v2 (604-606)"
-      },
-      {
-        "message_id": 613,
-        "date_utc": "2026-11-30T06:08:17Z",
-        "text": "Ok",
-        "reply_to_message_id": 603,
-        "note": "reply to batch message 603 = approve all (used)"
-      }
-    ]
+    "preview_message_ids": [],
+    "messages": []
   },
   "rejected_notes": {},
   "telegram_chat_id": "6875821347",
@@ -160,15 +77,23 @@
     "pending": {
       "episode": 5,
       "publish_date": "2026-12-01",
-      "status": "script_sent",
+      "status": "video_sent",
       "script_message_ids": [
         585
       ],
       "preview_message_ids": [],
       "notes": [
-        "2026-11-26: S1 wrote ep05 (وفاة آمنة بالأبواء وكفالة عبد المطلب) from الرحيق المختوم «إلى أمّه الحنون» + «إلى جدّه العطوف» (Ibn Hisham's mat report as quoted there); closing line → Thursday + follow line. Script queued to owner. Sent: msg 585."
+        "2026-11-26: S1 wrote ep05 (وفاة آمنة بالأبواء وكفالة عبد المطلب) from الرحيق المختوم «إلى أمّه الحنون» + «إلى جدّه العطوف» (Ibn Hisham's mat report as quoted there); closing line → Thursday + follow line. Script queued to owner. Sent: msg 585.",
+        "2026-11-30 S2: owner approved the script (msg 589 'Ok', reply to 585). 3 new images (abwa, kaaba_mat, mecca_dusk; gpt-image-2.5-sunburst, 1 take each; checked: no people/faces/text). 19 clips eleven_v4, 1 take each; s01b/s06b («عُمَر») and s03 («أُمّ أَيْمَن») had bracket directions — s01b/s06b trimmed (s03's bracket was not voiced). check_vowel: أُمّ = u; عُمَر unclear/a-like (pharyngeal ع), a once-only regeneration was blocked, owner asked to listen. Rendered 150.2 s, 12.9 MB."
       ],
-      "messages": []
+      "messages": [
+        {
+          "message_id": 589,
+          "date_utc": "2026-11-26T17:02:31Z",
+          "text": "Ok",
+          "reply_to_message_id": 585
+        }
+      ]
     },
     "compilation_overrides": {
       "2026-11-22": [
