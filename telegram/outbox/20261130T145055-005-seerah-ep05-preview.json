@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/ae072ad1cf8edab8e1e50b6269e710eee35345fb/seerah/ep05/episode.mp4",
+  "caption": "🎬 الحلقة 5 — وفاة آمنة وكفالة عبد المطلب — تُنشر الثلاثاء ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "seerah-ep05-preview"
+}

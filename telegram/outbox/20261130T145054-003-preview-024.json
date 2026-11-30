@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-024.mp4",
+  "caption": "(٢/٢) الحديث رقم 24 — الحياء من الإيمان — يُنشر الأربعاء ١٨:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "preview-024"
+}
