@@ -1,0 +1,11 @@
+{
+ "job": "20261130T145055-006-seerah-ep05-approve.json",
+ "ref": "seerah-ep05-approve",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-11-30T14:52:09Z",
+ "message_id": 619,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
