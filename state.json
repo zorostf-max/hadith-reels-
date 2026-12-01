@@ -71,8 +71,8 @@
       "approved": "2026-11-11",
       "metricool_uuid": "-1903460450320038547"
     },
-    "next_episode": 5,
-    "next_topic": "وفاة أمّه آمنة بالأبواء ثم كفالة جدّه عبد المطلب — حسب ترتيب الرحيق المختوم («إلى أمّه الحنون» ثم «إلى جدّه العطوف»)",
+    "next_episode": 6,
+    "next_topic": "في كفالة عمّه أبي طالب ثم رحلته معه إلى الشام وقصة بحيرا الراهب — حسب ترتيب الرحيق المختوم («إلى عمّه الشفيق» ثم «بحيرا الراهب»)",
     "days": [
       "Tue",
       "Thu"
@@ -81,7 +81,7 @@
     "pending": {
       "episode": 5,
       "publish_date": "2026-12-01",
-      "status": "video_sent",
+      "status": "scheduled",
       "script_message_ids": [
         585
       ],
@@ -92,7 +92,8 @@
       "notes": [
         "2026-11-26: S1 wrote ep05 (وفاة آمنة بالأبواء وكفالة عبد المطلب) from الرحيق المختوم «إلى أمّه الحنون» + «إلى جدّه العطوف» (Ibn Hisham's mat report as quoted there); closing line → Thursday + follow line. Script queued to owner. Sent: msg 585.",
         "2026-11-30 S2: owner approved the script (msg 589 'Ok', reply to 585). 3 new images (abwa, kaaba_mat, mecca_dusk; gpt-image-2.5-sunburst, 1 take each; checked: no people/faces/text). 19 clips eleven_v4, 1 take each; s01b/s06b («عُمَر») and s03 («أُمّ أَيْمَن») had bracket directions — s01b/s06b trimmed (s03's bracket was not voiced). check_vowel: أُمّ = u; عُمَر unclear/a-like (pharyngeal ع), a once-only regeneration was blocked, owner asked to listen. Rendered 150.2 s, 12.9 MB.",
-        "2026-11-30 S2: preview sent (video msg 618, approval msg 619). Hadith batch previews are msgs 615-617 just before — a reply_to 619/618 is for the seerah, a reply_to 617 (or 615/616) for the batch."
+        "2026-11-30 S2: preview sent (video msg 618, approval msg 619). Hadith batch previews are msgs 615-617 just before — a reply_to 619/618 is for the seerah, a reply_to 617 (or 615/616) for the batch.",
+        "2026-12-01 S3: owner sent 'Ok' (msg 620, 09:24 Istanbul, not a reply — sent 1 min before the 09:25 seerah check named in msg 619; counted as approval of ep05). Scheduled IG Reel+YT Short+FB Reel 448915599 (first comment set), TikTok 448915759, Threads 448915778, FB Story 448915791; Telegram channel queued for 06:55Z. The hadith batch 2026-12-02 still needs its own reply."
       ],
       "messages": [
         {
@@ -100,6 +101,12 @@
           "date_utc": "2026-11-26T17:02:31Z",
           "text": "Ok",
           "reply_to_message_id": 585
+        },
+        {
+          "message_id": 620,
+          "date_utc": "2026-12-01T06:24:49Z",
+          "text": "Ok",
+          "reply_to_message_id": null
         }
       ],
       "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
@@ -182,6 +189,21 @@
       "telegram_job_rest": "20261126T062741-001-seerah-ep04-rest.json",
       "approved": "2026-11-26 (Telegram msg 575)",
       "video_commit": "2b15ef9f243091834be97c9afc8fd04df91e09c9"
+    },
+    "ep05": {
+      "publish_at": "2026-12-01T10:00:00+03:00",
+      "metricool_post_id": 448915599,
+      "metricool_uuid": "5573642065850747495",
+      "metricool_tiktok_post_id": 448915759,
+      "metricool_tiktok_uuid": "-1692806422910382677",
+      "metricool_threads_post_id": 448915778,
+      "metricool_fb_story_post_id": 448915791,
+      "youtube_title": "ماتت أمّه بالأبواء وهو في السادسة… فمن احتضنه بعدها؟ | السيرة النبوية للأطفال – الحلقة 5",
+      "first_comment": "ماذا تعلّمت من رحمة عبد المطلب بحفيده اليتيم؟ 👇",
+      "telegram_job": "20261201T062811-000-seerah-ep05.json",
+      "telegram_job_rest": "20261201T062811-001-seerah-ep05-rest.json",
+      "approved": "2026-12-01 (Telegram msg 620)",
+      "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
     }
   },
   "stories": {
