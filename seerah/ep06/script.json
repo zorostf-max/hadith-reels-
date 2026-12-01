@@ -1,0 +1,313 @@
+{
+ "episode": 6,
+ "title": "في كفالة أبي طالب وقصة بحيرا الراهب",
+ "series_label": "السيرة النبوية · الحلقة ٦",
+ "sources": [
+  "الرحيق المختوم للمباركفوري — «المولد وأربعون عامًا قبل النبوة»: «إلى عمّه الشفيق» ثم «بحيرا الراهب»",
+  "سنن الترمذي، كتاب المناقب، باب ما جاء في بدء نبوة النبي ﷺ، رقم ٣٦٢٠ (عن أبي موسى الأشعري؛ قال الألباني: صحيح، لكن ذكر بلال فيه منكر) — وهو أصل قصة بحيرا في الرحيق المختوم",
+  "صحيح البخاري، رقم ١٩٠ (خاتم النبوة بين كتفيه) — لشرح معنى خاتم النبوة"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "احمد النبرة العميقة الدافئة"
+  },
+  "maryam": {
+   "voice_id": "NQyF5U0t336unYhQXcuv",
+   "name": "Mimi"
+  },
+  "omar": {
+   "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+   "name": "Salama"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "majlis": {
+   "file": "../assets/majlis.png",
+   "reuse": true
+  },
+  "kaaba": {
+   "file": "../ep01/img/kaaba.png",
+   "reuse": true
+  },
+  "mecca_dusk": {
+   "file": "../ep05/img/mecca_dusk.png",
+   "reuse": true
+  },
+  "road_mecca": {
+   "file": "../ep04/img/road_mecca.png",
+   "reuse": true
+  },
+  "caravan_sham": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A long trade caravan of camels loaded with goods travelling north across a wide desert toward green hills of al-Sham on the horizon, seen from very far away and above: tiny faceless travellers in robes walking beside the camels, a dusty track, morning light. The upper part of the frame is open sky. Palette of sand, ochre, soft green and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "busra_cell": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The ancient town of Busra in Hauran (southern Syria) in soft afternoon light: dark basalt stone buildings and arches, and just outside the town on a low rise a small solitary stone monk's cell (sawma'a) with a single small window and a closed wooden door, an old olive tree beside it. Quiet and still. No people visible, no faces, no crosses. Palette of charcoal basalt, warm amber, olive green and dusty blue. No text, no letters, no calligraphy, no watermark."
+  },
+  "camp_busra": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A caravan camp resting near the dark basalt town of Busra: kneeling camels, unloaded bundles of goods, a few simple tents, seen from a distance. A small solitary stone cell on a rise in the background with its wooden door now standing open, warm light spilling out. No people visible, no faces, no crosses. Palette of charcoal basalt, warm amber, sand and dusty blue. No text, no letters, no calligraphy, no watermark."
+  },
+  "aqaba_pass": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A mountain pass (aqaba) in the hills seen from above at golden hour: a winding caravan track descending between rocks and a few desert trees, soft rays of light falling on the trees and stones, a calm, awe-filled mood. No people, no animals close up, no faces. Palette of gold, sand, olive green and violet. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "majlis",
+   "cam": "children",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، لماذا خرجَ راهبٌ لم يكنْ يخرجُ لأحد، فأخذَ بيدِ غلامٍ صغيرٍ من مكّة؟",
+     "bubble": [
+      "يا أبي، لماذا خرج راهبٌ",
+      "فأخذ بيدِ غلامٍ من مكة؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "سؤالٌ عجيبٌ يا مريم، وجوابُه في حكايةِ اليوم، فاسمعوا يا أولادي.",
+     "bubble": [
+      "سؤالٌ عجيب…",
+      "فاسمعوا يا أولادي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "kaaba",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "لمّا تُوُفِّيَ عبدُ المُطَّلِب، نهضَ أبو طالبٍ بحقِّ ابنِ أخيه على أكملِ وجه، وضمَّه إلى ولدِه وقدَّمَه عليهم، واختصَّه بفضلِ احترامٍ وتقدير.",
+     "caption": "ضمّه إلى ولده وقدّمه عليهم"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "mecca_dusk",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وظلَّ فوقَ أربعينَ سنةً يُعِزُّ جانبَه، ويبسُطُ عليه حمايتَه، ويُصادِقُ ويُخاصِمُ من أجلِه.",
+     "caption": "فوق أربعين سنة يُعِزّ جانبه"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، ما معنى: يُعِزُّ جانبَه؟",
+     "bubble": [
+      "يا أبي، ما معنى:",
+      "يُعِزُّ جانبَه؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "أي يحميه ويُكرِمُه، فلا يقدرُ أحدٌ أن يُؤذيَه.",
+     "bubble": [
+      "أي يحميه ويُكرمه",
+      "فلا يقدر أحدٌ أن يؤذيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "caravan_sham",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ولمّا بلغَ النبيُّ صلّى اللهُ عليهِ وسلَّم اثنتَي عشرةَ سنة، ارتحلَ به أبو طالبٍ تاجرًا إلى الشّام، حتى وصلَ إلى بُصْرى.",
+     "caption": "١٢ سنة… رحلةٌ إلى الشام"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "busra_cell",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكان في هذا البلدِ راهبٌ عُرِفَ ببَحِيرا. وكانَ الرَّكْبُ قبلَ ذلك يمرّونَ به، فلا يخرجُ إليهم ولا يلتفت.",
+     "caption": "راهبٌ عُرف ببحيرا"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، ما معنى راهب؟",
+     "bubble": [
+      "يا أبي،",
+      "ما معنى راهب؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "الرّاهبُ عابدٌ من النّصارى، يعتزلُ النّاسَ في صَوْمعتِه.",
+     "bubble": [
+      "عابدٌ من النصارى",
+      "يعتزل الناس في صومعته"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "image": "camp_busra",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فلمّا نزلَ الرَّكْبُ خرجَ إليهم، فجعلَ يتخلَّلُهم، حتى جاءَ فأخذَ بيدِ رسولِ اللهِ صلّى اللهُ عليهِ وسلَّم، وقال:",
+     "caption": "خرج إليهم… وأخذ بيده"
+    },
+    {
+     "who": "father",
+     "tts": "هذا سيّدُ العالَمين، هذا رسولُ ربِّ العالَمين، يبعثُه اللهُ رحمةً للعالَمين.",
+     "caption": "«هذا سيّدُ العالَمين»"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "وكيفَ عرفَ ذلك يا أبي؟",
+     "bubble": [
+      "وكيف عرف ذلك",
+      "يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "سألَه أشياخُ قريشٍ: وما عِلْمُك بذلك؟",
+     "bubble": [
+      "سأله أشياخُ قريش:",
+      "وما علمُك بذلك؟"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "image": "aqaba_pass",
+   "cam": "tilt_down",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فقال: إنّكم حينَ أشرفتُم من العَقَبة، لم يبقَ شجرٌ ولا حجرٌ إلا خرَّ ساجدًا، ولا يسجدانِ إلا لنبيّ.",
+     "caption": "لم يبقَ شجرٌ ولا حجرٌ إلا خرّ ساجدًا"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "image": "aqaba_pass",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وإنّي أعرفُه بخاتَمِ النبوّة، أسفلَ من غُضْروفِ كتفِه مثلَ التفّاحة، وإنّا نجدُه في كتبِنا.",
+     "caption": "أعرفه بخاتَم النبوّة"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، وما خاتَمُ النبوّة؟",
+     "bubble": [
+      "يا أبي،",
+      "وما خاتَمُ النبوّة؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "علامةٌ في ظهرِه بينَ كتفَيه، جعلَها اللهُ علامةً لنبوّتِه.",
+     "bubble": [
+      "علامةٌ في ظهره",
+      "بين كتفَيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "image": "road_mecca",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ثم سألَ أبا طالبٍ أن يردَّه ولا يَقدَمَ به إلى الشّام، خوفًا عليه من الرّومِ واليهود، فردَّه عمُّه إلى مكّة.",
+     "caption": "فردّه عمُّه إلى مكة"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "image": "majlis",
+   "cam": "wide",
+   "end_card": "تابعنا لتسمع البقية",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "وماذا حدثَ بعدَ رجوعِه إلى مكّةَ يا أبي؟",
+     "bubble": [
+      "وماذا حدث بعد رجوعه",
+      "إلى مكة يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+     "bubble": [
+      "هذه حكايةُ الثلاثاء إن شاء الله",
+      "فتابِعونا حتى لا تفوتَكم"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "planned_slot": "2026-12-03 (Thursday) 10:00 Europe/Istanbul",
+  "needs_owner_approval": true
+ },
+ "closing_line_rule": "Last line names the next episode's day: an episode aired on Tuesday ends «هذه حكايةُ يومِ الخميسِ إن شاءَ الله», one aired on Thursday ends «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله» (owner's request 2026-11-11). Follow plan (2026-11-19): append «فتابِعونا حتى لا تفوتَكم».",
+ "notes": [
+  "2026-12-01 S1: Abu Talib's care follows الرحيق المختوم «إلى عمّه الشفيق» wording («نهض أبو طالب بحق ابن أخيه على أكمل وجه وضمه إلى ولده وقدمه عليهم…»). Bahira follows الرحيق المختوم «بحيرا الراهب», whose source is Tirmidhi 3620; each quoted sentence (لا يخرج إليهم ولا يلتفت، هذا سيد العالمين…، لم يبق شجر ولا حجر…، خاتم النبوة… مثل التفاحة، الخوف عليه من الروم) checked against the Tirmidhi matn. Left out: the cloud/tree-shade details (not in the Raheeq account), the istisqa story via Ibn Asakir (weak chain), and the Abu Bakr/Bilal mention (munkar).",
+  "No image depicts the Prophet ﷺ or anyone's face: caravan from far away, Bahira's cell empty, the camp without people, the mountain pass empty. Closing line → Tuesday (aired Thursday) + follow line.",
+  "For S2 (Pronunciation of names): «بُصْرى» (s05, first vowel u), «بَحِيرا» (s06), «عبدُ المُطَّلِب» (s02, damma on م), «غُضْروف» (s11, u). Next topic in الرحيق المختوم: «حرب الفجار»."
+ ],
+ "timing": {
+  "lead": 0.3,
+  "gap": 0.3,
+  "tail": 0.35
+ }
+}
