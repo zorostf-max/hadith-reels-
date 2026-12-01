@@ -1,289 +1,289 @@
 {
- "next_hadith": 25,
- "published": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11,
-  12,
-  13,
-  14,
-  15,
-  16,
-  17,
-  18,
-  19,
-  20,
-  21,
-  22
- ],
- "pending_batch": {
-  "publish_date": "2026-12-02",
-  "hadiths": [
-   23,
-   24
-  ],
-  "status": "awaiting",
-  "approved": [],
-  "rejected": [],
-  "scheduled": {},
-  "notes": [
-   "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen."
-  ],
-  "preview_message_ids": [
-   615,
-   616,
-   617
-  ],
-  "messages": []
- },
- "rejected_notes": {},
- "telegram_chat_id": "6875821347",
- "metricool_blog_id": "7884161",
- "slots": [
-  "10:00",
-  "18:00"
- ],
- "timezone": "Europe/Istanbul",
- "telegram_last_update_id": 81690007,
- "slot_themes": {
-  "10:00": "morning",
-  "18:00": "night"
- },
- "telegram_channel": "@HadithDailyAr",
- "publish_days": [
-  "Mon",
-  "Wed",
-  "Fri"
- ],
- "seerah": {
-  "ep01": {
-   "publish_at": "2026-11-12T10:00:00+03:00",
-   "metricool_post_id": 425281380,
-   "telegram_job": "20261111T055221-000-seerah-ep01.json",
-   "approved": "2026-11-11",
-   "metricool_uuid": "-1903460450320038547"
-  },
-  "next_episode": 6,
-  "next_topic": "في كفالة عمّه أبي طالب ثم رحلته معه إلى الشام وقصة بحيرا الراهب — حسب ترتيب الرحيق المختوم («إلى عمّه الشفيق» ثم «بحيرا الراهب»)",
-  "days": [
-   "Tue",
-   "Thu"
-  ],
-  "slot": "10:00",
-  "pending": {
-   "episode": 6,
-   "publish_date": "2026-12-03",
-   "status": "script_sent",
-   "script_message_ids": [
-    622
-   ],
-   "preview_message_ids": [],
-   "notes": [
-    "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622."
-   ],
-   "messages": []
-  },
-  "compilation_overrides": {
-   "2026-11-22": [
+  "next_hadith": 25,
+  "published": [
     1,
     2,
-    3
-   ]
-  },
-  "ep02": {
-   "publish_at": "2026-11-17T10:00:00+03:00",
-   "metricool_post_id": 431050582,
-   "metricool_uuid": "-1206766090460970206",
-   "metricool_tiktok_post_id": 431050592,
-   "metricool_tiktok_uuid": "-6985585622372759007",
-   "youtube_title": "وُلد يتيمًا… فماذا حدث يوم مولد النبي ﷺ؟ | السيرة النبوية للأطفال – الحلقة 2",
-   "telegram_job": "20261117T062626-001-seerah-ep02.json",
-   "telegram_job_rest": "20261117T062626-002-seerah-ep02-rest.json",
-   "approved": "2026-11-16",
-   "video_commit": "53e945c658720c1ca9e71bc6c1edcd1590e21fc3"
-  },
-  "ep03": {
-   "publish_at": "2026-11-19T10:30:00+03:00",
-   "metricool_post_id": 433848616,
-   "metricool_uuid": "-53545659713434601",
-   "metricool_tiktok_post_id": 433848804,
-   "metricool_threads_post_id": 433848816,
-   "metricool_fb_story_post_id": 433848827,
-   "youtube_title": "كلّ النساء رفضنه لأنه يتيم… فماذا حدث لحليمة حين أخذته؟ | السيرة النبوية للأطفال – الحلقة 3",
-   "telegram_job": "20261119T071842-000-seerah-ep03.json",
-   "telegram_job_rest": "20261119T071842-001-seerah-ep03-rest.json",
-   "approved": "2026-11-19 (owner, Claude chat)",
-   "video_commit": "e73768a4c2867a26a6b8c8f7b70af4b64a2b6ec1"
-  },
-  "compilation": {
-   "week_of": "2026-11-22",
-   "episodes": [
-    1,
-    2,
-    3
-   ],
-   "status": "scheduled",
-   "preview_message_ids": [
-    518
-   ],
-   "messages": [
-    {
-     "message_id": 519,
-     "date_utc": "2026-11-21T17:48:24Z",
-     "text": "Ok"
-    }
-   ],
-   "video": "seerah/compilations/2026-11-22.mp4",
-   "video_commit": "d74d8951c308e6ef4575c6b4902f0070f4c7bada",
-   "description": "seerah/compilations/2026-11-22.txt",
-   "duration_s": 484.1,
-   "notes": [
-    "2026-11-21: C1 joined ep01+ep02+ep03 (one-time override), separators removed, follow button only at the end, no fade between parts; preview sent (msg 518).",
-    "2026-11-22: C2 — owner approved (msg 519 'Ok'); scheduled YouTube-only normal video 10:00 Istanbul (Metricool 437311087)."
-   ],
-   "approved": "2026-11-21 (Telegram msg 519)",
-   "publish_at": "2026-11-22T10:00:00+03:00",
-   "metricool_post_id": 437311087,
-   "metricool_uuid": "255498128585015740",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=255498128585015740",
-   "youtube_title": "السيرة النبوية | الحلقات ١ و٢ و٣: عام الفيل، ومولد النبي ﷺ، وحليمة السعدية"
-  },
-  "ep04": {
-   "publish_at": "2026-11-26T10:00:00+03:00",
-   "metricool_post_id": 442707452,
-   "metricool_uuid": "2131493920736625638",
-   "metricool_tiktok_post_id": 442707576,
-   "metricool_threads_post_id": 442707585,
-   "metricool_fb_story_post_id": 442707597,
-   "youtube_title": "كان يلعب مع الغلمان فشُقّ صدره… فماذا أُخرج من قلبه؟ | السيرة النبوية للأطفال – الحلقة 4",
-   "first_comment": "ما الذي تعلّمته من حادثة شقّ الصدر؟ 👇",
-   "telegram_job": "20261126T062741-000-seerah-ep04.json",
-   "telegram_job_rest": "20261126T062741-001-seerah-ep04-rest.json",
-   "approved": "2026-11-26 (Telegram msg 575)",
-   "video_commit": "2b15ef9f243091834be97c9afc8fd04df91e09c9"
-  },
-  "ep05": {
-   "publish_at": "2026-12-01T10:00:00+03:00",
-   "metricool_post_id": 448915599,
-   "metricool_uuid": "5573642065850747495",
-   "metricool_tiktok_post_id": 448915759,
-   "metricool_tiktok_uuid": "-1692806422910382677",
-   "metricool_threads_post_id": 448915778,
-   "metricool_fb_story_post_id": 448915791,
-   "youtube_title": "ماتت أمّه بالأبواء وهو في السادسة… فمن احتضنه بعدها؟ | السيرة النبوية للأطفال – الحلقة 5",
-   "first_comment": "ماذا تعلّمت من رحمة عبد المطلب بحفيده اليتيم؟ 👇",
-   "telegram_job": "20261201T062811-000-seerah-ep05.json",
-   "telegram_job_rest": "20261201T062811-001-seerah-ep05-rest.json",
-   "approved": "2026-12-01 (Telegram msg 620)",
-   "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
-  }
- },
- "stories": {
-  "days": [
-   "Sat"
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
   ],
-  "next_story": 3,
-  "pending": {
-   "story": 3,
-   "publish_date": "2026-11-28",
-   "status": "video_sent",
-   "script_message_ids": [
-    604,
-    605,
-    606
-   ],
-   "preview_message_ids": [
-    610,
-    611
-   ],
-   "notes": [
-    "2026-11-26 T1: queue item 5 (جُريج العابد والرضيع الذي تكلّم, Bukhari 3436, verified sunnah.com) chosen under «patience first» (affliction then relief). Part 1 = stories/st03, Part 2 = stories/st03b, benefits = stories/st03/benefits.json (al-Munajjid; Fath al-Bari pages could not be fetched). One owner ok approves all. Sent: msgs 586-588 (seerah ep05 script is msg 585 just before — count replies after 588 for the story, a reply_to 585 for the seerah).",
-    "2026-11-27 T2: owner said no (msg 590): one part, full hadith, nothing omitted, YouTube = complete normal video (not Shorts). Rewrote stories/st03/script.json as a single episode (st03b removed), added benefit 8 (third infant, Dorar sharh) to benefits.json, re-sent the script; moved to Sat 2026-12-05 (cannot be produced before tonight's T3). format=single → T2 makes episode.mp4 (all platforms except YouTube; Facebook as POST if > 90 s) + long.mp4 (YouTube, normal video); no full.mp4, no Part 2.",
-    "2026-11-28 (live chat with the owner, 11:50 Istanbul): owner approved the revised script («السيناريو تمام») and asked to make the video today and publish TODAY (Sat 2026-11-28), not 12-05. 11:00 had passed, so proposed 18:00 episode (Instagram Reel, TikTok, Threads, Telegram, Facebook POST since > 90 s; Facebook Story) + 20:00 long video on YouTube. Produced episode.mp4 (3:07) + long.mp4; needs the owner's ok on the preview before scheduling.",
-    "2026-11-28: owner (live chat): «هناك خطأ في كلمة امة» → «أَمَة» was voiced as «أُمّة»; regenerated st03 s15, s16 and st03_benefits s09 with a bracket direction (amah), re-rendered episode.mp4 (3:08) + long.mp4 (9:33), re-sent previews 610/611."
-   ],
-   "messages": [
-    {
-     "message_id": 590,
-     "date_utc": "2026-11-26T17:05:36Z",
-     "reply_to": 588,
-     "text": "No اريدك ان تجعلها جزءا واحدا وتنشرها على اليوتيوب كامله تمام مو شرطات والباقي مواقع شرطه وارجع المحذوف لا تحذف شيء"
+  "pending_batch": {
+    "publish_date": "2026-12-02",
+    "hadiths": [
+      23,
+      24
+    ],
+    "status": "awaiting",
+    "approved": [],
+    "rejected": [],
+    "scheduled": {},
+    "notes": [
+      "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen."
+    ],
+    "preview_message_ids": [
+      615,
+      616,
+      617
+    ],
+    "messages": []
+  },
+  "rejected_notes": {},
+  "telegram_chat_id": "6875821347",
+  "metricool_blog_id": "7884161",
+  "slots": [
+    "10:00",
+    "18:00"
+  ],
+  "timezone": "Europe/Istanbul",
+  "telegram_last_update_id": 81690007,
+  "slot_themes": {
+    "10:00": "morning",
+    "18:00": "night"
+  },
+  "telegram_channel": "@HadithDailyAr",
+  "publish_days": [
+    "Mon",
+    "Wed",
+    "Fri"
+  ],
+  "seerah": {
+    "ep01": {
+      "publish_at": "2026-11-12T10:00:00+03:00",
+      "metricool_post_id": 425281380,
+      "telegram_job": "20261111T055221-000-seerah-ep01.json",
+      "approved": "2026-11-11",
+      "metricool_uuid": "-1903460450320038547"
+    },
+    "next_episode": 6,
+    "next_topic": "في كفالة عمّه أبي طالب ثم رحلته معه إلى الشام وقصة بحيرا الراهب — حسب ترتيب الرحيق المختوم («إلى عمّه الشفيق» ثم «بحيرا الراهب»)",
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "slot": "10:00",
+    "pending": {
+      "episode": 6,
+      "publish_date": "2026-12-03",
+      "status": "script_sent",
+      "script_message_ids": [
+        622
+      ],
+      "preview_message_ids": [],
+      "notes": [
+        "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622."
+      ],
+      "messages": []
+    },
+    "compilation_overrides": {
+      "2026-11-22": [
+        1,
+        2,
+        3
+      ]
+    },
+    "ep02": {
+      "publish_at": "2026-11-17T10:00:00+03:00",
+      "metricool_post_id": 431050582,
+      "metricool_uuid": "-1206766090460970206",
+      "metricool_tiktok_post_id": 431050592,
+      "metricool_tiktok_uuid": "-6985585622372759007",
+      "youtube_title": "وُلد يتيمًا… فماذا حدث يوم مولد النبي ﷺ؟ | السيرة النبوية للأطفال – الحلقة 2",
+      "telegram_job": "20261117T062626-001-seerah-ep02.json",
+      "telegram_job_rest": "20261117T062626-002-seerah-ep02-rest.json",
+      "approved": "2026-11-16",
+      "video_commit": "53e945c658720c1ca9e71bc6c1edcd1590e21fc3"
+    },
+    "ep03": {
+      "publish_at": "2026-11-19T10:30:00+03:00",
+      "metricool_post_id": 433848616,
+      "metricool_uuid": "-53545659713434601",
+      "metricool_tiktok_post_id": 433848804,
+      "metricool_threads_post_id": 433848816,
+      "metricool_fb_story_post_id": 433848827,
+      "youtube_title": "كلّ النساء رفضنه لأنه يتيم… فماذا حدث لحليمة حين أخذته؟ | السيرة النبوية للأطفال – الحلقة 3",
+      "telegram_job": "20261119T071842-000-seerah-ep03.json",
+      "telegram_job_rest": "20261119T071842-001-seerah-ep03-rest.json",
+      "approved": "2026-11-19 (owner, Claude chat)",
+      "video_commit": "e73768a4c2867a26a6b8c8f7b70af4b64a2b6ec1"
+    },
+    "compilation": {
+      "week_of": "2026-11-22",
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "status": "scheduled",
+      "preview_message_ids": [
+        518
+      ],
+      "messages": [
+        {
+          "message_id": 519,
+          "date_utc": "2026-11-21T17:48:24Z",
+          "text": "Ok"
+        }
+      ],
+      "video": "seerah/compilations/2026-11-22.mp4",
+      "video_commit": "d74d8951c308e6ef4575c6b4902f0070f4c7bada",
+      "description": "seerah/compilations/2026-11-22.txt",
+      "duration_s": 484.1,
+      "notes": [
+        "2026-11-21: C1 joined ep01+ep02+ep03 (one-time override), separators removed, follow button only at the end, no fade between parts; preview sent (msg 518).",
+        "2026-11-22: C2 — owner approved (msg 519 'Ok'); scheduled YouTube-only normal video 10:00 Istanbul (Metricool 437311087)."
+      ],
+      "approved": "2026-11-21 (Telegram msg 519)",
+      "publish_at": "2026-11-22T10:00:00+03:00",
+      "metricool_post_id": 437311087,
+      "metricool_uuid": "255498128585015740",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=255498128585015740",
+      "youtube_title": "السيرة النبوية | الحلقات ١ و٢ و٣: عام الفيل، ومولد النبي ﷺ، وحليمة السعدية"
+    },
+    "ep04": {
+      "publish_at": "2026-11-26T10:00:00+03:00",
+      "metricool_post_id": 442707452,
+      "metricool_uuid": "2131493920736625638",
+      "metricool_tiktok_post_id": 442707576,
+      "metricool_threads_post_id": 442707585,
+      "metricool_fb_story_post_id": 442707597,
+      "youtube_title": "كان يلعب مع الغلمان فشُقّ صدره… فماذا أُخرج من قلبه؟ | السيرة النبوية للأطفال – الحلقة 4",
+      "first_comment": "ما الذي تعلّمته من حادثة شقّ الصدر؟ 👇",
+      "telegram_job": "20261126T062741-000-seerah-ep04.json",
+      "telegram_job_rest": "20261126T062741-001-seerah-ep04-rest.json",
+      "approved": "2026-11-26 (Telegram msg 575)",
+      "video_commit": "2b15ef9f243091834be97c9afc8fd04df91e09c9"
+    },
+    "ep05": {
+      "publish_at": "2026-12-01T10:00:00+03:00",
+      "metricool_post_id": 448915599,
+      "metricool_uuid": "5573642065850747495",
+      "metricool_tiktok_post_id": 448915759,
+      "metricool_tiktok_uuid": "-1692806422910382677",
+      "metricool_threads_post_id": 448915778,
+      "metricool_fb_story_post_id": 448915791,
+      "youtube_title": "ماتت أمّه بالأبواء وهو في السادسة… فمن احتضنه بعدها؟ | السيرة النبوية للأطفال – الحلقة 5",
+      "first_comment": "ماذا تعلّمت من رحمة عبد المطلب بحفيده اليتيم؟ 👇",
+      "telegram_job": "20261201T062811-000-seerah-ep05.json",
+      "telegram_job_rest": "20261201T062811-001-seerah-ep05-rest.json",
+      "approved": "2026-12-01 (Telegram msg 620)",
+      "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
     }
-   ],
-   "format": "single",
-   "old_script_message_ids": [
-    586,
-    587,
-    588
-   ],
-   "script_approved": "2026-11-28 (owner, live chat)",
-   "planned_slots": {
-    "episode": "2026-11-28 18:00 Europe/Istanbul",
-    "youtube_long": "2026-11-28 20:00 Europe/Istanbul"
-   },
-   "video_commit": "a0f8ea40d93be86884b6f5d6eb85f2cb53e42921",
-   "old_preview_message_ids": [
-    608,
-    609
-   ]
   },
-  "published": {
-   "st01": {
-    "publish_at": "2026-11-15T11:00:00+03:00",
-    "metricool_post_id": 428335861,
-    "metricool_tiktok_post_id": 428335877,
-    "telegram_job": "20261114T204103-000-story-st01.json",
-    "telegram_job_rest": "20261114T204103-001-story-st01-rest.json",
-    "approved": "2026-11-14T20:34:56Z (msg 434)"
-   },
-   "st02": {
-    "approved": "2026-11-21T05:22:12Z (msg 511)",
-    "commit": "7d0eadbccfb445780a96ab46b895c01700a5cfb1",
-    "note": "Scheduled late (12:50 Istanbul, live owner request): Friday T3 ran at 23:23 before the previews existed; 11:00 slot missed, Part 1 + Facebook full moved to 13:10.",
-    "part1": {
-     "publish_at": "2026-11-21T13:10:00+03:00",
-     "metricool_post_id": 436525729,
-     "tiktok": 436525738,
-     "threads": 436525744,
-     "fb_story": 436525748
+  "stories": {
+    "days": [
+      "Sat"
+    ],
+    "next_story": 3,
+    "pending": {
+      "story": 3,
+      "publish_date": "2026-11-28",
+      "status": "video_sent",
+      "script_message_ids": [
+        604,
+        605,
+        606
+      ],
+      "preview_message_ids": [
+        610,
+        611
+      ],
+      "notes": [
+        "2026-11-26 T1: queue item 5 (جُريج العابد والرضيع الذي تكلّم, Bukhari 3436, verified sunnah.com) chosen under «patience first» (affliction then relief). Part 1 = stories/st03, Part 2 = stories/st03b, benefits = stories/st03/benefits.json (al-Munajjid; Fath al-Bari pages could not be fetched). One owner ok approves all. Sent: msgs 586-588 (seerah ep05 script is msg 585 just before — count replies after 588 for the story, a reply_to 585 for the seerah).",
+        "2026-11-27 T2: owner said no (msg 590): one part, full hadith, nothing omitted, YouTube = complete normal video (not Shorts). Rewrote stories/st03/script.json as a single episode (st03b removed), added benefit 8 (third infant, Dorar sharh) to benefits.json, re-sent the script; moved to Sat 2026-12-05 (cannot be produced before tonight's T3). format=single → T2 makes episode.mp4 (all platforms except YouTube; Facebook as POST if > 90 s) + long.mp4 (YouTube, normal video); no full.mp4, no Part 2.",
+        "2026-11-28 (live chat with the owner, 11:50 Istanbul): owner approved the revised script («السيناريو تمام») and asked to make the video today and publish TODAY (Sat 2026-11-28), not 12-05. 11:00 had passed, so proposed 18:00 episode (Instagram Reel, TikTok, Threads, Telegram, Facebook POST since > 90 s; Facebook Story) + 20:00 long video on YouTube. Produced episode.mp4 (3:07) + long.mp4; needs the owner's ok on the preview before scheduling.",
+        "2026-11-28: owner (live chat): «هناك خطأ في كلمة امة» → «أَمَة» was voiced as «أُمّة»; regenerated st03 s15, s16 and st03_benefits s09 with a bracket direction (amah), re-rendered episode.mp4 (3:08) + long.mp4 (9:33), re-sent previews 610/611."
+      ],
+      "messages": [
+        {
+          "message_id": 590,
+          "date_utc": "2026-11-26T17:05:36Z",
+          "reply_to": 588,
+          "text": "No اريدك ان تجعلها جزءا واحدا وتنشرها على اليوتيوب كامله تمام مو شرطات والباقي مواقع شرطه وارجع المحذوف لا تحذف شيء"
+        }
+      ],
+      "format": "single",
+      "old_script_message_ids": [
+        586,
+        587,
+        588
+      ],
+      "script_approved": "2026-11-28 (owner, live chat)",
+      "planned_slots": {
+        "episode": "2026-11-28 18:00 Europe/Istanbul",
+        "youtube_long": "2026-11-28 20:00 Europe/Istanbul"
+      },
+      "video_commit": "a0f8ea40d93be86884b6f5d6eb85f2cb53e42921",
+      "old_preview_message_ids": [
+        608,
+        609
+      ]
     },
-    "facebook_full": {
-     "publish_at": "2026-11-21T13:10:00+03:00",
-     "metricool_post_id": 436525771
+    "published": {
+      "st01": {
+        "publish_at": "2026-11-15T11:00:00+03:00",
+        "metricool_post_id": 428335861,
+        "metricool_tiktok_post_id": 428335877,
+        "telegram_job": "20261114T204103-000-story-st01.json",
+        "telegram_job_rest": "20261114T204103-001-story-st01-rest.json",
+        "approved": "2026-11-14T20:34:56Z (msg 434)"
+      },
+      "st02": {
+        "approved": "2026-11-21T05:22:12Z (msg 511)",
+        "commit": "7d0eadbccfb445780a96ab46b895c01700a5cfb1",
+        "note": "Scheduled late (12:50 Istanbul, live owner request): Friday T3 ran at 23:23 before the previews existed; 11:00 slot missed, Part 1 + Facebook full moved to 13:10.",
+        "part1": {
+          "publish_at": "2026-11-21T13:10:00+03:00",
+          "metricool_post_id": 436525729,
+          "tiktok": 436525738,
+          "threads": 436525744,
+          "fb_story": 436525748
+        },
+        "facebook_full": {
+          "publish_at": "2026-11-21T13:10:00+03:00",
+          "metricool_post_id": 436525771
+        },
+        "telegram_jobs": [
+          "20261121T095117-000-story-st02.json",
+          "20261121T095117-001-story-st02-rest.json",
+          "20261121T095117-002-story-st02b.json",
+          "20261121T095117-003-story-st02b-rest.json"
+        ]
+      },
+      "st02b": {
+        "approved": "2026-11-21T05:22:12Z (msg 511)",
+        "publish_at": "2026-11-21T18:00:00+03:00",
+        "metricool_post_id": 436525785,
+        "tiktok": 436525796,
+        "threads": 436525805,
+        "fb_story": 436525819
+      },
+      "st02_long": {
+        "publish_at": "2026-11-21T20:00:00+03:00",
+        "metricool_post_id": 436525865
+      }
     },
-    "telegram_jobs": [
-     "20261121T095117-000-story-st02.json",
-     "20261121T095117-001-story-st02-rest.json",
-     "20261121T095117-002-story-st02b.json",
-     "20261121T095117-003-story-st02b-rest.json"
-    ]
-   },
-   "st02b": {
-    "approved": "2026-11-21T05:22:12Z (msg 511)",
-    "publish_at": "2026-11-21T18:00:00+03:00",
-    "metricool_post_id": 436525785,
-    "tiktok": 436525796,
-    "threads": 436525805,
-    "fb_story": 436525819
-   },
-   "st02_long": {
-    "publish_at": "2026-11-21T20:00:00+03:00",
-    "metricool_post_id": 436525865
-   }
-  },
-  "slots": {
-   "part1": "11:00",
-   "part2": "18:00",
-   "facebook_full": "11:00",
-   "youtube_long": "20:00"
+    "slots": {
+      "part1": "11:00",
+      "part2": "18:00",
+      "facebook_full": "11:00",
+      "youtube_long": "20:00"
+    }
   }
- }
 }
