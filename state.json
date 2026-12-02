@@ -39,7 +39,11 @@
     "notes": [
       "2026-12-02 A: texts verified vs hadithprophet.com + binbaz.org.sa transcript (Bukhari 25 باب فإن تابوا..., 26 باب من قال إن الإيمان هو العمل). No Ibn Uthaymeen sharh found online for h25/h26; used Ibn Baz: h25 from his شرح الأربعين النووية (binbaz.org.sa audios/1845, hadith 8 — his Bukhari lesson has no comment on h25), h26 from Sharh Sahih al-Bukhari lesson 02 (audios/2124). Lengths: h25 52.9 s (hook shortened to the question only, pt0 without spoken «قال الشيخ ابن باز», pauses tightened), h26 53.2 s. Name checks: ibn Umar → u OK; Abu Hurayrah → unclear, owner asked to listen."
     ],
-    "preview_message_ids": [],
+    "preview_message_ids": [
+      625,
+      626,
+      627
+    ],
     "messages": []
   },
   "rejected_notes": {},
@@ -88,7 +92,10 @@
         "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622.",
         "2026-12-02 S2: no reply to script msg 622 (msg 623 «Ok» replied to 617 = hadith batch, not counted). Sent one reminder; video not produced."
       ],
-      "messages": []
+      "messages": [],
+      "reminder_message_ids": [
+        628
+      ]
     },
     "compilation_overrides": {
       "2026-11-22": [
