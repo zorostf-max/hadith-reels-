@@ -1,0 +1,11 @@
+{
+ "job": "20261202T144857-005-seerah-ep06-reminder.json",
+ "ref": "seerah-ep06-reminder",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-02T14:50:16Z",
+ "message_id": 628,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
