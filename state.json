@@ -22,7 +22,9 @@
     19,
     20,
     21,
-    22
+    22,
+    23,
+    24
   ],
   "pending_batch": {
     "publish_date": "2026-12-02",
@@ -30,19 +32,96 @@
       23,
       24
     ],
-    "status": "awaiting",
-    "approved": [],
+    "status": "done",
+    "approved": [
+      23,
+      24
+    ],
     "rejected": [],
-    "scheduled": {},
+    "scheduled": {
+      "23": {
+        "slot": "2026-12-02T10:00:00+03:00",
+        "theme": "morning",
+        "metricool": {
+          "ig_yt_fb": {
+            "id": 450530375,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7512784438179218061"
+          },
+          "tiktok": {
+            "id": 450530572,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2863944980265546938"
+          },
+          "threads": {
+            "id": 450530585,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8124122819339109118"
+          },
+          "fb_story": {
+            "id": 450530600,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8760053272039833360"
+          }
+        },
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7512784438179218061",
+        "youtube_title": "ناسٌ عليهم قُمُصٌ قصيرة ورجلٌ يجرّ قميصه… فبماذا فسّرها النبي ﷺ؟ | الحديث 23 من صحيح البخاري",
+        "first_comment": true,
+        "telegram_jobs": [
+          "20261202T063903-000-channel-bukhari-023.json",
+          "20261202T063903-001-channel-bukhari-023-text.json"
+        ]
+      },
+      "24": {
+        "slot": "2026-12-02T18:00:00+03:00",
+        "theme": "night",
+        "metricool": {
+          "ig_yt_fb": {
+            "id": 450530850,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-737218586817051766"
+          },
+          "tiktok": {
+            "id": 450530868,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8721281522790415375"
+          },
+          "threads": {
+            "id": 450530878,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4712015594551986764"
+          },
+          "fb_story": {
+            "id": 450530887,
+            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3900099050980424131"
+          }
+        },
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-737218586817051766",
+        "youtube_title": "رجلٌ ينصح أخاه أن يترك الحياء… فماذا قال له النبي ﷺ؟ | الحديث 24 من صحيح البخاري",
+        "first_comment": true,
+        "telegram_jobs": [
+          "20261202T063903-002-channel-bukhari-024.json",
+          "20261202T063903-003-channel-bukhari-024-text.json"
+        ]
+      }
+    },
     "notes": [
-      "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen."
+      "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen.",
+      "2026-12-02 B: 09:25 check found no reply to the batch (msg 620 was the seerah Ok); owner then confirmed approval live in the session → both approved. h23 10:00 morning, h24 18:00 night: IG Reel+YT Short+FB Reel (first comment) + TikTok + Threads + FB Story, all accepted by Metricool; channel jobs queued."
     ],
     "preview_message_ids": [
       615,
       616,
       617
     ],
-    "messages": []
+    "messages": [
+      {
+        "message_id": 620,
+        "date_utc": "2026-12-01T06:24:49Z",
+        "text": "Ok",
+        "reply_to_message_id": null,
+        "note": "bare Ok after the seerah ep05 request (used there); not counted by the 09:25 run"
+      },
+      {
+        "source": "live session reply",
+        "date_utc": "2026-12-02T06:37:00Z",
+        "text": "وافقت على أني فقط ابدأ بالجدول.",
+        "note": "owner confirmed approval of the batch = both approved (used)"
+      }
+    ]
   },
   "rejected_notes": {},
   "telegram_chat_id": "6875821347",
