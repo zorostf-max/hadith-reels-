@@ -1,5 +1,5 @@
 {
-  "next_hadith": 25,
+  "next_hadith": 27,
   "published": [
     1,
     2,
@@ -27,101 +27,20 @@
     24
   ],
   "pending_batch": {
-    "publish_date": "2026-12-02",
+    "publish_date": "2026-12-04",
     "hadiths": [
-      23,
-      24
+      25,
+      26
     ],
-    "status": "done",
-    "approved": [
-      23,
-      24
-    ],
+    "status": "awaiting",
+    "approved": [],
     "rejected": [],
-    "scheduled": {
-      "23": {
-        "slot": "2026-12-02T10:00:00+03:00",
-        "theme": "morning",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 450530375,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7512784438179218061"
-          },
-          "tiktok": {
-            "id": 450530572,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2863944980265546938"
-          },
-          "threads": {
-            "id": 450530585,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8124122819339109118"
-          },
-          "fb_story": {
-            "id": 450530600,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8760053272039833360"
-          }
-        },
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7512784438179218061",
-        "youtube_title": "ناسٌ عليهم قُمُصٌ قصيرة ورجلٌ يجرّ قميصه… فبماذا فسّرها النبي ﷺ؟ | الحديث 23 من صحيح البخاري",
-        "first_comment": true,
-        "telegram_jobs": [
-          "20261202T063903-000-channel-bukhari-023.json",
-          "20261202T063903-001-channel-bukhari-023-text.json"
-        ]
-      },
-      "24": {
-        "slot": "2026-12-02T18:00:00+03:00",
-        "theme": "night",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 450530850,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-737218586817051766"
-          },
-          "tiktok": {
-            "id": 450530868,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8721281522790415375"
-          },
-          "threads": {
-            "id": 450530878,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4712015594551986764"
-          },
-          "fb_story": {
-            "id": 450530887,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3900099050980424131"
-          }
-        },
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-737218586817051766",
-        "youtube_title": "رجلٌ ينصح أخاه أن يترك الحياء… فماذا قال له النبي ﷺ؟ | الحديث 24 من صحيح البخاري",
-        "first_comment": true,
-        "telegram_jobs": [
-          "20261202T063903-002-channel-bukhari-024.json",
-          "20261202T063903-003-channel-bukhari-024-text.json"
-        ]
-      }
-    },
+    "scheduled": {},
     "notes": [
-      "2026-11-30 A: texts verified vs hadithprophet.com (Bukhari 23 باب تفاضل أهل الإيمان في الأعمال, 24 باب الحياء من الإيمان) + hadeethenc. No Ibn Uthaymeen sharh found (his alathar.net Bukhari lessons skip h20 -> h25); used Ibn Baz Sharh Sahih al-Bukhari (binbaz.org.sa audios/2124, lesson 02, same lesson covers h8-41). h23 54.1 s (clip pauses tightened with silenceremove to get under 55 s), h24 52.8 s. «عُمَر» clips (h23 matn1, h24 isnad) had the bracket direction, trimmed; check_vowel F2≈1110-1230 = unclear (pharyngeal ع), owner asked to listen.",
-      "2026-12-02 B: 09:25 check found no reply to the batch (msg 620 was the seerah Ok); owner then confirmed approval live in the session → both approved. h23 10:00 morning, h24 18:00 night: IG Reel+YT Short+FB Reel (first comment) + TikTok + Threads + FB Story, all accepted by Metricool; channel jobs queued."
+      "2026-12-02 A: texts verified vs hadithprophet.com + binbaz.org.sa transcript (Bukhari 25 باب فإن تابوا..., 26 باب من قال إن الإيمان هو العمل). No Ibn Uthaymeen sharh found online for h25/h26; used Ibn Baz: h25 from his شرح الأربعين النووية (binbaz.org.sa audios/1845, hadith 8 — his Bukhari lesson has no comment on h25), h26 from Sharh Sahih al-Bukhari lesson 02 (audios/2124). Lengths: h25 52.9 s (hook shortened to the question only, pt0 without spoken «قال الشيخ ابن باز», pauses tightened), h26 53.2 s. Name checks: ibn Umar → u OK; Abu Hurayrah → unclear, owner asked to listen."
     ],
-    "preview_message_ids": [
-      615,
-      616,
-      617
-    ],
-    "messages": [
-      {
-        "message_id": 620,
-        "date_utc": "2026-12-01T06:24:49Z",
-        "text": "Ok",
-        "reply_to_message_id": null,
-        "note": "bare Ok after the seerah ep05 request (used there); not counted by the 09:25 run"
-      },
-      {
-        "source": "live session reply",
-        "date_utc": "2026-12-02T06:37:00Z",
-        "text": "وافقت على أني فقط ابدأ بالجدول.",
-        "note": "owner confirmed approval of the batch = both approved (used)"
-      }
-    ]
+    "preview_message_ids": [],
+    "messages": []
   },
   "rejected_notes": {},
   "telegram_chat_id": "6875821347",
@@ -166,7 +85,8 @@
       ],
       "preview_message_ids": [],
       "notes": [
-        "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622."
+        "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622.",
+        "2026-12-02 S2: no reply to script msg 622 (msg 623 «Ok» replied to 617 = hadith batch, not counted). Sent one reminder; video not produced."
       ],
       "messages": []
     },

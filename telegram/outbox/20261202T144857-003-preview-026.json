@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/2dcf0ff4a8c3747619e0d869e20b4b90afff4e06/videos/bukhari-026.mp4",
+  "caption": "(٢/٢) الحديث رقم 26 — أيُّ العمل أفضل؟ — يُنشر الجمعة ١٨:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "preview-026"
+}
