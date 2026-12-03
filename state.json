@@ -73,8 +73,8 @@
    "approved": "2026-11-11",
    "metricool_uuid": "-1903460450320038547"
   },
-  "next_episode": 6,
-  "next_topic": "في كفالة عمّه أبي طالب ثم رحلته معه إلى الشام وقصة بحيرا الراهب — حسب ترتيب الرحيق المختوم («إلى عمّه الشفيق» ثم «بحيرا الراهب»)",
+  "next_episode": 7,
+  "next_topic": "حرب الفجار — حسب ترتيب الرحيق المختوم",
   "days": [
    "Tue",
    "Thu"
@@ -83,7 +83,7 @@
   "pending": {
    "episode": 6,
    "publish_date": "2026-12-03",
-   "status": "video_sent",
+   "status": "scheduled",
    "script_message_ids": [
     622
    ],
@@ -95,7 +95,8 @@
     "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622.",
     "2026-12-02 S2: no reply to script msg 622 (msg 623 «Ok» replied to 617 = hadith batch, not counted). Sent one reminder; video not produced.",
     "2026-12-03 S3 09:25 run: status was script_sent, stopped. Owner then said (live chat) he had approved: msgs 629/630 'Ok' (script approved after S2 had run). Owner chose: produce now and send preview, schedule today after his ok. S2 done live: 4 images gpt-image-2.5-sunburst 1 take each (no faces/text/crosses), 21 clips eleven_v4 1 take each; s05 بُصْرى bracket direction trimmed, check_vowel = u. Rendered 161.5 s, 14.2 MB.",
-    "2026-12-03: preview sent live (msgs 631 video, 632 ask). 10:00 slot missed; on owner's ok schedule today 18:00 Europe/Istanbul (Telegram channel --not-before 14:55Z)."
+    "2026-12-03: preview sent live (msgs 631 video, 632 ask). 10:00 slot missed; on owner's ok schedule today 18:00 Europe/Istanbul (Telegram channel --not-before 14:55Z).",
+    "2026-12-03: owner approved the video in live chat and asked to publish in an hour → scheduled 11:30 Europe/Istanbul on all platforms; Telegram channel --not-before 08:25Z."
    ],
    "messages": [
     {
@@ -209,6 +210,21 @@
    "telegram_job_rest": "20261201T062811-001-seerah-ep05-rest.json",
    "approved": "2026-12-01 (Telegram msg 620)",
    "video_commit": "ae072ad1cf8edab8e1e50b6269e710eee35345fb"
+  },
+  "ep06": {
+   "publish_at": "2026-12-03T11:30:00+03:00",
+   "metricool_post_id": 452115232,
+   "metricool_uuid": "3901173688088609223",
+   "metricool_tiktok_post_id": 452115246,
+   "metricool_tiktok_uuid": "466015027497356136",
+   "metricool_threads_post_id": 452115260,
+   "metricool_fb_story_post_id": 452115268,
+   "youtube_title": "لماذا خرج راهبٌ لا يخرج لأحد فأخذ بيد غلامٍ من مكة؟ | السيرة النبوية للأطفال – الحلقة 6",
+   "first_comment": "ماذا تعلّمت من رعاية أبي طالب لابن أخيه اليتيم؟ 👇",
+   "telegram_job": "20261203T072323-000-seerah-ep06.json",
+   "telegram_job_rest": "20261203T072323-001-seerah-ep06-rest.json",
+   "approved": "2026-12-03 (owner, live chat: «نعم وافقت عليها. انشرها بعد ساعة»)",
+   "video_commit": "bc41cd05577be19ee3508d04d5b4505b32cdb912"
   }
  },
  "stories": {
