@@ -1,0 +1,11 @@
+{
+ "job": "20261203T071206-000-seerah-ep06-preview.json",
+ "ref": "seerah-ep06-preview",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-03T07:13:11Z",
+ "message_id": 631,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
