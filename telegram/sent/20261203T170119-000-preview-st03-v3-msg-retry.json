@@ -1,0 +1,11 @@
+{
+ "job": "20261203T170119-000-preview-st03-v3-msg-retry.json",
+ "ref": "preview-st03-v3-msg-retry",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-03T17:02:23Z",
+ "message_id": 637,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
