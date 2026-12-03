@@ -83,15 +83,19 @@
   "pending": {
    "episode": 6,
    "publish_date": "2026-12-03",
-   "status": "script_approved",
+   "status": "video_sent",
    "script_message_ids": [
     622
    ],
-   "preview_message_ids": [],
+   "preview_message_ids": [
+    631,
+    632
+   ],
    "notes": [
     "2026-12-01 S1: wrote ep06 (كفالة أبي طالب + بحيرا الراهب) from الرحيق المختوم «إلى عمّه الشفيق» + «بحيرا الراهب», Bahira sentences checked against Tirmidhi 3620; weak/munkar parts left out. Closing line → Tuesday + follow line. 4 new image prompts (caravan_sham, busra_cell, camp_busra, aqaba_pass), no people/faces. Script sent: msg 622.",
     "2026-12-02 S2: no reply to script msg 622 (msg 623 «Ok» replied to 617 = hadith batch, not counted). Sent one reminder; video not produced.",
-    "2026-12-03 S3 09:25 run: status was script_sent, stopped. Owner then said (live chat) he had approved: msgs 629/630 'Ok' (script approved after S2 had run). Owner chose: produce now and send preview, schedule today after his ok. S2 done live: 4 images gpt-image-2.5-sunburst 1 take each (no faces/text/crosses), 21 clips eleven_v4 1 take each; s05 بُصْرى bracket direction trimmed, check_vowel = u. Rendered 161.5 s, 14.2 MB."
+    "2026-12-03 S3 09:25 run: status was script_sent, stopped. Owner then said (live chat) he had approved: msgs 629/630 'Ok' (script approved after S2 had run). Owner chose: produce now and send preview, schedule today after his ok. S2 done live: 4 images gpt-image-2.5-sunburst 1 take each (no faces/text/crosses), 21 clips eleven_v4 1 take each; s05 بُصْرى bracket direction trimmed, check_vowel = u. Rendered 161.5 s, 14.2 MB.",
+    "2026-12-03: preview sent live (msgs 631 video, 632 ask). 10:00 slot missed; on owner's ok schedule today 18:00 Europe/Istanbul (Telegram channel --not-before 14:55Z)."
    ],
    "messages": [
     {
@@ -109,7 +113,8 @@
    ],
    "reminder_message_ids": [
     628
-   ]
+   ],
+   "publish_slot": "18:00"
   },
   "compilation_overrides": {
    "2026-11-22": [
