@@ -1,0 +1,334 @@
+{
+ "episode": 7,
+ "title": "حرب الفِجار وحِلف الفُضول",
+ "series_label": "السيرة النبوية · الحلقة ٧",
+ "sources": [
+  "الرحيق المختوم للمباركفوري — «المولد وأربعون عامًا قبل النبوة»: «حرب الفجار» ثم «حلف الفضول» (وفيه حديث: «لقد شهدت في دار عبد الله بن جدعان حلفًا…»؛ وأحال المؤلف على سيرة ابن هشام ١/١٨٤–١٨٧ و١/١١٣، ١٣٥)",
+  "سيرة ابن هشام — حرب الفجار وحلف الفضول (أصل ما في الرحيق المختوم)"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "احمد النبرة العميقة الدافئة"
+  },
+  "maryam": {
+   "voice_id": "NQyF5U0t336unYhQXcuv",
+   "name": "Mimi"
+  },
+  "omar": {
+   "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+   "name": "Salama"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "majlis": {
+   "file": "../assets/majlis.png",
+   "reuse": true
+  },
+  "kaaba": {
+   "file": "../ep01/img/kaaba.png",
+   "reuse": true
+  },
+  "mecca_dusk": {
+   "file": "../ep05/img/mecca_dusk.png",
+   "reuse": true
+  },
+  "mecca_dawn": {
+   "file": "../ep02/img/mecca_dawn.png",
+   "reuse": true
+  },
+  "fijar_plain": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A wide open desert plain between low rocky hills in old Arabia, seen from very far away and above: two distant groups of tiny faceless figures in robes facing each other across the plain, clouds of dust rising between them, a few spears as thin lines, no fighting shown up close, no blood. Dramatic warm afternoon light, the upper part of the frame is open sky. Palette of sand, ochre, amber and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "quiver_arrows": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close still life: an old leather quiver full of wooden arrows with feather fletchings, and a small bundle of loose arrows tied with a cord, resting on a flat rock in the desert, a simple wooden bow leaning beside it, soft dust in the warm light. No people, no hands. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "zubaid_goods": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An old Meccan market corner in warm afternoon light: bundles of trade goods, rolled cloth, sacks and clay jars unloaded beside a kneeling camel, simple mud-brick houses and the rocky hills of Mecca behind. No people visible. Palette of sand, terracotta, ochre and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "abu_qubays": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The rocky mountain of Abu Qubays rising above old Mecca at sunset, seen from far away: on the very top a single tiny figure in a robe seen from behind with one arm raised, calling out over the valley; the small houses of Mecca and the simple cube of the Kaaba far below in the valley. Dramatic sky of orange and violet. The figure is tiny and faceless. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "dar_judan": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The courtyard of a large old Meccan house at night, lit by several oil lamps: carpets and cushions arranged in a circle, a group of tiny faceless men in robes and turbans seated together in a council seen from far away and above, a starry dark blue sky over the walls, a solemn mood of making a pact. Palette of warm lamp gold, terracotta and deep blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "majlis",
+   "cam": "children",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، رجلٌ جاءَ مكّةَ ببضاعةٍ فظُلِم، فصعِدَ جبلًا ونادى رافعًا صوتَه… فهل نصرَه أحد؟",
+     "bubble": [
+      "رجلٌ ظُلم فصعد جبلًا ونادى…",
+      "فهل نصره أحد؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "نعم يا عُمَر، وحكايتُه تبدأُ بحرب. فاسمعوا.",
+     "bubble": [
+      "نعم… وحكايته تبدأ بحرب",
+      "فاسمعوا يا أولادي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "fijar_plain",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "لمّا كانَ النبيُّ صلّى اللهُ عليهِ وسلَّم في الخامسةَ عشرةَ من عُمُرِه، كانت حربُ الفِجارِ بينَ قُرَيشٍ ومَن معهم من كِنانة، وبينَ قَيْسِ عَيْلان.",
+     "caption": "١٥ سنة… حربُ الفِجار"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "fijar_plain",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكانَ الظَّفَرُ في أوّلِ النّهارِ لقَيْسٍ على كِنانة، حتى إذا كانَ وسَطُ النّهارِ كانَ الظَّفَرُ لكِنانةَ على قَيْس.",
+     "caption": "أولُ النهار لقيس… ووسطُه لكنانة"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، لماذا سُمِّيَت حربَ الفِجار؟",
+     "bubble": [
+      "يا أبي، لماذا سُمّيت",
+      "حربَ الفِجار؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "لانتهاكِ حُرُماتِ الحَرَمِ والأشهُرِ الحُرُمِ فيها.",
+     "bubble": [
+      "لانتهاك حُرمات الحَرَم",
+      "والأشهُرِ الحُرُم فيها"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "quiver_arrows",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وقد حضرَ هذه الحربَ رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم، وكانَ يُنَبِّلُ على عُمومتِه.",
+     "caption": "كان يُنبِّل على عمومته"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، ما معنى يُنَبِّل؟",
+     "bubble": [
+      "يا أبي،",
+      "ما معنى يُنبِّل؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "أي يُجهِّزُ لهم النَّبْلَ، وهي السِّهام، ليرموا بها.",
+     "bubble": [
+      "أي يُجهّز لهم النَّبل",
+      "وهي السهام، ليرموا بها"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "mecca_dusk",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وعلى أثَرِ هذه الحرب، وقعَ حِلْفُ الفُضول.",
+     "caption": "حِلفُ الفُضول"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "image": "zubaid_goods",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ويُقالُ في سببِ هذا الحِلف: إنّ رجلًا من زَبِيدٍ قدِمَ مكّةَ ببضاعة، واشتراها منه العاصُ بنُ وائلٍ السَّهْمي، وحبَسَ عنه حقَّه.",
+     "caption": "وحبس عنه حقّه"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "image": "kaaba",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فاستعدى عليه الأحلافَ من قُرَيش، فلم يكترثوا له.",
+     "caption": "فلم يكترثوا له"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "image": "abu_qubays",
+   "cam": "tilt_down",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فعلا جبلَ أبي قُبَيْس، ونادى بأشعارٍ يصِفُ فيها ظُلامتَه، رافعًا صوتَه.",
+     "caption": "فعلا جبل أبي قُبيس…"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "image": "dar_judan",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فمشى في ذلك الزُّبَيْرُ بنُ عبدِ المُطَّلِب.",
+     "caption": "فمشى في ذلك الزُّبير بن عبد المطلب"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "image": "dar_judan",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فتداعَت قبائلُ من قُرَيش، فاجتمعوا في دارِ عبدِ اللهِ بنِ جُدْعانَ التَّيْمي، لسِنِّه وشرفِه.",
+     "caption": "في دار عبد الله بن جُدعان"
+    },
+    {
+     "who": "father",
+     "tts": "فتعاقدوا وتعاهدوا على ألّا يجدوا بمكّةَ مظلومًا، من أهلِها وغيرِهم من سائرِ النّاس، إلّا قاموا معه، حتى تُرَدَّ عليه مَظْلِمتُه.",
+     "caption": "لا يجدون مظلومًا إلا قاموا معه"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "image": "zubaid_goods",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فقاموا إلى العاصِ بنِ وائل، فانتزعوا منه حقَّ الزَّبِيدي.",
+     "caption": "فانتزعوا منه حقّ الزَّبيدي"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "image": "mecca_dawn",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وشهِدَ هذا الحِلفَ رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم، وقالَ بعدَ أن أكرمَه اللهُ بالرسالة:",
+     "caption": "وشهده رسول الله ﷺ"
+    },
+    {
+     "who": "father",
+     "tts": "لقد شهِدتُ في دارِ عبدِ اللهِ بنِ جُدْعانَ حِلفًا ما أُحِبُّ أنّ لي به حُمْرَ النَّعَم، ولو أُدْعى به في الإسلامِ لأجَبْت.",
+     "caption": "«ولو أُدعى به في الإسلام لأجبت»"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، وما حُمْرُ النَّعَم؟",
+     "bubble": [
+      "يا أبي،",
+      "وما حُمْرُ النَّعَم؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "الإبلُ الحُمْر، وكانت أنفَسَ أموالِ العرب.",
+     "bubble": [
+      "الإبلُ الحُمر",
+      "أنفسُ أموال العرب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "image": "majlis",
+   "cam": "wide",
+   "end_card": "تابعنا لتسمع البقية",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "وماذا حدثَ بعدَ ذلك يا أبي؟",
+     "bubble": [
+      "وماذا حدث بعد ذلك",
+      "يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+     "bubble": [
+      "هذه حكايةُ الخميس إن شاء الله",
+      "فتابِعونا حتى لا تفوتَكم"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "planned_slot": "2026-12-08 (Tuesday) 10:00 Europe/Istanbul",
+  "needs_owner_approval": true
+ },
+ "closing_line_rule": "Aired Tuesday → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+ "notes": [
+  "2026-12-03 S1: narration follows الرحيق المختوم wording (shamela.ws/book/9820/47–48, checked phrase by phrase): «ولخمس عشرة من عمره… كانت حرب الفجار بين قريش ومن معهم من كنانة وبين قيس عيلان»، «حرب بن أمية لمكانته فيهم سنًا وشرفًا»، «الظفر في أول النهار لقيس…»، «لانتهاك حرمات الحرم والأشهر الحرم»، «ينبل على عمومته أي يجهز لهم النبل للرمي»، «على أثر هذه الحرب… في ذي القعدة في شهر حرام»، the Zubaidi story («قدم مكة ببضاعة… وحبس عنه حقه… فاستعدى عليه الأحلاف… فعلا جبل أبي قبيس… ما لهذا مترك؟… فانتزعوا منه حق الزبيدي») and the hadith «لقد شهدت في دار عبد الله بن جدعان حلفًا…». The age follows the Raheeq (15; Ibn Ishaq has 20 — not mentioned). Left out: Harb ibn Umayya as leader, «في ذي القعدة في شهر حرام», «ما لهذا مترك؟» (would need a word explanation),  the list of the five clans and the five Ahlaf (kept «منهم بنو هاشم» / «الأحلاف من قريش») to keep it short for children; the poems.",
+  "Majlis explanations (word rule): يُنبِّل (Raheeq: يجهز لهم النبل للرمي), حمر النعم (= الإبل الحمر، أنفس أموال العرب — the usual explanation in the shuruh).",
+  "No image depicts the Prophet ﷺ or any face: the battle only as tiny distant groups and dust, a still life of quiver and arrows, an empty market corner, one tiny figure from behind on Abu Qubays (the Zubaidi), a far-away faceless council in Ibn Jud'an's courtyard.",
+  "For S2 (Pronunciation of names): «الفِجار» (i), «قُرَيش» (u), «كِنانة» (i), «قَيْس عَيْلان» (a), «حَرْب بن أُمَيّة», «زَبِيد» (a), «العاص بن وائل السَّهْمي», «أبي قُبَيْس» (u), «الزُّبَيْر» (u), «جُدْعان» (u), «حُمْر النَّعَم» (u). Next topic in الرحيق المختوم: «حياة الكدح» (رعي الغنم) ثم الخروج إلى الشام في مال خديجة."
+ ],
+ "timing": {
+  "lead": 0.3,
+  "gap": 0.3,
+  "tail": 0.35
+ }
+}
