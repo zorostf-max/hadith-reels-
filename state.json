@@ -83,7 +83,7 @@
   "pending": {
    "episode": 6,
    "publish_date": "2026-12-03",
-   "status": "scheduled",
+   "status": "published",
    "script_message_ids": [
     622
    ],
@@ -224,7 +224,13 @@
    "telegram_job": "20261203T072323-000-seerah-ep06.json",
    "telegram_job_rest": "20261203T072323-001-seerah-ep06-rest.json",
    "approved": "2026-12-03 (owner, live chat: «نعم وافقت عليها. انشرها بعد ساعة»)",
-   "video_commit": "bc41cd05577be19ee3508d04d5b4505b32cdb912"
+   "video_commit": "bc41cd05577be19ee3508d04d5b4505b32cdb912",
+   "youtube_id": "T8nqlS3BlNo",
+   "telegram_channel_msgs": [
+    62,
+    63
+   ],
+   "published_check": "2026-12-03 11:32: FB reel, YT short, TikTok, Threads, FB story published; Instagram publishing; Telegram channel sent."
   }
  },
  "stories": {
