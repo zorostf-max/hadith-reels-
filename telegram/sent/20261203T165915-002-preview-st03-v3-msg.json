@@ -1,0 +1,11 @@
+{
+ "job": "20261203T165915-002-preview-st03-v3-msg.json",
+ "ref": "preview-st03-v3-msg",
+ "method": "sendMessage",
+ "ok": false,
+ "sent_at": "2026-12-03T17:01:05Z",
+ "message_id": null,
+ "message_ids": null,
+ "error": "<urlopen error [Errno 104] Connection reset by peer>",
+ "fallback_used": false
+}

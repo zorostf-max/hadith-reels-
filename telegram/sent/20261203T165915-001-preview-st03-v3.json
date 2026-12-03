@@ -1,0 +1,11 @@
+{
+ "job": "20261203T165915-001-preview-st03-v3.json",
+ "ref": "preview-st03-v3",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-03T17:01:01Z",
+ "message_id": 636,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
