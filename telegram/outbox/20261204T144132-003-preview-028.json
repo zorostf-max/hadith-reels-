@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-028.mp4",
+  "caption": "(٢/٢) الحديث رقم 28 — إفشاء السلام على من عرفت ومن لم تعرف — يُنشر الاثنين ٦:٠٠ مساءً"
+ },
+ "ref": "preview-028",
+ "fallback_text": "(٢/٢) الحديث رقم 28 — إفشاء السلام — الفيديو: https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-028.mp4"
+}
