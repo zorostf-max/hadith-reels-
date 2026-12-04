@@ -215,7 +215,7 @@
   "pending": {
    "story": 3,
    "publish_date": "2026-12-05",
-   "status": "video_sent",
+   "status": "skipped",
    "script_message_ids": [
     604,
     605,
@@ -230,7 +230,8 @@
     "2026-11-27 T2: owner said no (msg 590): one part, full hadith, nothing omitted, YouTube = complete normal video (not Shorts). Rewrote stories/st03/script.json as a single episode (st03b removed), added benefit 8 (third infant, Dorar sharh) to benefits.json, re-sent the script; moved to Sat 2026-12-05 (cannot be produced before tonight's T3). format=single → T2 makes episode.mp4 (all platforms except YouTube; Facebook as POST if > 90 s) + long.mp4 (YouTube, normal video); no full.mp4, no Part 2.",
     "2026-11-28 (live chat with the owner, 11:50 Istanbul): owner approved the revised script («السيناريو تمام») and asked to make the video today and publish TODAY (Sat 2026-11-28), not 12-05. 11:00 had passed, so proposed 18:00 episode (Instagram Reel, TikTok, Threads, Telegram, Facebook POST since > 90 s; Facebook Story) + 20:00 long video on YouTube. Produced episode.mp4 (3:07) + long.mp4; needs the owner's ok on the preview before scheduling.",
     "2026-11-28: owner (live chat): «هناك خطأ في كلمة امة» → «أَمَة» was voiced as «أُمّة»; regenerated st03 s15, s16 and st03_benefits s09 with a bracket direction (amah), re-rendered episode.mp4 (3:08) + long.mp4 (9:33), re-sent previews 610/611.",
-    "2026-12-03 T1 (Thursday run): story 3 was never scheduled for 2026-11-28 (no approval of previews 610/611; nothing in Metricool), so it is carried over to Sat 2026-12-05 instead of writing a new story. Script already approved and videos made (format single: episode.mp4 + long.mp4), so the previews were re-sent with the new date: msgs 636 (episode video) + 637 (approval message with long.mp4 link). Friday T3: count replies after 636 only (seerah ep07 script is msg 635). No pending_part2 (single format). next_story stays 3 until scheduled."
+    "2026-12-03 T1 (Thursday run): story 3 was never scheduled for 2026-11-28 (no approval of previews 610/611; nothing in Metricool), so it is carried over to Sat 2026-12-05 instead of writing a new story. Script already approved and videos made (format single: episode.mp4 + long.mp4), so the previews were re-sent with the new date: msgs 636 (episode video) + 637 (approval message with long.mp4 link). Friday T3: count replies after 636 only (seerah ep07 script is msg 635). No pending_part2 (single format). next_story stays 3 until scheduled.",
+    "2026-12-04 T3 (Fri 23:24): owner rejected the videos (msg 639, reply to 637): pronunciation error in the last sentence — after «الأَمَة» the narrator says «سَرَق» instead of «سَرَقَتْ» (feminine). Status skipped; nothing scheduled for 2026-12-05. Next T1/T2 must fix that clip (regenerate the line with «سَرَقَتْ», check it), re-render episode.mp4 + long.mp4 (check the benefits video too) and re-send for approval. Msg 640 «Ok» replied to 627 (hadith batch), not this story."
    ],
    "messages": [
     {
@@ -238,6 +239,12 @@
      "date_utc": "2026-11-26T17:05:36Z",
      "reply_to": 588,
      "text": "No اريدك ان تجعلها جزءا واحدا وتنشرها على اليوتيوب كامله تمام مو شرطات والباقي مواقع شرطه وارجع المحذوف لا تحذف شيء"
+    },
+    {
+     "message_id": 639,
+     "date_utc": "2026-12-03T17:04:21Z",
+     "reply_to": 637,
+     "text": "No هناك خطا خطا في اخر جمله يعني بعد الامه تقول ان الامه هي الامه سرقت انت عم تقول سرق في خطا بالتشكيل"
     }
    ],
    "format": "single",
