@@ -99,6 +99,7 @@ Runs **the evening before** the publishing day (Friday ~23:23 Istanbul). **Weekl
 2. Refresh the inbox; read replies after `preview_message_ids[0]`; save them.
 3. `ok` → Metricool `createScheduledPost` (blogId `state.json → metricool_blog_id`), ONE post, providers instagram + youtube (TikTok gets its own post, see below), **the publishing day 11:00 Europe/Istanbul**:
    - media: commit-pinned raw URL of `episode.mp4`; text: `caption.txt` as-is; `videoThumbnailUrl`: commit-pinned raw URL of `cover.jpg` (only if the file exists)
+   - **Instagram Story for the «القصص» highlight (owner, 2026-12-05):** schedule one more SEPARATE post at Part 1's time: providers instagram only, instagramData `{"type":"STORY"}`, media = the commit-pinned raw URL of `cover.jpg` (an image: Stories take at most 60 s of video), no text; skip if it fails. In the owner's confirmation add: «📌 أضف ستوري القصة إلى الهايلايت "القصص" من تطبيق إنستغرام».
    - instagramData `{"type":"REEL","showReelOnFeed":true}`
    - youtubeData `{"title":"<curiosity hook> | قصة من صحيح البخاري" (≤100 chars; a striking moment then a question or a surprise, like «ثلاثة رجال سدّت عليهم صخرةٌ باب الغار… فكيف نجوا؟ 😳 | قصة من صحيح البخاري»; only what the hadith says),"type":"short","privacy":"public","category":"EDUCATION","madeForKids":false,"tags":[...]}`
    - tiktokData `{"title":"<same hook, shorter>","privacyOption":"PUBLIC_TO_EVERYONE","autoAddMusic":false}`

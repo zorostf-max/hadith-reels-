@@ -293,7 +293,9 @@ class Episode:
         if nxt and t > end - XF:
             k = smooth((t - (end - XF)) / XF)
             img = Image.blend(img, self.scene_frame(nxt, 0.0), k)
-        f = min(t / 0.4, (self.total - t) / 0.6, 1.0)
+        # No fade-in from dark at the start (owner, 2026-12-05): Instagram uses frame 0 as the
+        # reel's feed thumbnail, so the first frame must be the picture itself. Fade out only.
+        f = min((self.total - t) / 0.6, 1.0)
         if f < 1:
             img = Image.blend(Image.new("RGB", (W, H), (8, 12, 26)), img, max(0.0, f))
         return img
