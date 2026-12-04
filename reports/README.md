@@ -29,3 +29,8 @@ Every **Sunday ~20:41 Istanbul** a scheduled run sends the owner ONE Arabic Tele
 ```
 
 Base every sentence on the numbers you fetched; if a platform's data failed, say so in one line and continue with the others.
+
+## Experiment review — 12-hour gap (owner's decision 2026-12-05)
+
+From Monday 2026-12-07 the two hadith videos of a day go out at 08:00 and 20:00 (before: 10:00 / 18:00). In the report of **Sunday 2026-12-20** (and 2026-12-13 as a first look) add a section «تجربة الفارق ١٢ ساعة»: for every hadith day since 2026-12-07 list the views of the 1st and 2nd video on Instagram (`IGRE23`) and YouTube (`YTVP06`), and the average of «الثاني ÷ الأول». Before the change the 2nd video got ~10% of the 1st. Verdict rule from `state.json → experiment_12h_gap`: ≥ 50% → keep two videos a day; still ~10% → propose one video a day at 18:00 (the 2nd hadith to TikTok + Telegram only). Never change the schedule yourself; only report and recommend.
+

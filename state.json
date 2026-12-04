@@ -48,14 +48,14 @@
  "telegram_chat_id": "6875821347",
  "metricool_blog_id": "7884161",
  "slots": [
-  "10:00",
-  "18:00"
+  "08:00",
+  "20:00"
  ],
  "timezone": "Europe/Istanbul",
  "telegram_last_update_id": 81690007,
  "slot_themes": {
-  "10:00": "morning",
-  "18:00": "night"
+  "08:00": "morning",
+  "20:00": "night"
  },
  "telegram_channel": "@HadithDailyAr",
  "publish_days": [
@@ -316,5 +316,13 @@
    "facebook_full": "11:00",
    "youtube_long": "20:00"
   }
+ },
+ "experiment_12h_gap": {
+  "decided": "2026-12-05 (owner)",
+  "what": "hadith days Mon/Wed/Fri: 2 videos at 08:00 and 20:00 Istanbul (12 h apart) instead of 10:00 / 18:00",
+  "first_day": "2026-12-07",
+  "review_on": "2026-12-20 (weekly report)",
+  "metric": "views of the 2nd video of the day as % of the 1st, on Instagram and YouTube (before: ~10%)",
+  "rule": ">= 50% keep two videos; stays ~10% -> one video a day at 18:00, the 2nd hadith to TikTok + Telegram only"
  }
 }
