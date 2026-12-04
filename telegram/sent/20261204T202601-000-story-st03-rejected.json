@@ -1,0 +1,11 @@
+{
+ "job": "20261204T202601-000-story-st03-rejected.json",
+ "ref": "story-st03-rejected",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-04T20:27:14Z",
+ "message_id": 645,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
