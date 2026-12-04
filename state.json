@@ -24,7 +24,9 @@
   21,
   22,
   23,
-  24
+  24,
+  25,
+  26
  ],
  "pending_batch": {
   "publish_date": "2026-12-04",
@@ -32,19 +34,89 @@
    25,
    26
   ],
-  "status": "awaiting",
-  "approved": [],
+  "status": "done",
+  "approved": [
+   25,
+   26
+  ],
   "rejected": [],
-  "scheduled": {},
+  "scheduled": {
+   "25": {
+    "slot": "2026-12-04T10:00:00+03:00",
+    "theme": "morning",
+    "metricool": {
+     "ig_yt_fb": {
+      "id": 453653276,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2217623325401330000"
+     },
+     "tiktok": {
+      "id": 453653290,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1216933169850368132"
+     },
+     "threads": {
+      "id": 453653302,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-6843068612661654996"
+     },
+     "fb_story": {
+      "id": 453653315,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3157584781670396902"
+     }
+    },
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2217623325401330000",
+    "youtube_title": "ما الذي يعصم دماء الناس وأموالهم؟ النبي ﷺ يجيب: «حتى يشهدوا…» | الحديث 25 من صحيح البخاري",
+    "first_comment": true,
+    "telegram_jobs": [
+     "20261204T062909-000-channel-bukhari-025.json",
+     "20261204T062909-001-channel-bukhari-025-text.json"
+    ]
+   },
+   "26": {
+    "slot": "2026-12-04T18:00:00+03:00",
+    "theme": "night",
+    "metricool": {
+     "ig_yt_fb": {
+      "id": 453653570,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3187502339384324559"
+     },
+     "tiktok": {
+      "id": 453653580,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=6759425014043657133"
+     },
+     "threads": {
+      "id": 453653591,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=963182326479406873"
+     },
+     "fb_story": {
+      "id": 453653603,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=6602746603694606415"
+     }
+    },
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3187502339384324559",
+    "youtube_title": "سُئل النبي ﷺ: أيُّ العمل أفضل؟ فبماذا أجاب؟ | الحديث 26 من صحيح البخاري",
+    "first_comment": true,
+    "telegram_jobs": [
+     "20261204T062909-002-channel-bukhari-026.json",
+     "20261204T062909-003-channel-bukhari-026-text.json"
+    ]
+   }
+  },
   "notes": [
-   "2026-12-02 A: texts verified vs hadithprophet.com + binbaz.org.sa transcript (Bukhari 25 باب فإن تابوا..., 26 باب من قال إن الإيمان هو العمل). No Ibn Uthaymeen sharh found online for h25/h26; used Ibn Baz: h25 from his شرح الأربعين النووية (binbaz.org.sa audios/1845, hadith 8 — his Bukhari lesson has no comment on h25), h26 from Sharh Sahih al-Bukhari lesson 02 (audios/2124). Lengths: h25 52.9 s (hook shortened to the question only, pt0 without spoken «قال الشيخ ابن باز», pauses tightened), h26 53.2 s. Name checks: ibn Umar → u OK; Abu Hurayrah → unclear, owner asked to listen."
+   "2026-12-02 A: texts verified vs hadithprophet.com + binbaz.org.sa transcript (Bukhari 25 باب فإن تابوا..., 26 باب من قال إن الإيمان هو العمل). No Ibn Uthaymeen sharh found online for h25/h26; used Ibn Baz: h25 from his شرح الأربعين النووية (binbaz.org.sa audios/1845, hadith 8 — his Bukhari lesson has no comment on h25), h26 from Sharh Sahih al-Bukhari lesson 02 (audios/2124). Lengths: h25 52.9 s (hook shortened to the question only, pt0 without spoken «قال الشيخ ابن باز», pauses tightened), h26 53.2 s. Name checks: ibn Umar → u OK; Abu Hurayrah → unclear, owner asked to listen.",
+   "2026-12-04 B: owner replied «Ok» (msg 640) to the batch message 627 → both approved. h25 10:00 morning, h26 18:00 night: IG Reel+YT Short+FB Reel (first comment) + TikTok + Threads + FB Story, all accepted by Metricool; channel jobs queued."
   ],
   "preview_message_ids": [
    625,
    626,
    627
   ],
-  "messages": []
+  "messages": [
+   {
+    "message_id": 640,
+    "date_utc": "2026-12-04T04:54:56Z",
+    "reply_to_message_id": 627,
+    "text": "Ok"
+   }
+  ]
  },
  "rejected_notes": {},
  "telegram_chat_id": "6875821347",
