@@ -1,0 +1,11 @@
+{
+ "job": "20261205T053659-001-preview-st03-redo-msg.json",
+ "ref": "preview-st03-redo-msg",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-05T05:38:00Z",
+ "message_id": 647,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
