@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/afa9c41a2fb76cd1df0117600071767f71257050/stories/st03/episode.mp4",
+  "caption": "🎬 القصة ٣ — جُريج العابد والرضيع الذي تكلّم (بعد التصحيح: النص مشكَّل بالكامل، «الأَمَهْ» و«سَرَقْتِ» صُحِّحتا)",
+  "supports_streaming": true
+ },
+ "ref": "preview-st03-redo"
+}
