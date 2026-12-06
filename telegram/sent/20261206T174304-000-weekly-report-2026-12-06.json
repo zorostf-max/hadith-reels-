@@ -1,0 +1,11 @@
+{
+ "job": "20261206T174304-000-weekly-report-2026-12-06.json",
+ "ref": "weekly-report-2026-12-06",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-06T17:44:03Z",
+ "message_id": 651,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
