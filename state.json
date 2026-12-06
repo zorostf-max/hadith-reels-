@@ -129,18 +129,31 @@
     5,
     6
    ],
-   "status": "sent",
+   "status": "scheduled",
    "preview_message_ids": [
     648
    ],
-   "messages": [],
+   "messages": [
+    {
+     "message_id": 649,
+     "date_utc": "2026-12-05T19:42:05Z",
+     "text": "Ok"
+    }
+   ],
    "video": "seerah/compilations/2026-12-06.mp4",
    "video_commit": "657b9823d337d8bc77443023225543b115ced35e",
    "description": "seerah/compilations/2026-12-06.txt",
    "duration_s": 307.1,
    "notes": [
-    "2026-12-05: C1 joined ep05 (Tue 12-01) + ep06 (Thu 12-03); ep05 closing day line + end card + follow button removed, ep06 title card removed, follow button only at the end, ep05's end fade trimmed so no dark gap; preview sent (msg 648)."
-   ]
+    "2026-12-05: C1 joined ep05 (Tue 12-01) + ep06 (Thu 12-03); ep05 closing day line + end card + follow button removed, ep06 title card removed, follow button only at the end, ep05's end fade trimmed so no dark gap; preview sent (msg 648).",
+    "2026-12-06: C2 owner approved (msg 649 'Ok'); scheduled YouTube-only (type video) 10:00 Istanbul, Metricool 456108339."
+   ],
+   "approved": "2026-12-05T19:42:05Z (msg 649: Ok)",
+   "publish_at": "2026-12-06T10:00:00+03:00",
+   "metricool_post_id": 456108339,
+   "metricool_uuid": "1351925257674247171",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1351925257674247171",
+   "youtube_title": "السيرة النبوية | الحلقتان 5 و6: وفاة آمنة وكفالة عبد المطلب وفي كفالة أبي طالب وقصة بحيرا الراهب"
   },
   "ep04": {
    "publish_at": "2026-11-26T10:00:00+03:00",
