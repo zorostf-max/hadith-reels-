@@ -64,5 +64,28 @@
       "note": "vidIQ out of credits"
     },
     "telegram_message_id": 612
+  },
+  {
+    "date": "2026-12-06",
+    "period": "2026-11-30/2026-12-06",
+    "instagram": {
+      "followers": null,
+      "views": 2993,
+      "reels": 8,
+      "avg_skip_rate_pct": 69.2
+    },
+    "youtube": {
+      "subscribers": null,
+      "views": 5764,
+      "videos": 8
+    },
+    "tiktok": {
+      "followers": 321,
+      "total_likes": 1000,
+      "views": 1738,
+      "videos": 8,
+      "note": "total_likes shown by vidIQ as 1K"
+    },
+    "telegram_message_id": 651
   }
 ]
