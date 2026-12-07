@@ -1,5 +1,5 @@
 {
- "next_hadith": 29,
+ "next_hadith": 31,
  "published": [
   1,
   2,
@@ -31,92 +31,24 @@
   28
  ],
  "pending_batch": {
-  "publish_date": "2026-12-07",
+  "publish_date": "2026-12-09",
   "hadiths": [
-   27,
-   28
+   29,
+   30
   ],
-  "status": "done",
-  "approved": [
-   27,
-   28
-  ],
+  "status": "awaiting",
+  "approved": [],
   "rejected": [],
-  "scheduled": {
-   "27": {
-    "slot": "2026-12-07T08:00:00+03:00",
-    "theme": "morning",
-    "main_post": {
-     "id": 457190209,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8023128589319258029",
-     "providers": [
-      "instagram",
-      "youtube",
-      "facebook"
-     ],
-     "firstComment": true
-    },
-    "tiktok": {
-     "id": 457190212,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=616803041003129121"
-    },
-    "threads": {
-     "id": 457190231,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8402519284244038603"
-    },
-    "facebook_story": {
-     "id": 457190244,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3199486289111399400"
-    },
-    "telegram_jobs": [
-     "20261207T043653-000-channel-bukhari-027.json",
-     "20261207T043653-001-channel-bukhari-027-text.json"
-    ]
-   },
-   "28": {
-    "slot": "2026-12-07T20:00:00+03:00",
-    "theme": "night",
-    "main_post": {
-     "id": 457190444,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-152580741804962741",
-     "providers": [
-      "instagram",
-      "youtube",
-      "facebook"
-     ],
-     "firstComment": true
-    },
-    "tiktok": {
-     "id": 457190455,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5340300057502987138"
-    },
-    "threads": {
-     "id": 457190463,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7324077130081193697"
-    },
-    "facebook_story": {
-     "id": 457190470,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=5157189663900387501"
-    },
-    "telegram_jobs": [
-     "20261207T043654-002-channel-bukhari-028.json",
-     "20261207T043654-003-channel-bukhari-028-text.json"
-    ]
-   }
-  },
+  "scheduled": {},
   "preview_message_ids": [
-   642,
-   643,
-   644
+   653,
+   654,
+   655
   ],
-  "messages": [
-   {
-    "source": "Claude session reply (owner, live)",
-    "date_utc": "2026-12-07T04:36:00Z",
-    "text": "انشرها"
-   }
-  ],
-  "note": "Approved by the owner in the Claude session at 07:36 Istanbul after the 07:25 check found no Telegram reply (msg 649 'Ok' belonged to the seerah compilation)."
+  "preview_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811",
+  "notes": [
+   "2026-12-07 A: 29 (morning, 54.4 s) + 30 (night, 50.0 s, مختصر to «تحت أيديكم»). Texts verified on sunnah.com; explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. Clips trimmed to fit 55 s (29 hook/pt0, 30 matn1/pt0), on-screen text matched."
+  ]
  },
  "rejected_notes": {},
  "telegram_chat_id": "6875821347",
@@ -155,15 +87,27 @@
   "pending": {
    "episode": 7,
    "publish_date": "2026-12-08",
-   "status": "script_sent",
+   "status": "video_sent",
    "script_message_ids": [
     635
    ],
-   "preview_message_ids": [],
-   "notes": [
-    "2026-12-03 S1: wrote ep07 (حرب الفجار + حلف الفضول) from الرحيق المختوم «حرب الفجار» + «حلف الفضول» (shamela 9820/47-48, phrase-checked); age 15 per Raheeq; 16 scenes, 265 spoken words (ep06: 252 w = 161 s). Closing line → Thursday + follow line. 5 new image prompts (fijar_plain, quiver_arrows, zubaid_goods, abu_qubays, dar_judan), no faces. Script sent: msg 635 (story 3 previews 636/637 follow it — a reply_to 635 or an ok naming the seerah is for ep07)."
+   "preview_message_ids": [
+    656,
+    657
    ],
-   "messages": []
+   "notes": [
+    "2026-12-03 S1: wrote ep07 (حرب الفجار + حلف الفضول) from الرحيق المختوم «حرب الفجار» + «حلف الفضول» (shamela 9820/47-48, phrase-checked); age 15 per Raheeq; 16 scenes, 265 spoken words (ep06: 252 w = 161 s). Closing line → Thursday + follow line. 5 new image prompts (fijar_plain, quiver_arrows, zubaid_goods, abu_qubays, dar_judan), no faces. Script sent: msg 635 (story 3 previews 636/637 follow it — a reply_to 635 or an ok naming the seerah is for ep07).",
+    "2026-12-07 S2: approved (msg 638 'Ok' reply to 635). Video rendered 162.3 s / 13.9 MB, cover.jpg, caption.txt; preview sent (msgs 656/657). Owner asked to listen to «عُمَر» (s01b) and «جُدعان» (s12a) — regeneration blocked."
+   ],
+   "messages": [
+    {
+     "message_id": 638,
+     "date_utc": "2026-12-03T17:03:48Z",
+     "text": "Ok",
+     "reply_to_message_id": 635
+    }
+   ],
+   "video_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811"
   },
   "compilation_overrides": {
    "2026-11-22": [
