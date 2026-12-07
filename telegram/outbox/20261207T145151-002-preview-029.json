@@ -1,9 +1,0 @@
-{
- "method": "sendVideo",
- "params": {
-  "chat_id": "6875821347",
-  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/6535ab6d6f28477c80d1669ddeaf45c301267811/videos/bukhari-029.mp4",
-  "caption": "(١/٢) الحديث رقم 29 — «يكفرن العشير، ويكفرن الإحسان» — يُنشر الأربعاء ٨:٠٠ صباحًا"
- },
- "ref": "preview-029"
-}
