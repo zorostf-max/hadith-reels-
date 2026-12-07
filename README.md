@@ -136,6 +136,12 @@ The voice often ignores the tashkeel on the FIRST letter of a name. For every cl
 | المُنَجِّد (الشيخ محمد صالح) | al-Munajjid | u (after al-) |
 | أُمّ أَيْمَن | Umm Ayman | u |
 | عبد المُطَّلِب | Abdul-Muttalib | u (after al-) |
+| قُرَيْش | Quraysh | u |
+| كِنانة، الفِجار | Kinaanah, al-Fijaar | i |
+| أبو قُبَيْس (جبل) | Abu Qubays | u |
+| الزُّبَيْر بن عبد المطلب | az-Zubayr | u (after al-) |
+| عبد الله بن جُدْعان | Jud'aan | u |
+| أبو ذَرّ | Abu Dharr | a |
 
 Add every new name you voice to this table (same commit), so later runs reuse it.
 
