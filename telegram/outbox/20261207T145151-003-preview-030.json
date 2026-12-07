@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/6535ab6d6f28477c80d1669ddeaf45c301267811/videos/bukhari-030.mp4",
+  "caption": "(٢/٢) الحديث رقم 30 — «إنك امرؤ فيك جاهلية» — يُنشر الأربعاء ٨:٠٠ مساءً"
+ },
+ "ref": "preview-030"
+}
