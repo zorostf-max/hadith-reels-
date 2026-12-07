@@ -1,0 +1,11 @@
+{
+ "job": "20261207T070609-002-tick.json",
+ "ref": "tick",
+ "method": "getMe",
+ "ok": false,
+ "sent_at": "2026-12-07T07:07:16Z",
+ "message_id": null,
+ "message_ids": null,
+ "error": "<urlopen error [Errno 104] Connection reset by peer>",
+ "fallback_used": false
+}
