@@ -26,7 +26,9 @@
   23,
   24,
   25,
-  26
+  26,
+  27,
+  28
  ],
  "pending_batch": {
   "publish_date": "2026-12-07",
@@ -34,15 +36,87 @@
    27,
    28
   ],
-  "status": "awaiting",
-  "approved": [],
+  "status": "done",
+  "approved": [
+   27,
+   28
+  ],
   "rejected": [],
-  "scheduled": {},
+  "scheduled": {
+   "27": {
+    "slot": "2026-12-07T08:00:00+03:00",
+    "theme": "morning",
+    "main_post": {
+     "id": 457190209,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8023128589319258029",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 457190212,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=616803041003129121"
+    },
+    "threads": {
+     "id": 457190231,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8402519284244038603"
+    },
+    "facebook_story": {
+     "id": 457190244,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3199486289111399400"
+    },
+    "telegram_jobs": [
+     "20261207T043653-000-channel-bukhari-027.json",
+     "20261207T043653-001-channel-bukhari-027-text.json"
+    ]
+   },
+   "28": {
+    "slot": "2026-12-07T20:00:00+03:00",
+    "theme": "night",
+    "main_post": {
+     "id": 457190444,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-152580741804962741",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 457190455,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5340300057502987138"
+    },
+    "threads": {
+     "id": 457190463,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=7324077130081193697"
+    },
+    "facebook_story": {
+     "id": 457190470,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=5157189663900387501"
+    },
+    "telegram_jobs": [
+     "20261207T043654-002-channel-bukhari-028.json",
+     "20261207T043654-003-channel-bukhari-028-text.json"
+    ]
+   }
+  },
   "preview_message_ids": [
    642,
    643,
    644
-  ]
+  ],
+  "messages": [
+   {
+    "source": "Claude session reply (owner, live)",
+    "date_utc": "2026-12-07T04:36:00Z",
+    "text": "انشرها"
+   }
+  ],
+  "note": "Approved by the owner in the Claude session at 07:36 Istanbul after the 07:25 check found no Telegram reply (msg 649 'Ok' belonged to the seerah compilation)."
  },
  "rejected_notes": {},
  "telegram_chat_id": "6875821347",
