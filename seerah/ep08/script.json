@@ -1,0 +1,336 @@
+{
+ "episode": 8,
+ "title": "راعي الغنم والتاجر الأمين وزواجه بخديجة",
+ "series_label": "السيرة النبوية · الحلقة ٨",
+ "sources": [
+  "الرحيق المختوم للمباركفوري — «المولد وأربعون عامًا قبل النبوة»: «حياة الكدح» ثم «زواجه بخديجة» (نقلًا عن ابن إسحاق في سيرة ابن هشام)",
+  "صحيح البخاري — كتاب الإجارة، باب رعي الغنم على قراريط (٢٢٦٢): «ما بعث الله نبيًّا إلا رعى الغنم…»",
+  "سيرة ابن هشام — خروجه ﷺ إلى الشام في تجارة خديجة وزواجه بها (أصل ما في الرحيق المختوم)"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "احمد النبرة العميقة الدافئة"
+  },
+  "maryam": {
+   "voice_id": "NQyF5U0t336unYhQXcuv",
+   "name": "Mimi"
+  },
+  "omar": {
+   "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+   "name": "Salama"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "majlis": {
+   "file": "../assets/majlis.png",
+   "reuse": true
+  },
+  "kaaba": {
+   "file": "../ep01/img/kaaba.png",
+   "reuse": true
+  },
+  "mecca_dusk": {
+   "file": "../ep05/img/mecca_dusk.png",
+   "reuse": true
+  },
+  "caravan_sham": {
+   "file": "../ep06/img/caravan_sham.png",
+   "reuse": true
+  },
+  "zubaid_goods": {
+   "file": "../ep07/img/zubaid_goods.png",
+   "reuse": true
+  },
+  "sheep_hills": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A flock of sheep grazing quietly on the rocky brown hills around old Mecca in soft morning light, a simple wooden shepherd's staff and a small water skin resting against a rock in the foreground, the small houses of Mecca far below in the valley. Absolutely no people, no figures, no humans at all — only the sheep and the landscape. Palette of sand, ochre, soft green and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "khadija_house": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The courtyard of a large, dignified old Meccan merchant house in warm afternoon light: neatly stacked bales of cloth, sacks and wooden chests of trade goods, a kneeling loaded camel at the open gate, palm-leaf shade and mud-brick walls, the rocky hills of Mecca behind. Absolutely no people, no figures, no humans at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "caravan_return": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A trade caravan of heavily loaded camels arriving back at old Mecca at golden sunset, seen from very far away and above: the long line of camels winding down a desert track into the valley between rocky hills, tiny faceless travellers in robes beside them, the small houses of Mecca ahead. The upper part of the frame is open sky. Palette of amber, terracotta, sand and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "wedding_night": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The courtyard of a large old Meccan house at night, festively lit by many oil lamps and lanterns hung along the walls: carpets and cushions arranged in a wide circle for a gathering of elders, a starry deep-blue sky above, a calm, joyful, dignified mood. Absolutely no people, no figures, no humans at all — only the prepared, lamp-lit seating. Palette of warm lamp gold, terracotta and deep blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "majlis",
+   "cam": "children",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، هل صحيحٌ أنّ كلَّ نبيٍّ رعى الغَنَم؟",
+     "bubble": [
+      "يا أبي، هل صحيحٌ",
+      "أنّ كلَّ نبيٍّ رعى الغنم؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "نعم يا مَرْيَم، قالَها النبيُّ صلّى اللهُ عليهِ وسلَّم. فاسمعوا.",
+     "bubble": [
+      "نعم يا مريم…",
+      "قالها النبي ﷺ بنفسه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "sheep_hills",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "لم يكُن لرسولِ اللهِ صلّى اللهُ عليهِ وسلَّم عملٌ مُعَيَّنٌ في أوّلِ شبابِه، إلّا أنّه كانَ يرعى غَنَمًا، رعاها في بني سَعْد، وفي مكّةَ لأهلِها على قَراريط.",
+     "caption": "كان يرعى غنمًا… على قراريط"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، ما معنى قَراريط؟",
+     "bubble": [
+      "يا أبي،",
+      "ما معنى قَراريط؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "القيراطُ جُزءٌ صغيرٌ من الدِّينارِ أو الدِّرهَم.",
+     "bubble": [
+      "القيراط جزءٌ صغير",
+      "من الدينار أو الدرهم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "sheep_hills",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "قالَ صلّى اللهُ عليهِ وسلَّم: ما بعثَ اللهُ نبيًّا إلّا رعى الغَنَم. فقالَ أصحابُه: وأنت؟ فقال: نعم، كنتُ أرعاها على قَراريطَ لأهلِ مكّة.",
+     "caption": "«كنتُ أرعاها على قراريط لأهل مكة»"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "caravan_sham",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وفي الخامسةِ والعشرينَ من سِنِّه، خرجَ تاجرًا إلى الشّامِ في مالِ خديجةَ رضيَ اللهُ عنها.",
+     "caption": "٢٥ سنة… تاجرًا إلى الشام"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "ومَن هي خديجةُ يا أبي؟",
+     "bubble": [
+      "ومَن هي خديجة",
+      "يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "كانت خديجةُ بنتُ خُوَيْلِدٍ امرأةً تاجرةً ذاتَ شرفٍ ومال.",
+     "bubble": [
+      "امرأةٌ تاجرة",
+      "ذاتُ شرفٍ ومال"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "khadija_house",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فلمّا بلغَها ما بلغَها من صِدْقِ حديثِه، وعِظَمِ أمانتِه، وكَرَمِ أخلاقِه، بعثَت إليه.",
+     "caption": "صدقُ حديثه… وعِظَمُ أمانته"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "image": "zubaid_goods",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فعرضَت عليه أن يخرجَ في مالٍ لها إلى الشّامِ تاجرًا، مع غلامٍ لها يُقالُ له مَيْسَرة.",
+     "caption": "مع غلامٍ لها يُقال له مَيسرة"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "image": "caravan_sham",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فقبِلَه منها، وخرجَ معه غلامُها مَيْسَرةُ حتى قدِمَ الشّام.",
+     "caption": "حتى قدِم الشام"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "image": "caravan_return",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ولمّا رجعَ إلى مكّة، رأت خديجةُ في مالِها من الأمانةِ والبَرَكةِ ما لم ترَ قبلَ هذا.",
+     "caption": "الأمانةُ والبركة"
+    },
+    {
+     "who": "father",
+     "tts": "وأخبرَها مَيْسَرةُ بما رأى فيه من خِلالٍ عَذْبة، وشمائلَ كريمة.",
+     "caption": "خلالٌ عذبة… وشمائلُ كريمة"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "image": "khadija_house",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكانَ السّاداتُ والرُّؤساءُ يحرِصونَ على زواجِها فتأبى عليهم، فتحدّثَت بما في نفسِها إلى صديقتِها نَفِيسةَ بنتِ مُنْيَة.",
+     "caption": "إلى صديقتها نفيسة بنت مُنية"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "image": "mecca_dusk",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فذهبَت إليه صلّى اللهُ عليهِ وسلَّم تُفاتِحُه أن يتزوّجَ خديجة، فرضِيَ بذلك، وكلّمَ أعمامَه، فذهبوا إلى عمِّ خديجةَ وخطبوها إليه.",
+     "caption": "فرضي… وكلّم أعمامه"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "image": "wedding_night",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وتمَّ الزّواج، وحضرَ العَقْدَ بنو هاشمٍ ورؤساءُ مُضَر، وأصدقَها عشرينَ بَكْرة.",
+     "caption": "وأصدقها عشرين بَكْرة"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، ما البَكْرة؟",
+     "bubble": [
+      "يا أبي،",
+      "ما البَكْرة؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "البَكْرةُ هي الفَتِيّةُ من الإبل.",
+     "bubble": [
+      "البَكْرة",
+      "هي الفَتِيّة من الإبل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "image": "wedding_night",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكانت سِنُّها إذ ذاكَ أربعينَ سنة، وكانت يومئذٍ أفضلَ نساءِ قومِها نسبًا وثروةً وعقلًا.",
+     "caption": "أفضلُ نساء قومها"
+    },
+    {
+     "who": "father",
+     "tts": "وهي أوّلُ امرأةٍ تزوّجَها رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم، ولم يتزوّج عليها غيرَها حتى ماتت.",
+     "caption": "أولُ امرأةٍ تزوّجها ﷺ"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "image": "majlis",
+   "cam": "wide",
+   "end_card": "تابعنا لتسمع البقية",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "وماذا حدثَ بعدَ ذلك يا أبي؟",
+     "bubble": [
+      "وماذا حدث بعد ذلك",
+      "يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+     "bubble": [
+      "هذه حكايةُ الثلاثاء إن شاء الله",
+      "فتابِعونا حتى لا تفوتَكم"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "planned_slot": "2026-12-10 (Thursday) 10:00 Europe/Istanbul",
+  "needs_owner_approval": true
+ },
+ "closing_line_rule": "Aired Thursday → last father line «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+ "notes": [
+  "2026-12-08 S1: narration follows الرحيق المختوم wording («حياة الكدح» + «زواجه بخديجة», checked phrase by phrase on a full-text copy of the book): «ولم يكن له ﷺ عمل معين في أول شبابه… كان يرعى غنمًا، رعاها في بني سعد، وفي مكة لأهلها على قراريط»، «وفي الخامسة والعشرين من سنه خرج تاجرًا إلى الشام في مال خديجة»، Ibn Ishaq's text quoted by the Raheeq («امرأة تاجرة ذات شرف ومال، تستأجر الرجال في مالها… فلما بلغها… ما بلغها من صدق حديثه، وعظم أمانته، وكرم أخلاقه، بعثت إليه، فعرضت عليه أن يخرج في مال لها إلى الشام تاجرًا، وتعطيه أفضل ما كانت تعطي غيره من التجار، مع غلام لها يقال له: ميسرة… فقبله… وخرج في مالها ذلك، وخرج معه غلامها ميسرة حتى قدم الشام»)، and «ولما رجع إلى مكة، ورأت خديجة في مالها من الأمانة والبركة ما لم تر قبل هذا، وأخبرها غلامها ميسرة بما رأى فيه… من خلال عذبة، وشمائل كريمة، وفكر راجح، ومنطق صادق، ونهج أمين… وكان السادات والرؤساء يحرصون على زواجها فتأبى عليهم ذلك — فتحدثت بما في نفسها إلى صديقتها نفيسة بنت منية، وهذه ذهبت إليه ﷺ تفاتحه أن يتزوج خديجة، فرضي بذلك، وكلم أعمامه، فذهبوا إلى عم خديجة وخطبوها إليه، وعلى إثر ذلك تم الزواج، وحضر العقد بنو هاشم ورؤساء مضر، وذلك بعد رجوعه من الشام بشهرين، وأصدقها عشرين بكرة. وكانت سنها إذ ذاك أربعين سنة، وكانت يومئذ أفضل نساء قومها نسبًا وثروة وعقلًا، وهي أول امرأة تزوجها ﷺ، ولم يتزوج عليها غيرها حتى ماتت». Hadith: Bukhari 2262 (Abu Hurayra), sahih. Left out for length (278 spoken words ≈ 2:50 at ep07's pace — if the render runs over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…» first): «تستأجر الرجال في مالها», «وتعطيه أفضل ما كانت تعطي غيره من التجار», «وخرج في مالها ذلك», «بعد رجوعه من الشام بشهرين», «فكر راجح، ومنطق صادق، ونهج أمين», the partner al-Sa'ib ibn Abi al-Sa'ib, «وجدت ضالتها المنشودة», the uncle's name (the Raheeq does not name him), the Nestor-monk story (not in the Raheeq here), and the children (they open the next episode).",
+  "Majlis explanations (word rule): قراريط (hadeethenc on Bukhari 2262: القيراط جزء من الدينار أو الدرهم), بَكْرة (= الفتيّة من الإبل, lexicons).",
+  "No image depicts the Prophet ﷺ, Khadija or any face: the shepherd scenes show only sheep and a staff (no shepherd, since he would be the Prophet ﷺ), coins, an empty merchant courtyard, distant faceless caravans, an empty lamp-lit courtyard for the marriage, young camels. caravan_sham re-used from ep06 (tiny distant travellers, approved there).",
+  "For S2 (Pronunciation of names): «مَرْيَم», «بني سَعْد» (a), «قَراريط» (a), «خديجة» (a), «خُوَيْلِد» (u), «مَيْسَرة» (a), «نَفِيسة بنت مُنْيَة» (a / u), «مُضَر» (u), «بَكْرة» (a). Next topic in الرحيق المختوم: أولاده ﷺ من خديجة (القاسم، زينب، رقية، أم كلثوم، فاطمة، عبد الله) ثم «بناء الكعبة وقضية التحكيم»."
+ ],
+ "timing": {
+  "lead": 0.3,
+  "gap": 0.3,
+  "tail": 0.35
+ }
+}
