@@ -78,43 +78,24 @@
    "metricool_uuid": "-1903460450320038547"
   },
   "next_episode": 8,
-  "next_topic": "رعي الغنم والعمل في التجارة ثم زواجه ﷺ بخديجة رضي الله عنها — حسب ترتيب الرحيق المختوم",
+  "next_topic": "أولاده ﷺ من خديجة ثم بناء الكعبة وقضية التحكيم — حسب ترتيب الرحيق المختوم",
   "days": [
    "Tue",
    "Thu"
   ],
   "slot": "10:00",
   "pending": {
-   "episode": 7,
-   "publish_date": "2026-12-08",
-   "status": "scheduled",
+   "episode": 8,
+   "publish_date": "2026-12-10",
+   "status": "script_sent",
    "script_message_ids": [
-    635
+    661
    ],
-   "preview_message_ids": [
-    656,
-    657
-   ],
+   "preview_message_ids": [],
    "notes": [
-    "2026-12-03 S1: wrote ep07 (حرب الفجار + حلف الفضول) from الرحيق المختوم «حرب الفجار» + «حلف الفضول» (shamela 9820/47-48, phrase-checked); age 15 per Raheeq; 16 scenes, 265 spoken words (ep06: 252 w = 161 s). Closing line → Thursday + follow line. 5 new image prompts (fijar_plain, quiver_arrows, zubaid_goods, abu_qubays, dar_judan), no faces. Script sent: msg 635 (story 3 previews 636/637 follow it — a reply_to 635 or an ok naming the seerah is for ep07).",
-    "2026-12-07 S2: approved (msg 638 'Ok' reply to 635). Video rendered 162.3 s / 13.9 MB, cover.jpg, caption.txt; preview sent (msgs 656/657). Owner asked to listen to «عُمَر» (s01b) and «جُدعان» (s12a) — regeneration blocked.",
-    "2026-12-08 S3: approved (msg 658 'Ok' reply to 657). Scheduled 10:00: IG+YT+FB reel 458897505, TikTok 458897684, Threads 458897700, FB story 458897711, IG story 458897719; Telegram channel jobs queued (not-before 06:55Z)."
+    "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661."
    ],
-   "messages": [
-    {
-     "message_id": 638,
-     "date_utc": "2026-12-03T17:03:48Z",
-     "text": "Ok",
-     "reply_to_message_id": 635
-    },
-    {
-     "message_id": 658,
-     "date_utc": "2026-12-08T04:52:57Z",
-     "text": "Ok",
-     "reply_to_message_id": 657
-    }
-   ],
-   "video_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811"
+   "messages": []
   },
   "compilation_overrides": {
    "2026-11-22": [
