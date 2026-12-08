@@ -1,0 +1,11 @@
+{
+ "job": "20261208T062622-001-seerah-ep07-rest.json",
+ "ref": "seerah-ep07-rest",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-08T07:07:23Z",
+ "message_id": 73,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
