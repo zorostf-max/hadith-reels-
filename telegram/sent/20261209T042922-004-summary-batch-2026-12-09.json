@@ -1,0 +1,11 @@
+{
+ "job": "20261209T042922-004-summary-batch-2026-12-09.json",
+ "ref": "summary-batch-2026-12-09",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-09T04:30:27Z",
+ "message_id": 662,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
