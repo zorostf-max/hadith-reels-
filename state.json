@@ -28,7 +28,9 @@
   25,
   26,
   27,
-  28
+  28,
+  29,
+  30
  ],
  "pending_batch": {
   "publish_date": "2026-12-09",
@@ -36,10 +38,76 @@
    29,
    30
   ],
-  "status": "awaiting",
-  "approved": [],
+  "status": "done",
+  "approved": [
+   29,
+   30
+  ],
   "rejected": [],
-  "scheduled": {},
+  "scheduled": {
+   "29": {
+    "slot": "2026-12-09T08:00:00+03:00",
+    "theme": "morning",
+    "main_post": {
+     "id": 460304713,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4189834072261544846",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 460304811,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=593681482851107765"
+    },
+    "threads": {
+     "id": 460304816,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7538299080827845058"
+    },
+    "facebook_story": {
+     "id": 460304822,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1154213358339702940"
+    },
+    "media_commit": "3958e5edd0a90963d8a712a48ce44a419b22bf31",
+    "telegram_jobs": [
+     "20261209T042911-000-channel-bukhari-029.json",
+     "20261209T042911-001-channel-bukhari-029-text.json"
+    ]
+   },
+   "30": {
+    "slot": "2026-12-09T20:00:00+03:00",
+    "theme": "night",
+    "main_post": {
+     "id": 460305033,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=9123747246161874771",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 460305040,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-6067982685957435757"
+    },
+    "threads": {
+     "id": 460305047,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2312887818299095051"
+    },
+    "facebook_story": {
+     "id": 460305057,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-375102893989672905"
+    },
+    "media_commit": "3958e5edd0a90963d8a712a48ce44a419b22bf31",
+    "telegram_jobs": [
+     "20261209T042911-002-channel-bukhari-030.json",
+     "20261209T042911-003-channel-bukhari-030-text.json"
+    ]
+   }
+  },
   "preview_message_ids": [
    653,
    654,
@@ -48,6 +116,14 @@
   "preview_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811",
   "notes": [
    "2026-12-07 A: 29 (morning, 54.4 s) + 30 (night, 50.0 s, مختصر to «تحت أيديكم»). Texts verified on sunnah.com; explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. Clips trimmed to fit 55 s (29 hook/pt0, 30 matn1/pt0), on-screen text matched."
+  ],
+  "messages": [
+   {
+    "message_id": 659,
+    "date_utc": "2026-12-08T04:53:30Z",
+    "text": "Ok",
+    "reply_to_message_id": 655
+   }
   ]
  },
  "rejected_notes": {},
