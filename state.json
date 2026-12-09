@@ -1,5 +1,5 @@
 {
- "next_hadith": 31,
+ "next_hadith": 33,
  "published": [
   1,
   2,
@@ -33,98 +33,19 @@
   30
  ],
  "pending_batch": {
-  "publish_date": "2026-12-09",
+  "publish_date": "2026-12-11",
   "hadiths": [
-   29,
-   30
+   31,
+   32
   ],
-  "status": "done",
-  "approved": [
-   29,
-   30
-  ],
+  "status": "awaiting",
+  "approved": [],
   "rejected": [],
-  "scheduled": {
-   "29": {
-    "slot": "2026-12-09T08:00:00+03:00",
-    "theme": "morning",
-    "main_post": {
-     "id": 460304713,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4189834072261544846",
-     "providers": [
-      "instagram",
-      "youtube",
-      "facebook"
-     ],
-     "firstComment": true
-    },
-    "tiktok": {
-     "id": 460304811,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=593681482851107765"
-    },
-    "threads": {
-     "id": 460304816,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7538299080827845058"
-    },
-    "facebook_story": {
-     "id": 460304822,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1154213358339702940"
-    },
-    "media_commit": "3958e5edd0a90963d8a712a48ce44a419b22bf31",
-    "telegram_jobs": [
-     "20261209T042911-000-channel-bukhari-029.json",
-     "20261209T042911-001-channel-bukhari-029-text.json"
-    ]
-   },
-   "30": {
-    "slot": "2026-12-09T20:00:00+03:00",
-    "theme": "night",
-    "main_post": {
-     "id": 460305033,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=9123747246161874771",
-     "providers": [
-      "instagram",
-      "youtube",
-      "facebook"
-     ],
-     "firstComment": true
-    },
-    "tiktok": {
-     "id": 460305040,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-6067982685957435757"
-    },
-    "threads": {
-     "id": 460305047,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2312887818299095051"
-    },
-    "facebook_story": {
-     "id": 460305057,
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-375102893989672905"
-    },
-    "media_commit": "3958e5edd0a90963d8a712a48ce44a419b22bf31",
-    "telegram_jobs": [
-     "20261209T042911-002-channel-bukhari-030.json",
-     "20261209T042911-003-channel-bukhari-030-text.json"
-    ]
-   }
-  },
-  "preview_message_ids": [
-   653,
-   654,
-   655
-  ],
-  "preview_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811",
+  "scheduled": {},
   "notes": [
-   "2026-12-07 A: 29 (morning, 54.4 s) + 30 (night, 50.0 s, مختصر to «تحت أيديكم»). Texts verified on sunnah.com; explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. Clips trimmed to fit 55 s (29 hook/pt0, 30 matn1/pt0), on-screen text matched."
+   "2026-12-09 A: 31 (morning, 50.1 s, مختصر: from Abu Bakrah's words; full Ahnaf story in caption) + 32 (night, 51.3 s). Texts verified (surahquran.com mirror of dorar: Bukhari 31 / 32; sunnah.com fetch blocked). Explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. ElevenLabs flows bukhari-031 GRBnJI7BPjIYdI7hvgfQ, bukhari-032 ASh7tfkkPsfggTqemKB1."
   ],
-  "messages": [
-   {
-    "message_id": 659,
-    "date_utc": "2026-12-08T04:53:30Z",
-    "text": "Ok",
-    "reply_to_message_id": 655
-   }
-  ]
+  "messages": []
  },
  "rejected_notes": {},
  "telegram_chat_id": "6875821347",
@@ -169,7 +90,8 @@
    ],
    "preview_message_ids": [],
    "notes": [
-    "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661."
+    "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661.",
+    "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made."
    ],
    "messages": []
   },
