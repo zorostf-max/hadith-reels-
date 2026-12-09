@@ -1,9 +1,0 @@
-{
- "method": "sendVideo",
- "params": {
-  "chat_id": "6875821347",
-  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-031.mp4",
-  "caption": "(١/٢) الحديث رقم 31 — «إذا التقى المسلمان بسيفيهما» — يُنشر الجمعة ٨:٠٠ صباحًا"
- },
- "ref": "preview-031"
-}
