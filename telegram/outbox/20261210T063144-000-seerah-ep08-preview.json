@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": 6875821347,
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/d9450acba3b9c45c2c3d5d4bf191e5d4af4c1175/seerah/ep08/episode.mp4",
+  "caption": "🎬 الحلقة ٨ — راعي الغنم والتاجر الأمين وزواجه بخديجة — تُنشر اليوم الخميس ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "seerah-ep08-preview"
+}
