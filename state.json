@@ -87,32 +87,17 @@
   ],
   "slot": "10:00",
   "pending": {
-   "episode": 8,
-   "publish_date": "2026-12-10",
-   "status": "scheduled",
+   "episode": 9,
+   "publish_date": "2026-12-15",
+   "status": "script_sent",
    "script_message_ids": [
-    661
+    671
    ],
-   "preview_message_ids": [
-    668,
-    669
-   ],
+   "preview_message_ids": [],
    "notes": [
-    "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661.",
-    "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made. Reminder msg 666.",
-    "2026-12-10 07:35 Istanbul (owner asked in chat): script approved (msg 667 'Ok' reply to 666). ElevenLabs flow dR0sklMq0Bs8fVPjxYDH: sheep_hills, khadija_house, caravan_return generated (checked, no faces). wedding_night + all 23 voice clips NOT made: ElevenLabs quota exceeded (151 credits left). No video, nothing scheduled.",
-    "2026-12-10 ~09:30 Istanbul (owner said in chat that ElevenLabs credits were added): S2 finished on flow dR0sklMq0Bs8fVPjxYDH — wedding_night image (checked, no people/text) + 23 voice clips (one take each; s06b/s13 bracket tails trimmed). Vowel check: خُوَيْلِد u, مُنْيَة u, مُضَر measured i twice (regenerated once, kept take 1) → owner asked to listen at ~2:15. Render 174.8 s, 15.3 MB, cover.jpg + caption.txt committed (d9450ac). Preview sent: msgs 668 (video) + 669 (approval text).",
-    "2026-12-10 ~10:30 Istanbul (owner in chat): owner published ep08 on YouTube himself → asked to publish on the rest. Scheduled 10:50 Istanbul WITHOUT YouTube: IG+FB reel 461987374, TikTok 461987387, Threads 461987400, FB story 461987417, IG story (cover) 461987428; Telegram channel jobs not-before 07:50Z."
+    "2026-12-10 S1: wrote ep09 (أولاده ﷺ من خديجة + بناء الكعبة وقضية التحكيم) from الرحيق المختوم pp. 49–50 (shamela.ws/book/9820, phrase-checked); 14 scenes, 274 spoken words (ep08: 278 words = 2:55). Closing line → Thursday + follow line. 5 new image prompts (old_kaaba, flood_mecca, kaaba_rebuild, black_stone_dispute, stone_cloak), no faces/no Prophet ﷺ; reused majlis, cradle (ep02), mecca_dusk (ep05), kaaba (ep01), mecca_dawn (ep02). Script sent: msg 671 (story 3 previews follow as 672-673 — a reply_to 671 or a plain reply before 672 is for the seerah)."
    ],
-   "messages": [
-    {
-     "message_id": 667,
-     "text": "Ok",
-     "reply_to": 666,
-     "date_utc": "2026-12-09T16:54:11Z"
-    }
-   ],
-   "video_commit": "d9450acba3b9c45c2c3d5d4bf191e5d4af4c1175"
+   "messages": []
   },
   "compilation_overrides": {
    "2026-11-22": [
@@ -268,7 +253,7 @@
   "next_story": 3,
   "pending": {
    "story": 3,
-   "publish_date": "2026-12-05",
+   "publish_date": "2026-12-12",
    "status": "video_sent",
    "script_message_ids": [
     604,
@@ -276,8 +261,8 @@
     606
    ],
    "preview_message_ids": [
-    646,
-    647
+    672,
+    673
    ],
    "notes": [
     "2026-11-26 T1: queue item 5 (جُريج العابد والرضيع الذي تكلّم, Bukhari 3436, verified sunnah.com) chosen under «patience first» (affliction then relief). Part 1 = stories/st03, Part 2 = stories/st03b, benefits = stories/st03/benefits.json (al-Munajjid; Fath al-Bari pages could not be fetched). One owner ok approves all. Sent: msgs 586-588 (seerah ep05 script is msg 585 just before — count replies after 588 for the story, a reply_to 585 for the seerah).",
@@ -286,7 +271,8 @@
     "2026-11-28: owner (live chat): «هناك خطأ في كلمة امة» → «أَمَة» was voiced as «أُمّة»; regenerated st03 s15, s16 and st03_benefits s09 with a bracket direction (amah), re-rendered episode.mp4 (3:08) + long.mp4 (9:33), re-sent previews 610/611.",
     "2026-12-03 T1 (Thursday run): story 3 was never scheduled for 2026-11-28 (no approval of previews 610/611; nothing in Metricool), so it is carried over to Sat 2026-12-05 instead of writing a new story. Script already approved and videos made (format single: episode.mp4 + long.mp4), so the previews were re-sent with the new date: msgs 636 (episode video) + 637 (approval message with long.mp4 link). Friday T3: count replies after 636 only (seerah ep07 script is msg 635). No pending_part2 (single format). next_story stays 3 until scheduled.",
     "2026-12-04 T3 (Fri 23:24): owner rejected the videos (msg 639, reply to 637): pronunciation error in the last sentence — after «الأَمَة» the narrator says «سَرَق» instead of «سَرَقَتْ» (feminine). Status skipped; nothing scheduled for 2026-12-05. Next T1/T2 must fix that clip (regenerate the line with «سَرَقَتْ», check it), re-render episode.mp4 + long.mp4 (check the benefits video too) and re-send for approval. Msg 640 «Ok» replied to 627 (hadith batch), not this story.",
-    "2026-12-05 (live chat 08:3x Istanbul): redone at the owner's request — script.json fully vowelled; «الأَمَةَ» written «الأَمَهْ» (ha, not ta marbuta) in s15/s16 and benefits s09; the last line keeps the hadith's «سَرَقْتِ، زَنَيْتِ» with a clear final ت. Re-voiced all 18 story clips + benefits s09 (other benefits clips unchanged, partly vowelled), re-rendered episode.mp4 (3:11) + long.mp4 (9:40). Previews re-sent: 646 (episode) + 647 (approval + long.mp4 link). Pronunciation could not be verified by ear (no ASR here): owner to listen to the last sentence and the names. If he says ok today, publish: episode 11:00 (or +15 min) + YouTube long 20:00 per T3 rules."
+    "2026-12-05 (live chat 08:3x Istanbul): redone at the owner's request — script.json fully vowelled; «الأَمَةَ» written «الأَمَهْ» (ha, not ta marbuta) in s15/s16 and benefits s09; the last line keeps the hadith's «سَرَقْتِ، زَنَيْتِ» with a clear final ت. Re-voiced all 18 story clips + benefits s09 (other benefits clips unchanged, partly vowelled), re-rendered episode.mp4 (3:11) + long.mp4 (9:40). Previews re-sent: 646 (episode) + 647 (approval + long.mp4 link). Pronunciation could not be verified by ear (no ASR here): owner to listen to the last sentence and the names. If he says ok today, publish: episode 11:00 (or +15 min) + YouTube long 20:00 per T3 rules.",
+    "2026-12-10 T1 (Thursday run): story 3 was not scheduled for 2026-12-05 (no reply to previews 646/647; msg 649 'Ok' was the compilation's), so carried over to Sat 2026-12-12 instead of a new story. Script approved, videos (format single) already made at afa9c41 → previews re-sent with the new date: msgs 672 (episode video) + 673 (approval message + long.mp4 link). Friday T3: count replies after 672 only (seerah ep09 script is msg 671). No pending_part2 (single format). next_story stays 3 until scheduled."
    ],
    "messages": [
     {
@@ -310,15 +296,17 @@
    ],
    "script_approved": "2026-11-28 (owner, live chat)",
    "planned_slots": {
-    "episode": "2026-12-05 11:00 Europe/Istanbul",
-    "youtube_long": "2026-12-05 20:00 Europe/Istanbul"
+    "episode": "2026-12-12 11:00 Europe/Istanbul",
+    "youtube_long": "2026-12-12 20:00 Europe/Istanbul"
    },
    "video_commit": "afa9c41a2fb76cd1df0117600071767f71257050",
    "old_preview_message_ids": [
     608,
     609,
     610,
-    611
+    611,
+    646,
+    647
    ]
   },
   "published": {
