@@ -79,7 +79,7 @@
    "approved": "2026-11-11",
    "metricool_uuid": "-1903460450320038547"
   },
-  "next_episode": 8,
+  "next_episode": 9,
   "next_topic": "أولاده ﷺ من خديجة ثم بناء الكعبة وقضية التحكيم — حسب ترتيب الرحيق المختوم",
   "days": [
    "Tue",
@@ -89,7 +89,7 @@
   "pending": {
    "episode": 8,
    "publish_date": "2026-12-10",
-   "status": "video_sent",
+   "status": "scheduled",
    "script_message_ids": [
     661
    ],
@@ -101,7 +101,8 @@
     "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661.",
     "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made. Reminder msg 666.",
     "2026-12-10 07:35 Istanbul (owner asked in chat): script approved (msg 667 'Ok' reply to 666). ElevenLabs flow dR0sklMq0Bs8fVPjxYDH: sheep_hills, khadija_house, caravan_return generated (checked, no faces). wedding_night + all 23 voice clips NOT made: ElevenLabs quota exceeded (151 credits left). No video, nothing scheduled.",
-    "2026-12-10 ~09:30 Istanbul (owner said in chat that ElevenLabs credits were added): S2 finished on flow dR0sklMq0Bs8fVPjxYDH — wedding_night image (checked, no people/text) + 23 voice clips (one take each; s06b/s13 bracket tails trimmed). Vowel check: خُوَيْلِد u, مُنْيَة u, مُضَر measured i twice (regenerated once, kept take 1) → owner asked to listen at ~2:15. Render 174.8 s, 15.3 MB, cover.jpg + caption.txt committed (d9450ac). Preview sent: msgs 668 (video) + 669 (approval text)."
+    "2026-12-10 ~09:30 Istanbul (owner said in chat that ElevenLabs credits were added): S2 finished on flow dR0sklMq0Bs8fVPjxYDH — wedding_night image (checked, no people/text) + 23 voice clips (one take each; s06b/s13 bracket tails trimmed). Vowel check: خُوَيْلِد u, مُنْيَة u, مُضَر measured i twice (regenerated once, kept take 1) → owner asked to listen at ~2:15. Render 174.8 s, 15.3 MB, cover.jpg + caption.txt committed (d9450ac). Preview sent: msgs 668 (video) + 669 (approval text).",
+    "2026-12-10 ~10:30 Istanbul (owner in chat): owner published ep08 on YouTube himself → asked to publish on the rest. Scheduled 10:50 Istanbul WITHOUT YouTube: IG+FB reel 461987374, TikTok 461987387, Threads 461987400, FB story 461987417, IG story (cover) 461987428; Telegram channel jobs not-before 07:50Z."
    ],
    "messages": [
     {
@@ -242,6 +243,22 @@
    "telegram_job_rest": "20261208T062622-001-seerah-ep07-rest.json",
    "approved": "2026-12-08 (msg 658 'Ok' reply to 657)",
    "video_commit": "6535ab6d6f28477c80d1669ddeaf45c301267811"
+  },
+  "ep08": {
+   "publish_at": "2026-12-10T10:50:00+03:00",
+   "youtube": "published manually by owner (2026-12-10)",
+   "metricool_post_id": 461987374,
+   "metricool_uuid": "7053394519227056890",
+   "metricool_tiktok_post_id": 461987387,
+   "metricool_tiktok_uuid": "-6650543458681077330",
+   "metricool_threads_post_id": 461987400,
+   "metricool_fb_story_post_id": 461987417,
+   "metricool_ig_story_post_id": 461987428,
+   "first_comment": "أيُّ خُلُقٍ من أخلاق النبي ﷺ في هذه الحلقة تتمنى أن تتعلّمه؟ 👇",
+   "telegram_job": "20261210T073257-000-seerah-ep08.json",
+   "telegram_job_rest": "20261210T073257-001-seerah-ep08-rest.json",
+   "approved": "2026-12-10 (owner, live chat: published on YouTube himself, then «انشرها على البقية»)",
+   "video_commit": "d9450acba3b9c45c2c3d5d4bf191e5d4af4c1175"
   }
  },
  "stories": {
