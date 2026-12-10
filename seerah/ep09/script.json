@@ -1,0 +1,318 @@
+{
+ "episode": 9,
+ "title": "أولاده ﷺ وبناء الكعبة وقضية التحكيم",
+ "series_label": "السيرة النبوية · الحلقة ٩",
+ "sources": [
+  "الرحيق المختوم للمباركفوري — «المولد وأربعون عامًا قبل النبوة»: آخر «زواجه بخديجة» (أولاده ﷺ) ثم «بناء الكعبة وقضية التحكيم» (نقلًا عن سيرة ابن هشام وفتح الباري)",
+  "سيرة ابن هشام — حديث بنيان الكعبة وحكم رسول الله ﷺ بين قريش في وضع الحجر (أصل ما في الرحيق المختوم)"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "احمد النبرة العميقة الدافئة"
+  },
+  "maryam": {
+   "voice_id": "NQyF5U0t336unYhQXcuv",
+   "name": "Mimi"
+  },
+  "omar": {
+   "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+   "name": "Salama"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "majlis": {
+   "file": "../assets/majlis.png",
+   "reuse": true
+  },
+  "cradle": {
+   "file": "../ep02/img/cradle.png",
+   "reuse": true
+  },
+  "mecca_dusk": {
+   "file": "../ep05/img/mecca_dusk.png",
+   "reuse": true
+  },
+  "kaaba": {
+   "file": "../ep01/img/kaaba.png",
+   "reuse": true
+  },
+  "mecca_dawn": {
+   "file": "../ep02/img/mecca_dawn.png",
+   "reuse": true
+  },
+  "old_kaaba": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The ancient Kaaba in old Mecca long ago, before it was rebuilt: a low, simple, roofless square enclosure of rough grey-brown stones piled one on top of another without mortar, a little higher than a man, standing alone in a quiet sandy valley between bare rocky mountains in soft morning light. Absolutely no people, no figures, no humans at all. Palette of sand, ochre, stone grey and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "flood_mecca": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A powerful flash flood of muddy brown water rushing down the narrow valley of old Mecca between rocky mountains under heavy grey storm clouds, the torrent flowing toward a simple ancient square stone building in the valley floor, waves of water around its base, small mud-brick houses on the slopes. Absolutely no people, no figures, no humans at all. Dramatic but calm, suitable for children. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "kaaba_rebuild": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The rebuilding of an ancient square stone building in the valley of old Mecca, seen from far away and slightly above, in warm afternoon light: half-built stone walls with simple wooden scaffolding, neat piles of cut stones grouped in separate heaps around it, ropes and baskets, and a few tiny distant faceless workers in robes seen from behind carrying stones. Rocky mountains around. Palette of sand, ochre, terracotta and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "black_stone_dispute": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Beside a half-built ancient square stone wall in old Mecca at dusk, a single smooth dark black stone rests alone on the sandy ground in the foreground, softly lit; far in the background several separate groups of tiny distant faceless men in robes stand apart from each other with their backs turned, tense atmosphere, long shadows, an orange and violet sky. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "stone_cloak": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close still life on the sandy ground beside the half-built stone wall of an ancient square building in old Mecca: a smooth dark black stone resting in the very middle of a plain spread-out cloth cloak (rida), the four corners of the cloak lying open on the sand, warm golden morning light. Absolutely no people, no hands, no figures, no humans at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "majlis",
+   "cam": "children",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، هل صحيحٌ أنّ قُرَيْشًا كادت تتقاتلُ في الحَرَمِ على حَجَر؟",
+     "bubble": [
+      "يا أبي، هل صحيحٌ أنّ قريشًا",
+      "كادت تتقاتل في الحرم على حَجَر؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "نعم يا عُمَر، على الحَجَرِ الأسود. ولكن قبلَها، اسمعوا عن أولادِه صلّى اللهُ عليهِ وسلَّم.",
+     "bubble": [
+      "نعم يا عمر… على الحجر الأسود",
+      "ولكن قبلها: أولادُه ﷺ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "cradle",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكلُّ أولادِه صلّى اللهُ عليهِ وسلَّم من خديجةَ سوى إبراهيم.",
+     "caption": "كلُّ أولاده من خديجة سوى إبراهيم"
+    },
+    {
+     "who": "father",
+     "tts": "ولدَت له أوّلًا القاسمَ، ثمّ زينبَ، ورُقَيّةَ، وأمَّ كُلْثوم، وفاطمةَ، وعبدَ الله.",
+     "caption": "القاسم، زينب، رقية، أم كلثوم، فاطمة، عبد الله"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "mecca_dusk",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وكانَ عبدُ اللهِ يُلَقَّبُ بالطَّيِّبِ والطّاهر، وماتَ بنوه كلُّهم في صِغَرِهم.",
+     "caption": "مات بنوه كلُّهم في صغرهم"
+    },
+    {
+     "who": "father",
+     "tts": "أمّا البناتُ فكلُّهنَّ أدرَكْنَ الإسلامَ فأسلَمْنَ وهاجَرْن.",
+     "caption": "أدركن الإسلام فأسلمن وهاجرن"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "kaaba",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ولِخَمْسٍ وثلاثينَ سنةً من مولدِه صلّى اللهُ عليهِ وسلَّم، قامت قُرَيْشٌ ببناءِ الكعبة.",
+     "caption": "٣٥ سنة… قريش تبني الكعبة"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "old_kaaba",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وذلك لأنّ الكعبةَ كانت رَضْمًا فوقَ القامة، ارتفاعُها تسعةُ أذرُع، ولم يكُن لها سَقْف.",
+     "caption": "تسعة أذرع… ولا سقف لها"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "يا أبي، ما معنى رَضْمًا؟",
+     "bubble": [
+      "يا أبي،",
+      "ما معنى رَضْمًا؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "حِجارةٌ موضوعةٌ بعضُها فوقَ بعض.",
+     "bubble": [
+      "حجارةٌ موضوعة",
+      "بعضُها فوق بعض"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "flood_mecca",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "وقبلَ بعثتِه بخمسِ سنين، جرفَ مكّةَ سَيْلٌ عَرِم، وانحدرَ إلى البيتِ الحرام، فأوشكَتِ الكعبةُ على الانهيار.",
+     "caption": "سيلٌ عَرِم… والكعبة توشك أن تنهار"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "image": "kaaba_rebuild",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "واتّفقوا ألّا يُدخِلوا في بنائِها إلّا طيِّبًا، فلا يُدخِلوا فيها بيعَ رِبًا، ولا مَظْلِمةَ أحدٍ من النّاس.",
+     "caption": "لا يُدخلون في بنائها إلا طيّبًا"
+    },
+    {
+     "who": "father",
+     "tts": "وكانوا يهابونَ هدمَها، فابتدأَ بها الوليدُ بنُ المُغيرة، وتبِعَه النّاسُ لمّا رأَوا أنّه لم يُصِبْه شيء.",
+     "caption": "فابتدأ بها الوليد بن المغيرة"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "image": "black_stone_dispute",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "ولمّا بلغَ البُنيانُ موضعَ الحجرِ الأسود، اختلفوا فيمن يمتازُ بشرفِ وضعِه في مكانِه.",
+     "caption": "مَن يضع الحجر الأسود؟"
+    },
+    {
+     "who": "father",
+     "tts": "واستمرَّ النِّزاعُ أربعَ ليالٍ أو خمسًا، واشتدَّ حتى كادَ يتحوّلُ إلى حربٍ ضَروسٍ في أرضِ الحرم.",
+     "caption": "كاد يتحول إلى حربٍ ضَروس"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "image": "majlis",
+   "cam": "children_then_father",
+   "lines": [
+    {
+     "who": "omar",
+     "tts": "يا أبي، ما الحربُ الضَّروس؟",
+     "bubble": [
+      "يا أبي،",
+      "ما الحربُ الضَّروس؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "هي الحربُ الشّديدة.",
+     "bubble": [
+      "هي الحربُ",
+      "الشديدة"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "image": "mecca_dawn",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فعرضَ عليهم أبو أُمَيّةَ بنُ المُغيرة أن يُحَكِّموا أوّلَ داخلٍ عليهم من بابِ المسجد، فارتضَوه.",
+     "caption": "أوّلُ داخلٍ من باب المسجد"
+    },
+    {
+     "who": "father",
+     "tts": "وشاءَ اللهُ أن يكونَ ذلك رسولَ اللهِ صلّى اللهُ عليهِ وسلَّم، فلمّا رأَوه هتفوا: هذا الأمين، رضيناه، هذا محمّد.",
+     "caption": "«هذا الأمين، رضيناه»"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "image": "stone_cloak",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فطلبَ رِداءً، فوضعَ الحجرَ وسطَه، وطلبَ من رؤساءِ القبائلِ أن يُمسِكوا جميعًا بأطرافِ الرِّداء، وأمرَهم أن يرفعوه.",
+     "caption": "فوضع الحجر وسط الرداء"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "image": "kaaba",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "حتى إذا أوصلوه إلى موضعِه، أخذَه بيدِه فوضعَه في مكانِه. وهذا حلٌّ حَصيفٌ رضِيَ به القوم.",
+     "caption": "حلٌّ حصيف رضي به القوم"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "image": "majlis",
+   "cam": "wide",
+   "end_card": "تابعنا لتسمع البقية",
+   "lines": [
+    {
+     "who": "maryam",
+     "tts": "وماذا حدثَ بعدَ ذلك يا أبي؟",
+     "bubble": [
+      "وماذا حدث بعد ذلك",
+      "يا أبي؟"
+     ]
+    },
+    {
+     "who": "father",
+     "tts": "هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+     "bubble": [
+      "هذه حكايةُ الخميس إن شاء الله",
+      "فتابِعونا حتى لا تفوتَكم"
+     ]
+    }
+   ]
+  }
+ ],
+ "publish": {
+  "planned_slot": "2026-12-15 (Tuesday) 10:00 Europe/Istanbul",
+  "needs_owner_approval": true
+ },
+ "closing_line_rule": "Aired Tuesday → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+ "notes": [
+  "2026-12-10 S1: narration follows الرحيق المختوم wording, checked phrase by phrase on shamela.ws/book/9820 pp. 49–50: «وكل أولاده ﷺ منها سوى إبراهيم، ولدت له أولا القاسم- وبه كان يكنى- ثم زينب ورقية، وأم كلثوم وفاطمة وعبد الله، وكان عبد الله يلقب بالطيب والطاهر، ومات بنوه كلهم في صغرهم، أما البنات فكلهن أدركن الإسلام فأسلمن وهاجرن، إلا أنهن أدركتهن الوفاة في حياته ﷺ، سوى فاطمة… فقد تأخرت بعده ستة أشهر» and «ولخمس وثلاثين سنة من مولده ﷺ قامت قريش ببناء الكعبة، وذلك لأن الكعبة كانت رضما فوق القامة، ارتفاعها تسعة أذرع من عهد إسماعيل، ولم يكن لها سقف… وقبل بعثته ﷺ بخمس سنين جرف مكة سيل عرم، وانحدر إلى البيت الحرام، فأوشكت الكعبة منه على الإنهيار… واتفقوا على ألا يدخلوا في بنائها إلا طيبا، فلا يدخلوا فيها مهر بغي، ولا بيع ربا، ولا مظلمة أحد من الناس، وكانوا يهابون هدمها، فابتدأ بها الوليد بن المغيرة المخزومي، وتبعه الناس لما رأوا أنه لم يصبه شيء… فجزأوا الكعبة، وخصصوا لكل قبيلة جزآ منها، فجمعت كل قبيلة حجارة على حدة… ولما بلغ البنيان موضع الحجر الأسود اختلفوا فيمن يمتاز بشرف وضعه في مكانه، واستمر النزاع أربع ليال أو خمسا، واشتد حتى كاد يتحول إلى حرب ضروس في أرض الحرم، إلا أن أبا أمية بن المغيرة المخزومي عرض عليهم أن يحكموا فيما شجر بينهم أول داخل عليهم من باب المسجد فارتضوه، وشاء الله أن يكون ذلك رسول الله ﷺ فلما رأوه هتفوا: هذا الأمين، رضيناه، هذا محمد. فلما انتهى إليهم، وأخبروه الخبر طلب رداء، فوضع الحجر وسطه، وطلب من رؤساء القبائل المتنازعين أن يمسكوا جميعا بأطراف الرداء، وأمرهم أن يرفعوه، حتى إذا أوصلوه إلى موضعه أخذه بيده، فوضعه في مكانه، وهذا حل حصيف رضي به القوم». Left out for length/children: «وبه كان يكنى», «إلا أنهن أدركتهن الوفاة في حياته… سوى فاطمة… ستة أشهر» (the line ends at «فأسلمن وهاجرن»), «من عهد إسماعيل», «فجزأوا الكعبة… على حدة», «فلما انتهى إليهم وأخبروه الخبر», «مهر بغي», the thieves who stole the treasure, «للعوادي التي أوهت بنيانها», the Roman builder باقوم, the short funds and الحِجْر/الحطيم, the raised door, the roof on six pillars and the modern measurements.",
+  "Majlis explanations (word rule): رَضْم (حجارة يوضع بعضها فوق بعض — lexicons), حرب ضَروس (الشديدة — lexicons).",
+  "No image depicts the Prophet ﷺ or any face: cradle (ep02) for the children, empty roofless old Kaaba, flood with no people, tiny distant faceless builders from behind, the black stone alone with distant faceless groups, the stone on an empty cloak (no hands), the Kaaba (ep01) for the placing.",
+  "For S2 (Pronunciation of names): «عُمَر» (u), «قُرَيْش» (u), «القاسم» (a), «زَيْنَب» (a), «رُقَيّة» (u), «أمّ كُلْثوم» (u), «فاطمة» (a), «الوليد بن المُغيرة» (a / u), «أبو أُمَيّة» (u), «باقوم» not used. Next topic in الرحيق المختوم: «السيرة الإجمالية قبل النبوة» (p. 51) then «في ظلال النبوة والرسالة» (غار حراء)."
+ ],
+ "timing": {
+  "lead": 0.3,
+  "gap": 0.3,
+  "tail": 0.35
+ }
+}
