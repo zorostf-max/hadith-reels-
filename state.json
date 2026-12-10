@@ -89,16 +89,24 @@
   "pending": {
    "episode": 8,
    "publish_date": "2026-12-10",
-   "status": "script_sent",
+   "status": "script_approved",
    "script_message_ids": [
     661
    ],
    "preview_message_ids": [],
    "notes": [
     "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661.",
-    "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made. Reminder msg 666."
+    "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made. Reminder msg 666.",
+    "2026-12-10 07:35 Istanbul (owner asked in chat): script approved (msg 667 'Ok' reply to 666). ElevenLabs flow dR0sklMq0Bs8fVPjxYDH: sheep_hills, khadija_house, caravan_return generated (checked, no faces). wedding_night + all 23 voice clips NOT made: ElevenLabs quota exceeded (151 credits left). No video, nothing scheduled."
    ],
-   "messages": []
+   "messages": [
+    {
+     "message_id": 667,
+     "text": "Ok",
+     "reply_to": 666,
+     "date_utc": "2026-12-09T16:54:11Z"
+    }
+   ]
   },
   "compilation_overrides": {
    "2026-11-22": [
