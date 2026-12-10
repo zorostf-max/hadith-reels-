@@ -89,15 +89,19 @@
   "pending": {
    "episode": 8,
    "publish_date": "2026-12-10",
-   "status": "script_approved",
+   "status": "video_sent",
    "script_message_ids": [
     661
    ],
-   "preview_message_ids": [],
+   "preview_message_ids": [
+    668,
+    669
+   ],
    "notes": [
     "2026-12-08 S1: wrote ep08 (رعي الغنم + تجارته في مال خديجة + زواجه بها) from الرحيق المختوم «حياة الكدح» + «زواجه بخديجة» (phrase-checked) and Bukhari 2262; 16 scenes, 278 spoken words (≈2:50 at ep07's pace; if over 2:58, drop «وكانت يومئذٍ أفضلَ نساءِ قومِها…»). Closing line → Tuesday + follow line. 4 new image prompts (sheep_hills, khadija_house, caravan_return, wedding_night), no people/faces. Script sent: msg 661.",
     "2026-12-09 S2: no owner reply after msg 661 (inbox refreshed 14:22Z) → reminder sent, no video made. Reminder msg 666.",
-    "2026-12-10 07:35 Istanbul (owner asked in chat): script approved (msg 667 'Ok' reply to 666). ElevenLabs flow dR0sklMq0Bs8fVPjxYDH: sheep_hills, khadija_house, caravan_return generated (checked, no faces). wedding_night + all 23 voice clips NOT made: ElevenLabs quota exceeded (151 credits left). No video, nothing scheduled."
+    "2026-12-10 07:35 Istanbul (owner asked in chat): script approved (msg 667 'Ok' reply to 666). ElevenLabs flow dR0sklMq0Bs8fVPjxYDH: sheep_hills, khadija_house, caravan_return generated (checked, no faces). wedding_night + all 23 voice clips NOT made: ElevenLabs quota exceeded (151 credits left). No video, nothing scheduled.",
+    "2026-12-10 ~09:30 Istanbul (owner said in chat that ElevenLabs credits were added): S2 finished on flow dR0sklMq0Bs8fVPjxYDH — wedding_night image (checked, no people/text) + 23 voice clips (one take each; s06b/s13 bracket tails trimmed). Vowel check: خُوَيْلِد u, مُنْيَة u, مُضَر measured i twice (regenerated once, kept take 1) → owner asked to listen at ~2:15. Render 174.8 s, 15.3 MB, cover.jpg + caption.txt committed (d9450ac). Preview sent: msgs 668 (video) + 669 (approval text)."
    ],
    "messages": [
     {
@@ -106,7 +110,8 @@
      "reply_to": 666,
      "date_utc": "2026-12-09T16:54:11Z"
     }
-   ]
+   ],
+   "video_commit": "d9450acba3b9c45c2c3d5d4bf191e5d4af4c1175"
   },
   "compilation_overrides": {
    "2026-11-22": [
