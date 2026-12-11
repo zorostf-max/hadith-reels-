@@ -46,6 +46,11 @@
   "scheduled": {},
   "notes": [
    "2026-12-11: ElevenLabs refused all narration clips (failed/incomplete subscription payment) — both videos rendered silent; owner told in the preview message."
+  ],
+  "preview_message_ids": [
+   677,
+   678,
+   679
   ]
  },
  "rejected_notes": {},
