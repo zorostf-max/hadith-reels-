@@ -356,10 +356,10 @@
       }
     },
     "slots": {
-      "part1": "11:00",
+      "part1": "08:00",
       "part2": "18:00",
-      "facebook_full": "11:00",
-      "youtube_long": "20:00"
+      "facebook_full": "08:00",
+      "youtube_long": "08:00"
     },
     "pending_part2": null
   },
