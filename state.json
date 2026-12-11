@@ -30,7 +30,9 @@
   27,
   28,
   29,
-  30
+  30,
+  31,
+  32
  ],
  "pending_batch": {
   "publish_date": "2026-12-11",
@@ -38,14 +40,88 @@
    31,
    32
   ],
-  "status": "awaiting",
-  "approved": [],
-  "rejected": [],
-  "scheduled": {},
-  "notes": [
-   "2026-12-09 A: 31 (morning, 50.1 s, مختصر: from Abu Bakrah's words; full Ahnaf story in caption) + 32 (night, 51.3 s). Texts verified (surahquran.com mirror of dorar: Bukhari 31 / 32; sunnah.com fetch blocked). Explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. ElevenLabs flows bukhari-031 GRBnJI7BPjIYdI7hvgfQ, bukhari-032 ASh7tfkkPsfggTqemKB1."
+  "status": "done",
+  "approved": [
+   31,
+   32
   ],
-  "messages": [],
+  "rejected": [],
+  "scheduled": {
+   "31": {
+    "slot": "2026-12-11T08:00:00+03:00",
+    "theme": "morning",
+    "main_post": {
+     "id": 463410245,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5093750490060272987",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 463410259,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=8072356011074146146"
+    },
+    "threads": {
+     "id": 463410274,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3140227463076725668"
+    },
+    "facebook_story": {
+     "id": 463410280,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8431711157726982879"
+    },
+    "media_commit": "4ae808d330da36d282a2af5255ce450f2150dce4",
+    "telegram_jobs": [
+     "20261211T042911-000-channel-bukhari-031.json",
+     "20261211T042911-001-channel-bukhari-031-text.json"
+    ]
+   },
+   "32": {
+    "slot": "2026-12-11T20:00:00+03:00",
+    "theme": "night",
+    "main_post": {
+     "id": 463410521,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3195674318048939067",
+     "providers": [
+      "instagram",
+      "youtube",
+      "facebook"
+     ],
+     "firstComment": true
+    },
+    "tiktok": {
+     "id": 463410531,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-6002135530762387282"
+    },
+    "threads": {
+     "id": 463410541,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2275039515514552152"
+    },
+    "facebook_story": {
+     "id": 463410550,
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5462393116795122854"
+    },
+    "media_commit": "4ae808d330da36d282a2af5255ce450f2150dce4",
+    "telegram_jobs": [
+     "20261211T042912-002-channel-bukhari-032.json",
+     "20261211T042912-003-channel-bukhari-032-text.json"
+    ]
+   }
+  },
+  "notes": [
+   "2026-12-09 A: 31 (morning, 50.1 s, مختصر: from Abu Bakrah's words; full Ahnaf story in caption) + 32 (night, 51.3 s). Texts verified (surahquran.com mirror of dorar: Bukhari 31 / 32; sunnah.com fetch blocked). Explanation from Ibn Baz, sharh Sahih al-Bukhari, Kitab al-Iman lesson 02 (binbaz.org.sa) — no Ibn Uthaymeen explanation found. ElevenLabs flows bukhari-031 GRBnJI7BPjIYdI7hvgfQ, bukhari-032 ASh7tfkkPsfggTqemKB1.",
+   "2026-12-11 B: owner approved all (msg 674 'Ok' reply to batch msg 665; msgs 667/675 'Ok' were replies to the seerah reminder 666 / story-3 approval 673, not this batch). Scheduled 31 at 08:00 + 32 at 20:00 Istanbul: IG+YT+FB reel with first comment, TikTok, Threads, FB story — all accepted; Telegram channel jobs queued (04:55Z / 16:55Z)."
+  ],
+  "messages": [
+   {
+    "message_id": 674,
+    "date_utc": "2026-12-10T17:15:17Z",
+    "reply_to": 665,
+    "text": "Ok"
+   }
+  ],
   "preview_message_ids": [
    663,
    664,
