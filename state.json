@@ -309,11 +309,11 @@
           "facebook_post_08:00": 464518521,
           "facebook_story_08:00": 464518534,
           "instagram_story_cover_08:00": 464518547,
-          "youtube_long_20:00": 464473240
+          "youtube_long_08:00": 464520704
         },
         "publish_at": {
           "episode": "2026-12-12T08:00:00+03:00",
-          "youtube_long": "2026-12-12T20:00:00+03:00"
+          "youtube_long": "2026-12-12T08:00:00+03:00"
         },
         "telegram_job": [
           "20261211T202721-000-story-st03.json",
@@ -330,7 +330,8 @@
           "2026-12-05 (live chat 08:3x Istanbul): redone at the owner's request — script.json fully vowelled; «الأَمَةَ» written «الأَمَهْ» (ha, not ta marbuta) in s15/s16 and benefits s09; the last line keeps the hadith's «سَرَقْتِ، زَنَيْتِ» with a clear final ت. Re-voiced all 18 story clips + benefits s09 (other benefits clips unchanged, partly vowelled), re-rendered episode.mp4 (3:11) + long.mp4 (9:40). Previews re-sent: 646 (episode) + 647 (approval + long.mp4 link). Pronunciation could not be verified by ear (no ASR here): owner to listen to the last sentence and the names. If he says ok today, publish: episode 11:00 (or +15 min) + YouTube long 20:00 per T3 rules.",
           "2026-12-10 T1 (Thursday run): story 3 was not scheduled for 2026-12-05 (no reply to previews 646/647; msg 649 'Ok' was the compilation's), so carried over to Sat 2026-12-12 instead of a new story. Script approved, videos (format single) already made at afa9c41 → previews re-sent with the new date: msgs 672 (episode video) + 673 (approval message + long.mp4 link). Friday T3: count replies after 672 only (seerah ep09 script is msg 671). No pending_part2 (single format). next_story stays 3 until scheduled.",
           "2026-12-11 T3: owner ok (msg 675, reply to 673). Scheduled single-format: episode 11:00 (IG Reel + first comment, TikTok, Threads, FB POST, FB Story, IG Story cover, Telegram channel) + long.mp4 YouTube video 20:00 (+ first comment). No YouTube Short (episode 3:11 > 3:00).",
-          "2026-12-12 00:08 Istanbul (owner, live chat): moved every 11:00 post (IG Reel, TikTok, Threads, FB POST, FB Story, IG Story) and the Telegram channel jobs to 08:00; YouTube long stays 20:00."
+          "2026-12-12 00:08 Istanbul (owner, live chat): moved every 11:00 post (IG Reel, TikTok, Threads, FB POST, FB Story, IG Story) and the Telegram channel jobs to 08:00; YouTube long stays 20:00.",
+          "2026-12-12 00:10 Istanbul (owner, live chat): YouTube long video with the benefits also moved to 08:00."
         ],
         "messages": [
           {
