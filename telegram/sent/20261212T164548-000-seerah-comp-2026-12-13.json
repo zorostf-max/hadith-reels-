@@ -1,0 +1,11 @@
+{
+ "job": "20261212T164548-000-seerah-comp-2026-12-13.json",
+ "ref": "seerah-comp-2026-12-13",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-12T16:47:19Z",
+ "message_id": 681,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
