@@ -133,36 +133,23 @@
       "video_commit": "e73768a4c2867a26a6b8c8f7b70af4b64a2b6ec1"
     },
     "compilation": {
-      "week_of": "2026-12-06",
+      "week_of": "2026-12-13",
       "episodes": [
-        5,
-        6
+        7,
+        8
       ],
-      "status": "scheduled",
+      "status": "sent",
       "preview_message_ids": [
-        648
+        681
       ],
-      "messages": [
-        {
-          "message_id": 649,
-          "date_utc": "2026-12-05T19:42:05Z",
-          "text": "Ok"
-        }
-      ],
-      "video": "seerah/compilations/2026-12-06.mp4",
-      "video_commit": "657b9823d337d8bc77443023225543b115ced35e",
-      "description": "seerah/compilations/2026-12-06.txt",
-      "duration_s": 307.1,
+      "messages": [],
+      "video": "seerah/compilations/2026-12-13.mp4",
+      "video_commit": "c8bad9f38ef285d7372d3182a855788c7d65deb1",
+      "description": "seerah/compilations/2026-12-13.txt",
+      "duration_s": 325.4,
       "notes": [
-        "2026-12-05: C1 joined ep05 (Tue 12-01) + ep06 (Thu 12-03); ep05 closing day line + end card + follow button removed, ep06 title card removed, follow button only at the end, ep05's end fade trimmed so no dark gap; preview sent (msg 648).",
-        "2026-12-06: C2 owner approved (msg 649 'Ok'); scheduled YouTube-only (type video) 10:00 Istanbul, Metricool 456108339."
-      ],
-      "approved": "2026-12-05T19:42:05Z (msg 649: Ok)",
-      "publish_at": "2026-12-06T10:00:00+03:00",
-      "metricool_post_id": 456108339,
-      "metricool_uuid": "1351925257674247171",
-      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1351925257674247171",
-      "youtube_title": "السيرة النبوية | الحلقتان 5 و6: وفاة آمنة وكفالة عبد المطلب وفي كفالة أبي طالب وقصة بحيرا الراهب"
+        "2026-12-12: C1 joined ep07 (Tue 12-08) + ep08 (Thu 12-10); ep07 closing day line + end card + follow button removed (scene 16 keeps Omar's «وماذا حدث بعد ذلك يا أبي؟» leading into ep08), ep08 title card removed, follow button only at the end, ep07's end fade trimmed so no dark gap; 39.6 MB; preview sent (msg 681)."
+      ]
     },
     "ep04": {
       "publish_at": "2026-11-26T10:00:00+03:00",
