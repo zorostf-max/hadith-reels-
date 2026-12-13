@@ -87,5 +87,55 @@
       "note": "total_likes shown by vidIQ as 1K"
     },
     "telegram_message_id": 651
+  },
+  {
+    "date": "2026-12-13",
+    "period": "2026-12-07/2026-12-13",
+    "instagram": {
+      "followers": null,
+      "views": 2005,
+      "reels": 9,
+      "avg_skip_rate_pct": 56.1
+    },
+    "youtube": {
+      "subscribers": null,
+      "views": 2266,
+      "videos": 6,
+      "note": "no videos from 2026-12-11..13 in Metricool data"
+    },
+    "tiktok": {
+      "followers": 552,
+      "total_likes": 1500,
+      "views": null,
+      "videos_total": 44,
+      "note": "total_likes shown by vidIQ as 1.5K; per-video views unavailable (vidIQ credits exhausted)"
+    },
+    "experiment_12h_gap": {
+      "instagram": {
+        "2026-12-07": [
+          8,
+          164
+        ],
+        "2026-12-09": [
+          222,
+          6
+        ],
+        "2026-12-11": [
+          7,
+          1252
+        ]
+      },
+      "youtube": {
+        "2026-12-07": [
+          755,
+          979
+        ],
+        "2026-12-09": [
+          522,
+          1
+        ]
+      }
+    },
+    "telegram_message_id": 684
   }
 ]
