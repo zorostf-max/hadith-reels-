@@ -138,17 +138,24 @@
         7,
         8
       ],
-      "status": "sent",
+      "status": "skipped",
       "preview_message_ids": [
         681
       ],
-      "messages": [],
+      "messages": [
+        {
+          "message_id": 682,
+          "date_utc": "2026-12-12T16:48:08Z",
+          "text": "No سوف اوقف هذه السلسله تبع الاحد"
+        }
+      ],
       "video": "seerah/compilations/2026-12-13.mp4",
       "video_commit": "c8bad9f38ef285d7372d3182a855788c7d65deb1",
       "description": "seerah/compilations/2026-12-13.txt",
       "duration_s": 325.4,
       "notes": [
-        "2026-12-12: C1 joined ep07 (Tue 12-08) + ep08 (Thu 12-10); ep07 closing day line + end card + follow button removed (scene 16 keeps Omar's «وماذا حدث بعد ذلك يا أبي؟» leading into ep08), ep08 title card removed, follow button only at the end, ep07's end fade trimmed so no dark gap; 39.6 MB; preview sent (msg 681)."
+        "2026-12-12: C1 joined ep07 (Tue 12-08) + ep08 (Thu 12-10); ep07 closing day line + end card + follow button removed (scene 16 keeps Omar's «وماذا حدث بعد ذلك يا أبي؟» leading into ep08), ep08 title card removed, follow button only at the end, ep07's end fade trimmed so no dark gap; 39.6 MB; preview sent (msg 681).",
+        "2026-12-13: C2 — owner rejected (msg 682: «No سوف اوقف هذه السلسله تبع الاحد» = he will stop the Sunday compilation series). Nothing scheduled; status skipped. The C1/C2 scheduled tasks themselves were not changed by this run."
       ]
     },
     "ep04": {
