@@ -48,6 +48,11 @@
     "scheduled": {},
     "notes": [
       "2026-12-14 A: hooks now open on a moment from the hadith (owner msg 685 approving the weekly-report suggestion; README updated). ElevenLabs refused narration again (subscription past_due: 'failed or incomplete payment') — both videos silent; owner told. 36 shortened in the video to fit ≤55 s (matn page 2 ends at «خلف سرية…»; full text in caption)."
+    ],
+    "preview_message_ids": [
+      688,
+      689,
+      690
     ]
   },
   "rejected_notes": {},
@@ -94,7 +99,7 @@
       "preview_message_ids": [],
       "notes": [
         "2026-12-10 S1: wrote ep09 (أولاده ﷺ من خديجة + بناء الكعبة وقضية التحكيم) from الرحيق المختوم pp. 49–50 (shamela.ws/book/9820, phrase-checked); 14 scenes, 274 spoken words (ep08: 278 words = 2:55). Closing line → Thursday + follow line. 5 new image prompts (old_kaaba, flood_mecca, kaaba_rebuild, black_stone_dispute, stone_cloak), no faces/no Prophet ﷺ; reused majlis, cradle (ep02), mecca_dusk (ep05), kaaba (ep01), mecca_dawn (ep02). Script sent: msg 671 (story 3 previews follow as 672-673 — a reply_to 671 or a plain reply before 672 is for the seerah).",
-        "2026-12-14 S2 (Mon run): no reply to script msg 671 (674/675/682/685/686 concern other items) → reminder sent; status stays script_sent, no video made."
+        "2026-12-14 S2 (Mon run): no reply to script msg 671 (674/675/682/685/686 concern other items) → reminder sent; status stays script_sent, no video made. Reminder = msg 691 (a reply after 691 or reply_to 671/691 is for the seerah; replies to 688-690 are for the hadith batch)."
       ],
       "messages": []
     },
