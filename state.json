@@ -1,5 +1,5 @@
 {
-  "next_hadith": 35,
+  "next_hadith": 37,
   "published": [
     1,
     2,
@@ -37,61 +37,17 @@
     34
   ],
   "pending_batch": {
-    "publish_date": "2026-12-14",
+    "publish_date": "2026-12-16",
     "hadiths": [
-      33,
-      34
+      35,
+      36
     ],
-    "status": "done",
-    "approved": [
-      33,
-      34
-    ],
+    "status": "awaiting",
+    "approved": [],
     "rejected": [],
-    "scheduled": {
-      "33": {
-        "slot": "2026-12-14T10:10:00+03:00",
-        "theme": "morning",
-        "metricool_post_id": 467177580,
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4651566413459507777",
-        "metricool_tiktok_post_id": 467177592,
-        "metricool_threads_post_id": 467177602,
-        "metricool_fb_story_post_id": 467177611,
-        "telegram_jobs": [
-          "20261214T065333-000-channel-bukhari-033.json",
-          "20261214T065333-001-channel-bukhari-033-text.json"
-        ]
-      },
-      "34": {
-        "slot": "2026-12-14T20:00:00+03:00",
-        "theme": "night",
-        "metricool_post_id": 467177969,
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7546772313525825965",
-        "metricool_tiktok_post_id": 467177988,
-        "metricool_threads_post_id": 467178014,
-        "metricool_fb_story_post_id": 467178029,
-        "telegram_jobs": [
-          "20261214T065333-002-channel-bukhari-034.json",
-          "20261214T065333-003-channel-bukhari-034-text.json"
-        ]
-      }
-    },
+    "scheduled": {},
     "notes": [
-      "2026-12-11: ElevenLabs refused all narration clips (failed/incomplete subscription payment) — both videos rendered silent; owner told in the preview message.",
-      "2026-12-14: owner's 'Ok' (msg 686, 07:38 Istanbul) approved both; scheduled live at 09:52 Istanbul on owner's request in chat ('وافقت جدولن'). Late-run fallback: 33 at 10:10, 34 at 20:00. Videos are silent (no narration)."
-    ],
-    "preview_message_ids": [
-      677,
-      678,
-      679
-    ],
-    "messages": [
-      {
-        "message_id": 686,
-        "date_utc": "2026-12-14T04:38:05Z",
-        "text": "Ok",
-        "reply_to_message_id": 679
-      }
+      "2026-12-14 A: hooks now open on a moment from the hadith (owner msg 685 approving the weekly-report suggestion; README updated). ElevenLabs refused narration again (subscription past_due: 'failed or incomplete payment') — both videos silent; owner told. 36 shortened in the video to fit ≤55 s (matn page 2 ends at «خلف سرية…»; full text in caption)."
     ]
   },
   "rejected_notes": {},
@@ -137,7 +93,8 @@
       ],
       "preview_message_ids": [],
       "notes": [
-        "2026-12-10 S1: wrote ep09 (أولاده ﷺ من خديجة + بناء الكعبة وقضية التحكيم) from الرحيق المختوم pp. 49–50 (shamela.ws/book/9820, phrase-checked); 14 scenes, 274 spoken words (ep08: 278 words = 2:55). Closing line → Thursday + follow line. 5 new image prompts (old_kaaba, flood_mecca, kaaba_rebuild, black_stone_dispute, stone_cloak), no faces/no Prophet ﷺ; reused majlis, cradle (ep02), mecca_dusk (ep05), kaaba (ep01), mecca_dawn (ep02). Script sent: msg 671 (story 3 previews follow as 672-673 — a reply_to 671 or a plain reply before 672 is for the seerah)."
+        "2026-12-10 S1: wrote ep09 (أولاده ﷺ من خديجة + بناء الكعبة وقضية التحكيم) from الرحيق المختوم pp. 49–50 (shamela.ws/book/9820, phrase-checked); 14 scenes, 274 spoken words (ep08: 278 words = 2:55). Closing line → Thursday + follow line. 5 new image prompts (old_kaaba, flood_mecca, kaaba_rebuild, black_stone_dispute, stone_cloak), no faces/no Prophet ﷺ; reused majlis, cradle (ep02), mecca_dusk (ep05), kaaba (ep01), mecca_dawn (ep02). Script sent: msg 671 (story 3 previews follow as 672-673 — a reply_to 671 or a plain reply before 672 is for the seerah).",
+        "2026-12-14 S2 (Mon run): no reply to script msg 671 (674/675/682/685/686 concern other items) → reminder sent; status stays script_sent, no video made."
       ],
       "messages": []
     },

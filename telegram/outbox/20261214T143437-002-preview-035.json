@@ -1,0 +1,9 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-035.mp4",
+  "caption": "(١/٢) الحديث رقم 35 — قيام ليلة القدر إيمانًا واحتسابًا — يُنشر الأربعاء ٨:٠٠ صباحًا"
+ },
+ "ref": "preview-035"
+}
