@@ -32,7 +32,9 @@
     29,
     30,
     31,
-    32
+    32,
+    33,
+    34
   ],
   "pending_batch": {
     "publish_date": "2026-12-14",
@@ -40,17 +42,56 @@
       33,
       34
     ],
-    "status": "awaiting",
-    "approved": [],
+    "status": "done",
+    "approved": [
+      33,
+      34
+    ],
     "rejected": [],
-    "scheduled": {},
+    "scheduled": {
+      "33": {
+        "slot": "2026-12-14T10:10:00+03:00",
+        "theme": "morning",
+        "metricool_post_id": 467177580,
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4651566413459507777",
+        "metricool_tiktok_post_id": 467177592,
+        "metricool_threads_post_id": 467177602,
+        "metricool_fb_story_post_id": 467177611,
+        "telegram_jobs": [
+          "20261214T065333-000-channel-bukhari-033.json",
+          "20261214T065333-001-channel-bukhari-033-text.json"
+        ]
+      },
+      "34": {
+        "slot": "2026-12-14T20:00:00+03:00",
+        "theme": "night",
+        "metricool_post_id": 467177969,
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7546772313525825965",
+        "metricool_tiktok_post_id": 467177988,
+        "metricool_threads_post_id": 467178014,
+        "metricool_fb_story_post_id": 467178029,
+        "telegram_jobs": [
+          "20261214T065333-002-channel-bukhari-034.json",
+          "20261214T065333-003-channel-bukhari-034-text.json"
+        ]
+      }
+    },
     "notes": [
-      "2026-12-11: ElevenLabs refused all narration clips (failed/incomplete subscription payment) — both videos rendered silent; owner told in the preview message."
+      "2026-12-11: ElevenLabs refused all narration clips (failed/incomplete subscription payment) — both videos rendered silent; owner told in the preview message.",
+      "2026-12-14: owner's 'Ok' (msg 686, 07:38 Istanbul) approved both; scheduled live at 09:52 Istanbul on owner's request in chat ('وافقت جدولن'). Late-run fallback: 33 at 10:10, 34 at 20:00. Videos are silent (no narration)."
     ],
     "preview_message_ids": [
       677,
       678,
       679
+    ],
+    "messages": [
+      {
+        "message_id": 686,
+        "date_utc": "2026-12-14T04:38:05Z",
+        "text": "Ok",
+        "reply_to_message_id": 679
+      }
     ]
   },
   "rejected_notes": {},
