@@ -1,0 +1,11 @@
+{
+ "job": "20261214T143437-002-preview-035.json",
+ "ref": "preview-035",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-14T14:36:07Z",
+ "message_id": 688,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
