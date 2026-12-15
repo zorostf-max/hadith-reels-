@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/e2506a2480fa56646a8680663cb222f0dc7365da/seerah/ep09/episode.mp4",
+  "caption": "🎬 الحلقة 9 (بعد التصحيح) — أولاده ﷺ وبناء الكعبة وقضية التحكيم",
+  "supports_streaming": true
+ },
+ "ref": "seerah-ep09-preview-v2"
+}
