@@ -87,8 +87,8 @@
       "approved": "2026-11-11",
       "metricool_uuid": "-1903460450320038547"
     },
-    "next_episode": 9,
-    "next_topic": "أولاده ﷺ من خديجة ثم بناء الكعبة وقضية التحكيم — حسب ترتيب الرحيق المختوم",
+    "next_episode": 10,
+    "next_topic": "حياته ﷺ قبل البعثة (السيرة الإجمالية قبل النبوة) ثم في ظلال النبوة والرسالة: غار حراء ونزول الوحي — حسب ترتيب الرحيق المختوم",
     "days": [
       "Tue",
       "Thu"
@@ -97,7 +97,7 @@
     "pending": {
       "episode": 9,
       "publish_date": "2026-12-15",
-      "status": "video_sent",
+      "status": "scheduled",
       "script_message_ids": [
         671
       ],
@@ -119,6 +119,11 @@
           "date_utc": "2026-12-15T04:58:50Z",
           "text": "Ok",
           "reply_to_message_id": 691
+        },
+        {
+          "date_utc": "2026-12-15T08:16:00Z",
+          "text": "انشرها الان",
+          "via": "live session"
         }
       ],
       "video_commit": "e2506a2480fa56646a8680663cb222f0dc7365da",
@@ -266,6 +271,21 @@
       "telegram_job_rest": "20261210T073257-001-seerah-ep08-rest.json",
       "approved": "2026-12-10 (owner, live chat: published on YouTube himself, then «انشرها على البقية»)",
       "video_commit": "d9450acba3b9c45c2c3d5d4bf191e5d4af4c1175"
+    },
+    "ep09": {
+      "publish_at": "2026-12-15T11:25:00+03:00",
+      "metricool_post_id": 469042541,
+      "metricool_uuid": "-4944851223927501656",
+      "metricool_tiktok_post_id": 469042567,
+      "metricool_threads_post_id": 469042585,
+      "metricool_fb_story_post_id": 469042606,
+      "metricool_ig_story_post_id": 469042624,
+      "youtube_title": "كادت قريش تتقاتل في الحرم على حجر… فمن حلّ النزاع؟ | السيرة النبوية للأطفال – الحلقة 9",
+      "first_comment": "ماذا تعلّمتَ من حلّ النبي ﷺ لنزاع القبائل؟ 👇",
+      "telegram_job": "20261215T081751-000-seerah-ep09.json",
+      "telegram_job_rest": "20261215T081751-001-seerah-ep09-rest.json",
+      "approved": "2026-12-15 (owner, live chat: «انشرها الان» after the corrected preview 698/699)",
+      "video_commit": "e2506a2480fa56646a8680663cb222f0dc7365da"
     }
   },
   "stories": {
