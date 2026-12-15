@@ -98,10 +98,13 @@
       "episode": 10,
       "publish_date": "2026-12-17",
       "status": "script_sent",
-      "script_message_ids": [],
+      "script_message_ids": [
+        701
+      ],
       "preview_message_ids": [],
       "notes": [
-        "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode)."
+        "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode).",
+        "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah."
       ],
       "messages": []
     },
