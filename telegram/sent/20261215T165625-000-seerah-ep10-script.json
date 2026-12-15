@@ -1,0 +1,11 @@
+{
+ "job": "20261215T165625-000-seerah-ep10-script.json",
+ "ref": "seerah-ep10-script",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-15T16:58:16Z",
+ "message_id": 701,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
