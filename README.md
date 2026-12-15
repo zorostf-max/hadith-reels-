@@ -6,6 +6,7 @@ Animated reels of Sahih al-Bukhari hadiths, in order, each with points from Shay
 - `data/bukhari-NNN.json`: content of each video. `videos/bukhari-NNN.mp4` + `.txt`: the video and its post caption.
 - **Background follows the publishing time** (owner's request): `morning` = 08:00 slot (dawn sky, sun rising behind the dome), `noon` (blue midday sky, sun high — not used while there are only 2 daily slots), `night` = 20:00 slot (night sky, crescent moon, lit lanterns). The mapping is in `state.json` → `slot_themes`.
 - **Telegram goes through the GitHub Actions bridge** (`telegram/README.md`) since 2026-11-09 — never use AnythingMCP's Telegram tools (the owner's AnythingMCP trial ends 2026-11-12) and never call getUpdates yourself. Anywhere this runbook says "tell the owner on Telegram", queue a `sendMessage` job to the owner's chat_id and push.
+- **Language (owner's request 2026-12-15):** every message to the owner — Telegram, push notifications, run summaries — is in Arabic, never English (only his reply words ok / no stay English).
 - `state.json`: shared state between scheduled runs. Always pull before reading it, and commit + push after changing it.
 - Public video URL used for Telegram and publishing: `https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-NNN.mp4`
 
