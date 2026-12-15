@@ -1,0 +1,11 @@
+{
+ "job": "20261215T051744-002-batch-2026-12-16-voice.json",
+ "ref": "batch-2026-12-16-voice",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-15T05:19:43Z",
+ "message_id": 695,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
