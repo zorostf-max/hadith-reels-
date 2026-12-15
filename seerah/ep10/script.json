@@ -1,0 +1,325 @@
+{
+  "episode": 10,
+  "title": "الأمين وغار حراء",
+  "series_label": "السيرة النبوية · الحلقة ١٠",
+  "sources": [
+    "الرحيق المختوم للمباركفوري — «السيرة الإجمالية قبل النبوة» (ص ٥١–٥٢) ثم «في ظلال النبوة والرسالة»: «في غار حراء» و«جبريل ينزل بالوحي» (ص ٥٣–٥٤)",
+    "صحيح البخاري — كتاب بدء الوحي، حديث عائشة رضي الله عنها (رقم ٣): «فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح، ثم حُبِّب إليه الخلاء» وقول خديجة رضي الله عنها",
+    "فتح الباري لابن حجر — شرح حديث بدء الوحي (معنى «الكَلّ» و«فلق الصبح»)؛ تفسير ابن كثير — المائدة: ٣ (معنى «النُّصُب»)"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "احمد النبرة العميقة الدافئة"
+    },
+    "maryam": {
+      "voice_id": "NQyF5U0t336unYhQXcuv",
+      "name": "Mimi"
+    },
+    "omar": {
+      "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+      "name": "Salama"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "majlis": {
+      "file": "../assets/majlis.png",
+      "reuse": true
+    },
+    "sheep_hills": {
+      "file": "../ep08/img/sheep_hills.png",
+      "reuse": true
+    },
+    "khadija_house": {
+      "file": "../ep08/img/khadija_house.png",
+      "reuse": true
+    },
+    "mecca_dawn": {
+      "file": "../ep02/img/mecca_dawn.png",
+      "reuse": true
+    },
+    "festival_far": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Old Mecca at night seen from a quiet empty rocky hillside path in the foreground: far away in the valley below, a noisy pagan festival with bonfires, torches and a tiny distant faceless crowd in robes around rough standing stones, all small and blurred in the distance; the foreground path is calm, empty and leads away into the dark hills under a starry sky. Palette of deep blue, violet and warm orange firelight. No idols in close-up. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "mecca_market": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A busy old Meccan street market in warm morning light, seen from far away and slightly above: simple mud-brick houses, cloth awnings, baskets of dates, jars, bales of cloth, a few camels resting, and tiny distant faceless people in robes seen from behind trading peacefully, rocky mountains around. Palette of sand, ochre, terracotta and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "jabal_nour": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A tall steep rocky mountain (Jabal al-Nour) rising alone above a quiet desert valley near old Mecca in the soft light of late afternoon, a narrow rocky path winding up its side toward a tiny dark cave opening near the top, a small waterskin and a small cloth food bundle resting on a rock at the foot of the path. Absolutely no people, no figures, no humans at all. Palette of sand, ochre, rose and dusty blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "hira_inside": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Inside a small narrow rock cave high on a mountain, looking out through its opening at a wide calm view of desert valleys and distant mountains under a pale golden sky, a simple woven mat on the rocky floor and a small clay water jar beside it, peaceful and quiet. Absolutely no people, no figures, no humans at all. Palette of warm stone brown, gold and soft blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "hira_night": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A tall rocky mountain with a tiny cave opening near its top at night, seen from far away, under a vast deep-blue sky full of stars, a gentle soft beam of pale golden light falling from the sky onto the mountain top, calm and full of awe, the sleeping valley of old Mecca with tiny dark houses below. Absolutely no people, no figures, no humans at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "majlis",
+      "cam": "children",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "يا أبي، لماذا سمّى قومُه النبيَّ صلّى اللهُ عليهِ وسلَّم: الأمين، قبلَ أن يُبعَث؟",
+          "bubble": [
+            "يا أبي، لماذا سمّاه قومُه «الأمين»",
+            "قبل أن يُبعَث؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "اسمعوا يا مَرْيَم كيفَ كانت حياتُه قبلَ النُّبُوَّة.",
+          "bubble": [
+            "اسمعوا يا مريم",
+            "كيف كانت حياتُه قبل النبوّة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "sheep_hills",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "كانَ صلّى اللهُ عليهِ وسلَّم يَسْتَعِينُ بِصَمْتِهِ الطَّوِيلِ على طُولِ التَّأَمُّل.",
+          "caption": "صمتٌ طويل… وتأمُّلٌ طويل"
+        },
+        {
+          "who": "father",
+          "tts": "ثُمَّ عايَشَ النّاس، فَما وَجَدَ حَسَنًا شارَكَ فيه، وإلّا عادَ إلى عُزْلَتِه.",
+          "caption": "ما وجد حسنًا شارك فيه"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "festival_far",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فكانَ لا يَشْرَبُ الخَمْر، ولا يأكُلُ مِمّا ذُبِحَ على النُّصُب، ولا يَحْضُرُ لِلأَوْثانِ عِيدًا ولا احْتِفالًا.",
+          "caption": "لا يحضر للأوثان عيدًا ولا احتفالًا"
+        },
+        {
+          "who": "father",
+          "tts": "بل كانَ مِن أوَّلِ نَشْأَتِه نافِرًا من هذه المَعْبُوداتِ الباطِلة، حتّى لم يَكُنْ شيءٌ أَبْغَضَ إليه منها.",
+          "caption": "لم يكن شيءٌ أبغضَ إليه منها"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ما النُّصُب؟",
+          "bubble": [
+            "يا أبي،",
+            "ما النُّصُب؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "حِجارةٌ كانت حولَ الكعبة، كانَ العربُ في جاهِلِيَّتِهم يَذْبَحُونَ عِنْدَها.",
+          "bubble": [
+            "حجارةٌ كانت حول الكعبة",
+            "كان العرب في جاهليتهم يذبحون عندها"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "mecca_market",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وكانَ أفضلَ قومِه مُرُوءَة، وأحسنَهم خُلُقًا، وأصدقَهم حديثًا، وأعظمَهم حِلْمًا، وأوفاهم عَهْدًا، وآمَنَهُم أمانة.",
+          "caption": "أصدقُهم حديثًا… وآمنُهم أمانة"
+        },
+        {
+          "who": "father",
+          "tts": "حتّى سمّاه قومُه: الأَمِين.",
+          "caption": "حتى سمّاه قومُه: «الأمين»"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "khadija_house",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وكانَ كما قالت أمُّ المؤمنينَ خَدِيجَةُ رَضِيَ اللهُ عنها: يَحْمِلُ الكَلّ، ويَكْسِبُ المَعْدُوم، ويَقْرِي الضَّيْف، ويُعِينُ على نَوائِبِ الحَقّ.",
+          "caption": "«يحمل الكَلّ ويَقري الضيف»"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "يا أبي، ما معنى يَحْمِلُ الكَلّ؟",
+          "bubble": [
+            "يا أبي، ما معنى",
+            "«يحمل الكَلّ»؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "الكَلُّ: مَن لا يَسْتَقِلُّ بأمرِه، فكانَ يَحْمِلُ عنه.",
+          "bubble": [
+            "الكَلّ: مَن لا يستقلّ بأمره",
+            "فكان يحمل عنه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "jabal_nour",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ولمّا تقارَبَتْ سِنُّهُ صلّى اللهُ عليهِ وسلَّم الأربعين، حُبِّبَ إليه الخَلاء.",
+          "caption": "قارب الأربعين… فحُبِّب إليه الخلاء"
+        },
+        {
+          "who": "father",
+          "tts": "فكانَ يأخُذُ السَّوِيقَ والماء، ويذهَبُ إلى غارِ حِراءٍ في جَبَلِ النُّور، على مَبْعَدَةِ نحوِ مِيلَيْنِ من مكّة.",
+          "caption": "غار حراء… في جبل النور"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "hira_inside",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وهو غارٌ لطيف، طولُه أربعةُ أَذْرُع.",
+          "caption": "غارٌ لطيف: طولُه أربعة أذرع"
+        },
+        {
+          "who": "father",
+          "tts": "فيُقِيمُ فيه شَهْرَ رَمَضان، يُطْعِمُ مَن جاءَه من المساكين، ويَقْضِي وقتَه في العِبادةِ والتَّفْكِيرِ فيما حولَه من مَشاهِدِ الكَوْن.",
+          "caption": "يُطعم المساكين… ويتعبّد ويتفكّر"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "mecca_dawn",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ولمّا تكامَلَ له أربعونَ سنة، بدأت آثارُ النُّبُوَّة، وتلك الآثارُ هي الرُّؤْيا.",
+          "caption": "أربعون سنة… وبدأت الرؤيا"
+        },
+        {
+          "who": "father",
+          "tts": "فكانَ لا يَرى رُؤْيا إلّا جاءت مِثْلَ فَلَقِ الصُّبْح.",
+          "caption": "مثلَ فَلَقِ الصُّبح"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ما فَلَقُ الصُّبْح؟",
+          "bubble": [
+            "يا أبي،",
+            "ما فَلَقُ الصُّبح؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "ضِياؤُه؛ أي تأتي واضِحةً كضَوْءِ الصَّباح.",
+          "bubble": [
+            "ضياؤه…",
+            "تأتي واضحةً كضوء الصباح"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "hira_night",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "حتّى مَضَتْ على ذلك سِتَّةُ أشهُر. فلمّا كانَ رمضانُ من السَّنةِ الثّالثةِ من عُزْلَتِه بِحِراء، شاءَ اللهُ أن يُفِيضَ من رحمتِه على أهلِ الأرض.",
+          "caption": "رمضان… في غار حراء"
+        },
+        {
+          "who": "father",
+          "tts": "فأكْرَمَه بالنُّبُوَّة، وأنزلَ إليه جِبْرِيلَ بآياتٍ من القرآن.",
+          "caption": "فأكرمه الله بالنبوّة"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "majlis",
+      "cam": "wide",
+      "end_card": "تابعنا لتسمع البقية",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "وماذا قالَ له جِبْرِيلُ يا أبي؟",
+          "bubble": [
+            "وماذا قال له جبريل",
+            "يا أبي؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "هذه حكايةُ يومِ الثُّلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "bubble": [
+            "هذه حكايةُ الثلاثاء إن شاء الله",
+            "فتابِعونا حتى لا تفوتَكم"
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "planned_slot": "2026-12-17 (Thursday) 10:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "closing_line_rule": "Aired Thursday → last father line «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "notes": [
+    "2026-12-15 S1: narration follows الرحيق المختوم wording, checked phrase by phrase on shamela.ws/book/9820 pp. 51–54: «وكان يستعين بصمته الطويل على طول التأمل… ثم عايش الناس على بصيرة من أمره وأمرهم، فما وجد حسنا شارك فيه، وإلا عاد إلى عزلته العتيدة فكان لا يشرب الخمر، ولا يأكل مما ذبح على النصب، ولا يحضر للأوثان عيدا، ولا احتفالا، بل كان من أول نشأته نافرا من هذه المعبودات الباطلة، حتى لم يكن شيء أبغض إليه منها» · «فكان أفضل قومه مروءة، وأحسنهم خلقا… وأعظمهم حلما، وأصدقهم حديثا… وأوفاهم عهدا، وآمنهم أمانة، حتى سماه قومه: الأمين… وكان كما قالت أم المؤمنين خديجة رضي الله عنها: يحمل الكل، ويكسب المعدوم، ويقري الضيف ويعين على نوائب الحق» · «ولما تقاربت سنه ﷺ الأربعين… حبب إليه الخلاء، فكان يأخذ السويق والماء ويذهب إلى غار حراء في جبل النور، على مبعدة نحو ميلين من مكة- وهو غار لطيف طوله أربعة أذرع… فيقيم فيه شهر رمضان، يطعم من جاءه من المساكين، ويقضي وقته في العبادة والتفكير فيما حوله من مشاهد الكون» · «ولما تكامل له أربعون سنة… بدأت آثار النبوة… وتلك الآثار هي الرؤيا، فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح، حتى مضت على ذلك ستة أشهر… فلما كان رمضان من السنة الثالثة من عزلته ﷺ بحراء شاء الله أن يفيض من رحمته على أهل الأرض، فأكرمه بالنبوة، وأنزل إليه جبريل بآيات من القرآن». Small joins: «ثم عايش الناس» (source: «ثم عايش الناس على بصيرة من أمره وأمرهم»), «إلى عزلته» (source «عزلته العتيدة»), lists of qualities shortened.",
+    "Left out: the 'two nights' hadith (p. 51; the book notes Ibn Kathir weakened it), the izar story while carrying stones (Bukhari; not suited to a children's short), «ومعه أهله قريبا منه», the cave's width, the long reflections (في ظلال القرآن), the date discussion (21 Ramadan / 10 Aug 610) — kept the book's plain statement only, and the full revelation hadith (next episode).",
+    "Majlis explanations (word rule), checked: النُّصُب = «كانت النصب حجارة حول الكعبة… كان العرب في جاهليتها يذبحون عندها» (تفسير ابن كثير، المائدة ٣، عن مجاهد وابن جريج); الكَلّ = «هو من لا يستقل بأمره» (فتح الباري، بدء الوحي ح٣); فلق الصبح = «والمراد بفلق الصبح ضياؤه، وخص بالتشبيه لظهوره الواضح» (فتح الباري).",
+    "No image depicts the Prophet ﷺ, Jibril or any face: empty hills (ep08 sheep_hills), a far-away festival with tiny faceless crowd and an EMPTY foreground path, market with tiny faceless people from behind, Khadija's house (ep08), the mountain and the cave empty (food bundle/water jar only), dawn (ep02), light over the mountain at night with no figure.",
+    "For S2 (Pronunciation of names): «مَرْيَم» (a), «عُمَر» (u), «خَدِيجَة» (a), «حِراء» (i), «جِبْرِيل» (i). Next topic in الرحيق المختوم: «جبريل ينزل بالوحي» — حديث عائشة في البخاري: «اقرأ… ما أنا بقارئ»، زمّلوني، خديجة وورقة بن نوفل (p. 55)."
+  ],
+  "timing": {
+    "lead": 0.3,
+    "gap": 0.3,
+    "tail": 0.35
+  }
+}

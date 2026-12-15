@@ -95,42 +95,15 @@
     ],
     "slot": "10:00",
     "pending": {
-      "episode": 9,
-      "publish_date": "2026-12-15",
-      "status": "scheduled",
-      "script_message_ids": [
-        671
-      ],
-      "preview_message_ids": [
-        698,
-        699
-      ],
+      "episode": 10,
+      "publish_date": "2026-12-17",
+      "status": "script_sent",
+      "script_message_ids": [],
+      "preview_message_ids": [],
       "notes": [
-        "2026-12-10 S1: wrote ep09 (أولاده ﷺ من خديجة + بناء الكعبة وقضية التحكيم) from الرحيق المختوم pp. 49–50 (shamela.ws/book/9820, phrase-checked); 14 scenes, 274 spoken words (ep08: 278 words = 2:55). Closing line → Thursday + follow line. 5 new image prompts (old_kaaba, flood_mecca, kaaba_rebuild, black_stone_dispute, stone_cloak), no faces/no Prophet ﷺ; reused majlis, cradle (ep02), mecca_dusk (ep05), kaaba (ep01), mecca_dawn (ep02). Script sent: msg 671 (story 3 previews follow as 672-673 — a reply_to 671 or a plain reply before 672 is for the seerah).",
-        "2026-12-14 S2 (Mon run): no reply to script msg 671 (674/675/682/685/686 concern other items) → reminder sent; status stays script_sent, no video made. Reminder = msg 691 (a reply after 691 or reply_to 671/691 is for the seerah; replies to 688-690 are for the hadith batch).",
-        "2026-12-15: owner 'Ok' (msg 692, 07:58 Istanbul, reply to reminder 691) approved the ep09 script — after the Monday S2 run, so no video exists for today's 10:00 slot.",
-        "2026-12-15 08:2x Istanbul (owner live: «بلش بالفيديو من هلا»): produced ep09 now instead of moving it — 5 new images (gpt-image-2.5-sunburst, 1 each, checked: no faces, figures from behind), 23 voice clips + 1 retake of s01b («عُمَر» measured as 'a', take 2 'unclear' → kept take 2); bracket directions trimmed; all clips silence-trimmed to fit (179.0 s → 174.8 s = 2:55). Preview sent 696 + 697: publish TODAY 15 min after the owner's ok (or at the time he gives). The 10:00 slot is missed; S3 schedule rules apply at the new time.",
-        "2026-12-15 09:25 Istanbul S3 run: inbox refreshed — no reply after preview 696/697 (only msg 692, the script ok). Nothing scheduled (Metricool empty for today). NOT marked skipped: preview msg 697 (live session) promised publishing today 15 min after his ok at any time, so status stays video_sent; a later 'ok' today needs a live session or a manual run to schedule it.",
-        "2026-12-15 ~10:40 Istanbul (owner live): owner reported spelling/reading errors; confirmed 4: «ولدت له», «فلا يُدخلوا», «يُحَكِّموا», «رضيناه». Re-voiced s02b/s08a/s11a/s11b (s11b needed 2 takes), STT-verified, caption.txt stray first line removed + engagement question reworded (also in caption.threads.txt; first comment = «ماذا تعلّمتَ من حلّ النبي ﷺ لنزاع القبائل؟ 👇»). Re-rendered 2:55.8 at e2506a2. Corrected preview sent 698 (video) + 699; schedule 15 min after his ok, as promised."
+        "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode)."
       ],
-      "messages": [
-        {
-          "message_id": 692,
-          "date_utc": "2026-12-15T04:58:50Z",
-          "text": "Ok",
-          "reply_to_message_id": 691
-        },
-        {
-          "date_utc": "2026-12-15T08:16:00Z",
-          "text": "انشرها الان",
-          "via": "live session"
-        }
-      ],
-      "video_commit": "e2506a2480fa56646a8680663cb222f0dc7365da",
-      "old_preview_message_ids": [
-        696,
-        697
-      ]
+      "messages": []
     },
     "compilation_overrides": {
       "2026-11-22": [
