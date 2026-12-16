@@ -50,6 +50,11 @@
   "scheduled": {},
   "notes": [
    "2026-12-16 A: 37 (قيام رمضان) morning, 38 (صوم رمضان) night; narrated (Hijazi, 1 take each); points from Ibn Uthaymeen شرح رياض الصالحين ج5 ص217-219 / ص270-272 (shamela 9260). Abu Hurayrah vowel check 'unclear' (F2 low ~1150-1240, likely u)."
+  ],
+  "preview_message_ids": [
+   704,
+   705,
+   706
   ]
  },
  "rejected_notes": {},
@@ -99,7 +104,10 @@
     "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah.",
     "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over."
    ],
-   "messages": []
+   "messages": [],
+   "reminder_message_ids": [
+    707
+   ]
   },
   "compilation_overrides": {
    "2026-11-22": [
