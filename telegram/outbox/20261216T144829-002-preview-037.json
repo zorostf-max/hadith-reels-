@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-037.mp4",
+  "caption": "(١/٢) الحديث رقم 37 — فضل قيام رمضان (التراويح) — يُنشر الجمعة ٨:٠٠ صباحًا",
+  "supports_streaming": true
+ },
+ "ref": "preview-037"
+}
