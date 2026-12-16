@@ -34,7 +34,9 @@
     31,
     32,
     33,
-    34
+    34,
+    35,
+    36
   ],
   "pending_batch": {
     "publish_date": "2026-12-16",
@@ -42,13 +44,44 @@
       35,
       36
     ],
-    "status": "awaiting",
-    "approved": [],
+    "status": "done",
+    "approved": [
+      35,
+      36
+    ],
     "rejected": [],
-    "scheduled": {},
+    "scheduled": {
+      "35": {
+        "slot": "2026-12-16T08:00:00+03:00",
+        "theme": "morning",
+        "metricool_post_id": 470573950,
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7290954263616011296",
+        "metricool_tiktok_post_id": 470573962,
+        "metricool_threads_post_id": 470573968,
+        "metricool_fb_story_post_id": 470573979,
+        "telegram_jobs": [
+          "20261216T043124-000-channel-bukhari-035.json",
+          "20261216T043124-001-channel-bukhari-035-text.json"
+        ]
+      },
+      "36": {
+        "slot": "2026-12-16T20:00:00+03:00",
+        "theme": "night",
+        "metricool_post_id": 470574233,
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2163767969062828271",
+        "metricool_tiktok_post_id": 470574246,
+        "metricool_threads_post_id": 470574255,
+        "metricool_fb_story_post_id": 470574264,
+        "telegram_jobs": [
+          "20261216T043124-002-channel-bukhari-036.json",
+          "20261216T043124-003-channel-bukhari-036-text.json"
+        ]
+      }
+    },
     "notes": [
       "2026-12-14 A: hooks now open on a moment from the hadith (owner msg 685 approving the weekly-report suggestion; README updated). ElevenLabs refused narration again (subscription past_due: 'failed or incomplete payment') — both videos silent; owner told. 36 shortened in the video to fit ≤55 s (matn page 2 ends at «خلف سرية…»; full text in caption).",
-      "2026-12-15 08:1x Istanbul (owner live: ElevenLabs plan renewed): narrated both videos (Hijazi, eleven_v4, 1 take each); 35 = 43.8 s; 36 = 54.5 s (pt0 starts at «فيه…» without «قال الشيخ ابن عثيمين», pt0+outro atempo 1.06 to stay ≤55 s). Name vowels checked with check_vowel.py: 'unclear' (not i) — owner asked to listen. Voiced previews re-sent: 693, 694 + approval msg 695. Use the commit-pinned URLs at video_commit (main URL may be cached)."
+      "2026-12-15 08:1x Istanbul (owner live: ElevenLabs plan renewed): narrated both videos (Hijazi, eleven_v4, 1 take each); 35 = 43.8 s; 36 = 54.5 s (pt0 starts at «فيه…» without «قال الشيخ ابن عثيمين», pt0+outro atempo 1.06 to stay ≤55 s). Name vowels checked with check_vowel.py: 'unclear' (not i) — owner asked to listen. Voiced previews re-sent: 693, 694 + approval msg 695. Use the commit-pinned URLs at video_commit (main URL may be cached).",
+      "2026-12-16 B 07:30 Istanbul: owner 'Ok' (msg 702, reply to 695) = all approved. 35 → 08:00 morning, 36 → 20:00 night; IG+YT+FB reel (first comment ok), TikTok, Threads, FB story all accepted; channel jobs queued 04:55Z / 16:55Z."
     ],
     "preview_message_ids": [
       688,
@@ -58,7 +91,15 @@
       694,
       695
     ],
-    "video_commit": "be76497431bef74ad46c740e07a4b2c4d4ee51ab"
+    "video_commit": "be76497431bef74ad46c740e07a4b2c4d4ee51ab",
+    "messages": [
+      {
+        "message_id": 702,
+        "date_utc": "2026-12-16T04:28:29Z",
+        "text": "Ok",
+        "reply_to_message_id": 695
+      }
+    ]
   },
   "rejected_notes": {},
   "telegram_chat_id": "6875821347",
