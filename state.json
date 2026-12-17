@@ -84,8 +84,8 @@
    "approved": "2026-11-11",
    "metricool_uuid": "-1903460450320038547"
   },
-  "next_episode": 10,
-  "next_topic": "حياته ﷺ قبل البعثة (السيرة الإجمالية قبل النبوة) ثم في ظلال النبوة والرسالة: غار حراء ونزول الوحي — حسب ترتيب الرحيق المختوم",
+  "next_episode": 11,
+  "next_topic": "في ظلال النبوة والرسالة: جبريل ينزل بالوحي (حديث بدء الوحي: «اقرأ»، رجوعه إلى خديجة رضي الله عنها، ورقة بن نوفل) ثم فترة الوحي — حسب ترتيب الرحيق المختوم",
   "days": [
    "Tue",
    "Thu"
@@ -94,7 +94,7 @@
   "pending": {
    "episode": 10,
    "publish_date": "2026-12-17",
-   "status": "video_sent",
+   "status": "scheduled",
    "script_message_ids": [
     701
    ],
@@ -106,7 +106,8 @@
     "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode).",
     "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah.",
     "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over.",
-    "2026-12-17 ~08:30 Istanbul: owner (live chat) asked why the seerah video wasn't ready; produced ep10 now (commit b5c01cd, 176 s) and sent the preview 709/710. S3 at ~09:23 checks the reply."
+    "2026-12-17 ~08:30 Istanbul: owner (live chat) asked why the seerah video wasn't ready; produced ep10 now (commit b5c01cd, 176 s) and sent the preview 709/710. S3 at ~09:23 checks the reply.",
+    "2026-12-17 S3: owner approved the preview (msg 711 'Ok' reply_to 710); scheduled for 10:00 on IG+YT+FB (first comment), TikTok, Threads, FB Story, IG Story, Telegram channel."
    ],
    "messages": [
     {
@@ -114,6 +115,12 @@
      "date_utc": "2026-12-16T19:36:26Z",
      "text": "Ok",
      "reply_to": 707
+    },
+    {
+     "message_id": 711,
+     "date_utc": "2026-12-17T06:25:50Z",
+     "text": "Ok",
+     "reply_to": 710
     }
    ],
    "reminder_message_ids": [
@@ -274,6 +281,21 @@
    "telegram_job_rest": "20261215T081751-001-seerah-ep09-rest.json",
    "approved": "2026-12-15 (owner, live chat: «انشرها الان» after the corrected preview 698/699)",
    "video_commit": "e2506a2480fa56646a8680663cb222f0dc7365da"
+  },
+  "ep10": {
+   "publish_at": "2026-12-17T10:00:00+03:00",
+   "metricool_post_id": 472334096,
+   "metricool_uuid": "8886248135360464081",
+   "metricool_tiktok_post_id": 472334277,
+   "metricool_threads_post_id": 472334290,
+   "metricool_fb_story_post_id": 472334302,
+   "metricool_ig_story_post_id": 472334310,
+   "youtube_title": "قبل النبوة سمّوه «الأمين»… فماذا كان يفعل وحده في غار حراء؟ | السيرة النبوية للأطفال – الحلقة 10",
+   "first_comment": "أيُّ صفةٍ من صفاته ﷺ قبل النبوة تحبّ أن تتعلّمها؟ 👇",
+   "telegram_job": "20261217T062720-000-seerah-ep10.json",
+   "telegram_job_rest": "20261217T062720-001-seerah-ep10-rest.json",
+   "approved": "2026-12-17 (owner, Telegram msg 711 'Ok' reply to preview 710)",
+   "video_commit": "b5c01cde43b514570b79b5929a8334bbde45910d"
   }
  },
  "stories": {
