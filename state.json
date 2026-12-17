@@ -94,17 +94,28 @@
   "pending": {
    "episode": 10,
    "publish_date": "2026-12-17",
-   "status": "script_sent",
+   "status": "video_sent",
    "script_message_ids": [
     701
    ],
-   "preview_message_ids": [],
+   "preview_message_ids": [
+    709,
+    710
+   ],
    "notes": [
     "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode).",
     "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah.",
-    "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over."
+    "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over.",
+    "2026-12-17 ~08:30 Istanbul: owner (live chat) asked why the seerah video wasn't ready; produced ep10 now (commit b5c01cd, 176 s) and sent the preview 709/710. S3 at ~09:23 checks the reply."
    ],
-   "messages": [],
+   "messages": [
+    {
+     "message_id": 708,
+     "date_utc": "2026-12-16T19:36:26Z",
+     "text": "Ok",
+     "reply_to": 707
+    }
+   ],
    "reminder_message_ids": [
     707
    ]
