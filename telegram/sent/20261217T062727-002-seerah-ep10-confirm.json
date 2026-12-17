@@ -1,0 +1,11 @@
+{
+ "job": "20261217T062727-002-seerah-ep10-confirm.json",
+ "ref": "seerah-ep10-confirm",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-17T06:29:35Z",
+ "message_id": 712,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
