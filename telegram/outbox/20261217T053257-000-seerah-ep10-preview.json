@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": 6875821347,
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/b5c01cde43b514570b79b5929a8334bbde45910d/seerah/ep10/episode.mp4",
+  "caption": "🎬 الحلقة ١٠ — الأمين وغار حراء — تُنشر اليوم الخميس ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "seerah-ep10-preview"
+}
