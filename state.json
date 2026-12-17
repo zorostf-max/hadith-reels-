@@ -95,10 +95,13 @@
    "episode": 11,
    "publish_date": "2026-12-22",
    "status": "script_sent",
-   "script_message_ids": [],
+   "script_message_ids": [
+    713
+   ],
    "preview_message_ids": [],
    "notes": [
-    "2026-12-17 S1: wrote ep11 (اقرأ… أول الوحي: حديث بدء الوحي من «وكان يخلو بغار حراء» إلى «وفتر الوحي» + حكمة الفترة عن ابن حجر) from الرحيق المختوم pp. 55–57 (shamela.ws/book/9820, phrase-checked) and فتح الباري (word meanings). 12 scenes, ~286 spoken words. Closing line → Thursday + follow line. 4 new image prompts (hira_light, night_path, waraqa_room, quiet_days), reused majlis, jabal_nour + hira_night (ep10), khadija_house (ep08). No Prophet ﷺ/Jibril/faces. Next topic: Jibril's second coming (المدثر)."
+    "2026-12-17 S1: wrote ep11 (اقرأ… أول الوحي: حديث بدء الوحي من «وكان يخلو بغار حراء» إلى «وفتر الوحي» + حكمة الفترة عن ابن حجر) from الرحيق المختوم pp. 55–57 (shamela.ws/book/9820, phrase-checked) and فتح الباري (word meanings). 12 scenes, ~286 spoken words. Closing line → Thursday + follow line. 4 new image prompts (hira_light, night_path, waraqa_room, quiet_days), reused majlis, jabal_nour + hira_night (ep10), khadija_house (ep08). No Prophet ﷺ/Jibril/faces. Next topic: Jibril's second coming (المدثر).",
+    "Script sent: msg 713 (2026-12-17 16:57 UTC). Story 4 scripts follow as 714–716 — a reply_to 713 is for the seerah; a plain 'ok' after 716 is ambiguous (ask or treat as both if he says so)."
    ],
    "messages": []
   },
@@ -293,14 +296,19 @@
    "story": 4,
    "publish_date": "2026-12-19",
    "status": "script_sent",
-   "script_message_ids": [],
+   "script_message_ids": [
+    714,
+    715,
+    716
+   ],
    "preview_message_ids": [],
    "messages": [],
    "folder": "stories/st04",
    "part": 1,
    "queue_item": 6,
    "notes": [
-    "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00."
+    "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00.",
+    "Script sent: msgs 714–716 (2026-12-17 16:57 UTC; 716 = approval prompt). Seerah ep11 script is msg 713 just before — a reply_to 713 is for the seerah, a reply_to 714–716 or an ok naming the story is for story 4."
    ]
   },
   "published": {
@@ -415,7 +423,11 @@
    "story": 4,
    "publish_date": "2026-12-19",
    "status": "script_sent",
-   "script_message_ids": [],
+   "script_message_ids": [
+    714,
+    715,
+    716
+   ],
    "preview_message_ids": [],
    "messages": [],
    "folder": "stories/st04b",
