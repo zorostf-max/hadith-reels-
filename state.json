@@ -85,7 +85,7 @@
    "metricool_uuid": "-1903460450320038547"
   },
   "next_episode": 11,
-  "next_topic": "في ظلال النبوة والرسالة: جبريل ينزل بالوحي (حديث بدء الوحي: «اقرأ»، رجوعه إلى خديجة رضي الله عنها، ورقة بن نوفل) ثم فترة الوحي — حسب ترتيب الرحيق المختوم",
+  "next_topic": "جبريل ينزل بالوحي — حديث عائشة في البخاري: «اقرأ… ما أنا بقارئ»، زمّلوني، خديجة وورقة بن نوفل (الرحيق المختوم ص 55)",
   "days": [
    "Tue",
    "Thu"
@@ -107,7 +107,8 @@
     "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah.",
     "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over.",
     "2026-12-17 ~08:30 Istanbul: owner (live chat) asked why the seerah video wasn't ready; produced ep10 now (commit b5c01cd, 176 s) and sent the preview 709/710. S3 at ~09:23 checks the reply.",
-    "2026-12-17 S3: owner approved the preview (msg 711 'Ok' reply_to 710); scheduled for 10:00 on IG+YT+FB (first comment), TikTok, Threads, FB Story, IG Story, Telegram channel."
+    "2026-12-17 S3: owner approved the preview (msg 711 'Ok' reply_to 710); scheduled for 10:00 on IG+YT+FB (first comment), TikTok, Threads, FB Story, IG Story, Telegram channel.",
+    "2026-12-17 11:50 Istanbul: owner chose «YouTube now» in live chat; scheduled YouTube Short only at 11:57 (Metricool 472466142). Other platforms not scheduled."
    ],
    "messages": [
     {
@@ -283,19 +284,17 @@
    "video_commit": "e2506a2480fa56646a8680663cb222f0dc7365da"
   },
   "ep10": {
-   "publish_at": "2026-12-17T10:00:00+03:00",
-   "metricool_post_id": 472334096,
-   "metricool_uuid": "8886248135360464081",
-   "metricool_tiktok_post_id": 472334277,
-   "metricool_threads_post_id": 472334290,
-   "metricool_fb_story_post_id": 472334302,
-   "metricool_ig_story_post_id": 472334310,
-   "youtube_title": "قبل النبوة سمّوه «الأمين»… فماذا كان يفعل وحده في غار حراء؟ | السيرة النبوية للأطفال – الحلقة 10",
+   "publish_at": "2026-12-17T11:57:00+03:00",
+   "metricool_post_id": 472466142,
+   "metricool_uuid": "4541394697144584159",
+   "providers": [
+    "youtube"
+   ],
+   "youtube_title": "لماذا سمّوه «الأمين» قبل النبوة؟ وما سرّ غار حراء؟ | السيرة النبوية للأطفال – الحلقة 10",
    "first_comment": "أيُّ صفةٍ من صفاته ﷺ قبل النبوة تحبّ أن تتعلّمها؟ 👇",
-   "telegram_job": "20261217T062720-000-seerah-ep10.json",
-   "telegram_job_rest": "20261217T062720-001-seerah-ep10-rest.json",
-   "approved": "2026-12-17 (owner, Telegram msg 711 'Ok' reply to preview 710)",
-   "video_commit": "b5c01cde43b514570b79b5929a8334bbde45910d"
+   "approved": "2026-12-17 (owner, live chat: «مع نشرة الفيديو على اليوتيوب» → picked «يوتيوب الآن»)",
+   "video_commit": "b5c01cde43b514570b79b5929a8334bbde45910d",
+   "not_published_on": "instagram, tiktok, facebook, threads, telegram channel (owner chose YouTube only for now)"
   }
  },
  "stories": {
