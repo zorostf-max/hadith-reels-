@@ -1,0 +1,195 @@
+{
+  "story": 4,
+  "title": "ألفُ دينارٍ في خشبة (الجزء 1)",
+  "series_label": "قصص من صحيح البخاري · القصة ٤",
+  "hadith_ref": "صحيح البخاري ٢٢٩١ (عن أبي هريرة رضي الله عنه)",
+  "sources": [
+    "صحيح البخاري، كتاب الكفالة، باب الكفالة في القرض والديون بالأبدان وغيرها، ح (٢٢٩١) — عن أبي هريرة رضي الله عنه (قال البخاري: وقال الليث… ووصله في مواضع أخرى كما ذكر ابن حجر)",
+    "فتح الباري شرح صحيح البخاري لابن حجر العسقلاني — شرح الحديث (٢٢٩١)، كتاب الكفالة (ط السلفية ج ٤): «فنقرها: أي حفرها»، «زجّج موضعها: أي سوّى موضع النقر وأصلحه»، «ولجت: أي دخلت في البحر»، «نشرها: أي قطعها بالمنشار»"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "الراوي"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "sea_wood": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A single small wooden log floating alone on a wide deep-blue sea under a dramatic sunset sky, gentle waves around it, a tiny glint of gold peeking from a thin seam in the wood, a mood of mystery and suspense. Absolutely no people, no figures. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "ancient_port": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient Middle-Eastern harbor town by the sea in warm morning light, seen from far away and slightly above: stone houses, a market street with awnings, wooden merchant ships moored at a stone quay, two tiny distant faceless men in long robes and head wraps standing together talking in the street, seen from far behind. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "gold_coins": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close view of a low old wooden table in an ancient house: a small open leather pouch with a heap of shining round gold coins (dinars) spilling out, a small clay oil lamp, a rolled blank parchment, warm golden light, quiet mood. Absolutely no people, no hands, no figures. The coins have no writing or symbols. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "ship_sea": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient wooden merchant sailing ship with a square sail crossing a wide calm sea toward a distant coast, seen from far away, tiny faceless sailors on deck too small to see detail, soft blue and gold daylight, seabirds. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "empty_harbor": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An empty ancient stone harbor at dusk: no ships at all, empty wooden posts and loose ropes, the wide open sea stretching to the horizon, one tiny lonely faceless man in a robe standing at the end of the quay seen from far behind looking at the empty sea, a mood of worry and waiting. Palette of dusty violet, blue and amber. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "hollow_wood": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A thick wooden log lying on a workbench in an ancient workshop at night, with a carved hollow in its side, inside the hollow a pile of shining gold coins and a small rolled blank paper letter tied with string, a simple chisel and wooden mallet beside it, warm oil-lamp light. Absolutely no people, no hands, no figures. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "shore_throw": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A rocky seashore at night under a big moon and many stars, a small wooden log floating away on the moonlit waves from the shore, a tiny faceless man in a robe standing far back on the shore seen from behind, calm and full of trust. Palette of deep blue, silver and soft gold. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "sea_wood",
+      "cam": "slow_push",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "father",
+          "tts": "رجلٌ رمى ألفَ دينارٍ في البحر… داخلَ خشبة! فهل تَصِلُ إلى صاحبِها؟",
+          "caption": "رمى ألف دينار في البحر… فهل تصل؟"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "ancient_port",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قالَ أبو هُرَيْرةَ رضيَ اللهُ عنه: ذَكَرَ رسولُ اللهِ صلّى اللهُ عليهِ وسلّم رجلًا من بني إسرائيل، سألَ بعضَ بني إسرائيلَ أنْ يُسْلِفَهُ ألفَ دينار.",
+          "caption": "سأله أن يُسلفه ألف دينار"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "ancient_port",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فقال: ائْتِني بالشُّهَداءِ أُشْهِدُهُم. فقال: كفى باللهِ شَهِيدًا.",
+          "caption": "«كفى بالله شهيدًا»"
+        },
+        {
+          "who": "father",
+          "tts": "قال: فأْتِني بالكَفِيل. قال: كفى باللهِ كَفِيلًا. قال: صَدَقْتَ.",
+          "caption": "«كفى بالله كفيلًا»… «صدقت»"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "gold_coins",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فدَفَعَها إليه إلى أَجَلٍ مُسَمًّى، أي إلى وقتٍ محدَّد.",
+          "caption": "إلى أجلٍ مسمّى"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "ship_sea",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فخَرَجَ في البَحْرِ فقَضى حاجَتَه، ثُمَّ الْتَمَسَ مَرْكَبًا يَرْكَبُها، يَقْدَمُ عليه للأَجَلِ الذي أَجَّلَه.",
+          "caption": "فخرج في البحر… فقضى حاجته"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "empty_harbor",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فلم يَجِدْ مَرْكَبًا.",
+          "caption": "فلم يجد مركبًا"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "hollow_wood",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فأخَذَ خَشَبةً فنَقَرَها، أي حَفَرَها، فأدْخَلَ فيها ألفَ دينار، وصَحِيفةً منه إلى صاحِبِه.",
+          "caption": "حفر خشبة… وأدخل فيها الألف"
+        },
+        {
+          "who": "father",
+          "tts": "ثُمَّ زَجَّجَ مَوْضِعَها، أي سَوّى مَوْضِعَ النَّقْرِ وأصلَحَه.",
+          "caption": "وصحيفةً منه إلى صاحبه"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "shore_throw",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ أتى بها إلى البحرِ فقال: اللَّهُمَّ إنَّكَ تَعْلَمُ أنّي كُنْتُ تَسَلَّفْتُ فُلانًا ألفَ دينار، فسألَني كَفِيلًا فقلتُ: كفى باللهِ كَفِيلًا، فرَضِيَ بِك.",
+          "caption": "«اللهم إنك تعلم…»"
+        },
+        {
+          "who": "father",
+          "tts": "وسألَني شَهِيدًا فقلتُ: كفى باللهِ شَهِيدًا، فرَضِيَ بذلك.",
+          "caption": "«فرضي بك»"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "shore_throw",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وإنّي جَهَدْتُ أنْ أَجِدَ مَرْكَبًا أَبْعَثُ إليه الذي له فلم أَقْدِر، وإنّي أَسْتَوْدِعُكَها.",
+          "caption": "«وإنّي أستودعكها»"
+        },
+        {
+          "who": "father",
+          "tts": "فرَمى بها في البحرِ حتّى وَلَجَتْ فيه، أي دَخَلَتْ في البحر.",
+          "caption": "فرمى بها في البحر"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "sea_wood",
+      "cam": "slow_push",
+      "end_card": "الجزء الثاني الساعة ٦ مساءً",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "خَشَبةٌ صغيرة… في بحرٍ واسع. وماذا حدثَ بعدَ ذلك؟ تابِعنا حتى لا يفوتَك الجزءُ الثاني الساعةَ السادسةَ مساءً إن شاءَ الله.",
+          "caption": "وماذا حدث بعد ذلك؟"
+        }
+      ]
+    }
+  ],
+  "notes_for_production": [
+    "No prophet, angel or face: tiny faceless figures from far behind only; coins without writing/symbols; letters blank.",
+    "Wording = Bukhari 2291 (verified: shamela.ws/book/1673/2759 = فتح الباري ط السلفية with the matn; hadeethenc.com/ar/browse/hadith/8318). Explanations of نقرها/زجّج/ولجت/نشرها from فتح الباري; «الأجل: وقت يحدد» (hadeethenc).",
+    "Left out: details only in other narrations quoted by Ibn Hajar (Abu Salama: 600 dinars, the letter's text; Ibn Amr: النجاشي, a تابوت) — not in Bukhari's wording.",
+    "Part 2 = stories/st04b (Saturday 18:00). Names: «أبو هُرَيْرة» (u), «بني إسرائيل»."
+  ],
+  "publish": {
+    "publish_date": "2026-12-19 (Saturday) 08:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "part": 1
+}

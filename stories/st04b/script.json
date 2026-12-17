@@ -1,0 +1,160 @@
+{
+  "story": 4,
+  "title": "ألفُ دينارٍ في خشبة (الجزء 2)",
+  "series_label": "قصص من صحيح البخاري · القصة ٤",
+  "hadith_ref": "صحيح البخاري ٢٢٩١ (عن أبي هريرة رضي الله عنه)",
+  "sources": [
+    "صحيح البخاري، كتاب الكفالة، باب الكفالة في القرض والديون بالأبدان وغيرها، ح (٢٢٩١) — عن أبي هريرة رضي الله عنه (قال البخاري: وقال الليث… ووصله في مواضع أخرى كما ذكر ابن حجر)",
+    "فتح الباري شرح صحيح البخاري لابن حجر العسقلاني — شرح الحديث (٢٢٩١)، كتاب الكفالة (ط السلفية ج ٤): «فنقرها: أي حفرها»، «زجّج موضعها: أي سوّى موضع النقر وأصلحه»، «ولجت: أي دخلت في البحر»، «نشرها: أي قطعها بالمنشار»"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "الراوي"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "sea_wood": {
+      "file": "../st04/img/sea_wood.png",
+      "reuse": true
+    },
+    "shore_morning": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A quiet ancient seashore in early morning light, soft pink and gold sky, gentle waves, a tiny faceless man in a robe walking along the sand far away seen from behind, looking out at the empty sea for ships, a distant small harbor town. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "wood_on_shore": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A single small wooden log washed up on wet sand at the edge of gentle waves in soft morning light, seaweed and shells around it, footprints in the sand leading to it. Absolutely no people, no figures. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "saw_open": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. In the courtyard of an ancient stone house, a wooden log cut open with an old hand saw lying beside it, from inside the log shining gold coins spill onto the ground together with a small rolled blank paper letter, a pile of firewood nearby, warm light, a mood of wonder. Absolutely no people, no hands, no figures. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "ship_arrives": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient wooden merchant sailing ship arriving at a stone harbor quay in bright daylight, sail being lowered, tiny distant faceless figures on the quay, seabirds, a mood of relief. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "two_men_meet": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The doorway of an ancient stone house in a harbor town in warm afternoon light, two tiny faceless men in long robes and head wraps standing at the door facing each other, seen from far away and from the side, one holding a small leather pouch, a feeling of honesty and friendship. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "sunrise_sea": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A calm wide sea at sunrise, soft golden light spreading over gentle waves and a distant ancient harbor town, a peaceful hopeful mood. Absolutely no people, no figures. No facial features, no faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "sea_wood",
+      "cam": "slow_push",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "father",
+          "tts": "في الجزءِ الأوّل: رجلٌ لم يَجِدْ مَرْكَبًا يَرُدُّ به الدَّيْن، فوَضَعَ ألفَ دينارٍ في خشبةٍ ورمى بها في البحر. فماذا حدث؟",
+          "caption": "خشبةٌ فيها ألف دينار… فماذا حدث؟"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "shore_morning",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قالَ رسولُ اللهِ صلّى اللهُ عليهِ وسلّم: ثُمَّ انصرفَ، وهو في ذلك يَلْتَمِسُ مَرْكَبًا يخرجُ إلى بلدِه.",
+          "caption": "ما زال يطلب مركبًا"
+        },
+        {
+          "who": "father",
+          "tts": "فخرجَ الرجلُ الذي كانَ أسْلَفَه، يَنْظُرُ لعلَّ مَرْكَبًا قد جاءَ بمالِه.",
+          "caption": "ينظر لعلّ مركبًا جاء بماله"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "wood_on_shore",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فإذا بالخَشَبةِ التي فيها المال، فأخَذَها لأهلِه حَطَبًا.",
+          "caption": "فأخذها لأهله حطبًا"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "saw_open",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فلمّا نَشَرَها، أي قَطَعَها بالمِنْشار، وَجَدَ المالَ والصَّحِيفة.",
+          "caption": "فوجد المال والصحيفة!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "ship_arrives",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ قَدِمَ الذي كانَ أسْلَفَه، فأتى بالألفِ دينار، فقال: واللهِ ما زِلْتُ جاهِدًا في طلبِ مَرْكَبٍ لآتِيَكَ بمالِك، فما وَجَدْتُ مَرْكَبًا قبلَ الذي أتَيْتُ فيه.",
+          "caption": "جاء بألفٍ أخرى!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "two_men_meet",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قال: هل كُنْتَ بَعَثْتَ إليَّ بشيء؟ قال: أُخْبِرُكَ أنّي لم أَجِدْ مَرْكَبًا قبلَ الذي جِئْتُ فيه.",
+          "caption": "«هل كنت بعثت إليّ بشيء؟»"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "two_men_meet",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قال: فإنَّ اللهَ قد أدّى عنكَ الذي بَعَثْتَ في الخَشَبة، فانْصَرِفْ بالألفِ الدِّينارِ راشِدًا.",
+          "caption": "«فإن الله قد أدّى عنك»"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "sunrise_sea",
+      "cam": "wide",
+      "end_card": "قصة جديدة كل سبت",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "رضيَ باللهِ شَهِيدًا وكَفِيلًا، فحَفِظَ اللهُ المال، وأدّاهُ عنه. قالَ ابنُ حَجَر: وفيه فضلُ التوكّلِ على الله، وأنَّ مَن صَحَّ توكُّلُه تَكَفَّلَ اللهُ بنَصْرِه وعَوْنِه.",
+          "caption": "من صحّ توكّله تكفّل الله بعونه"
+        },
+        {
+          "who": "father",
+          "tts": "لو كنتَ مكانَه، ماذا كنتَ ستفعل؟ اكتبْ رأيَك في التعليقات. وتابِعنا لتصلَك قصةٌ جديدة كلَّ سبت.",
+          "caption": "لو كنت مكانه… ماذا كنت ستفعل؟"
+        }
+      ]
+    }
+  ],
+  "notes_for_production": [
+    "sea_wood reused from Part 1 (file ../st04/img/sea_wood.png).",
+    "Lesson line = Ibn Hajar's words in فتح الباري (end of the sharh of 2291): «وفيه فضل التوكل على الله، وأن من صح توكله تكفل الله بنصره وعونه»."
+  ],
+  "publish": {
+    "publish_date": "2026-12-19 (Saturday) 18:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "part": 2
+}

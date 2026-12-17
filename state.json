@@ -85,48 +85,22 @@
    "metricool_uuid": "-1903460450320038547"
   },
   "next_episode": 11,
-  "next_topic": "في ظلال النبوة والرسالة: جبريل ينزل بالوحي (حديث بدء الوحي: «اقرأ»، رجوعه إلى خديجة رضي الله عنها، ورقة بن نوفل) ثم فترة الوحي — حسب ترتيب الرحيق المختوم",
+  "next_topic": "جبريل ينزل بالوحي مرة ثانية (حديث جابر: الملك على كرسي بين السماء والأرض، زمّلوني، نزول «يا أيها المدثر»، ثم حمي الوحي وتتابع) ثم أقسام الوحي — حسب ترتيب الرحيق المختوم (ص ٥٧) — after ep11 is scheduled",
   "days": [
    "Tue",
    "Thu"
   ],
   "slot": "10:00",
   "pending": {
-   "episode": 10,
-   "publish_date": "2026-12-17",
-   "status": "scheduled",
-   "script_message_ids": [
-    701
-   ],
-   "preview_message_ids": [
-    709,
-    710
-   ],
+   "episode": 11,
+   "publish_date": "2026-12-22",
+   "status": "script_sent",
+   "script_message_ids": [],
+   "preview_message_ids": [],
    "notes": [
-    "2026-12-15 S1: wrote ep10 (الأمين: السيرة الإجمالية قبل النبوة + غار حراء + بدء الرؤيا) from الرحيق المختوم pp. 51–54 (shamela.ws/book/9820, phrase-checked); 13 scenes, ~277 spoken words. Closing line → Tuesday + follow line. 5 new image prompts (festival_far, mecca_market, jabal_nour, hira_inside, hira_night), no faces/no Prophet ﷺ/no Jibril; reused majlis, sheep_hills + khadija_house (ep08), mecca_dawn (ep02). Ends before the revelation hadith (next episode).",
-    "Script sent: msg 701 (2026-12-15 16:58 UTC). A reply_to 701 or a plain 'ok' after 701 is for the seerah.",
-    "2026-12-16 S2: no reply to script msg 701 (msg 702 'Ok' was a reply_to 695 = hadith batch 35/36, consumed there). Sent reminder (reply_to 701); video not produced. If approved before S3 there is no video → S3 will skip; next S1 carries ep10 over.",
-    "2026-12-17 ~08:30 Istanbul: owner (live chat) asked why the seerah video wasn't ready; produced ep10 now (commit b5c01cd, 176 s) and sent the preview 709/710. S3 at ~09:23 checks the reply.",
-    "2026-12-17 S3: owner approved the preview (msg 711 'Ok' reply_to 710); scheduled for 10:00 on IG+YT+FB (first comment), TikTok, Threads, FB Story, IG Story, Telegram channel.",
-    "2026-12-17 11:50 Istanbul: owner chose «YouTube now» in live chat (the 10:00 YouTube upload had failed on Metricool's quota); re-posted YouTube Short only at 11:57 (Metricool 472466142). All other platforms were already published at 10:00 by S3."
+    "2026-12-17 S1: wrote ep11 (اقرأ… أول الوحي: حديث بدء الوحي من «وكان يخلو بغار حراء» إلى «وفتر الوحي» + حكمة الفترة عن ابن حجر) from الرحيق المختوم pp. 55–57 (shamela.ws/book/9820, phrase-checked) and فتح الباري (word meanings). 12 scenes, ~286 spoken words. Closing line → Thursday + follow line. 4 new image prompts (hira_light, night_path, waraqa_room, quiet_days), reused majlis, jabal_nour + hira_night (ep10), khadija_house (ep08). No Prophet ﷺ/Jibril/faces. Next topic: Jibril's second coming (المدثر)."
    ],
-   "messages": [
-    {
-     "message_id": 708,
-     "date_utc": "2026-12-16T19:36:26Z",
-     "text": "Ok",
-     "reply_to": 707
-    },
-    {
-     "message_id": 711,
-     "date_utc": "2026-12-17T06:25:50Z",
-     "text": "Ok",
-     "reply_to": 710
-    }
-   ],
-   "reminder_message_ids": [
-    707
-   ]
+   "messages": []
   },
   "compilation_overrides": {
    "2026-11-22": [
@@ -315,7 +289,20 @@
    "Sat"
   ],
   "next_story": 4,
-  "pending": null,
+  "pending": {
+   "story": 4,
+   "publish_date": "2026-12-19",
+   "status": "script_sent",
+   "script_message_ids": [],
+   "preview_message_ids": [],
+   "messages": [],
+   "folder": "stories/st04",
+   "part": 1,
+   "queue_item": 6,
+   "notes": [
+    "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00."
+   ]
+  },
   "published": {
    "st01": {
     "publish_at": "2026-11-15T11:00:00+03:00",
@@ -424,7 +411,19 @@
    "facebook_full": "08:00",
    "youtube_long": "08:00"
   },
-  "pending_part2": null
+  "pending_part2": {
+   "story": 4,
+   "publish_date": "2026-12-19",
+   "status": "script_sent",
+   "script_message_ids": [],
+   "preview_message_ids": [],
+   "messages": [],
+   "folder": "stories/st04b",
+   "part": 2,
+   "notes": [
+    "Part 2 of story 4, Saturday 2026-12-19 18:00; approved by the same ok as Part 1."
+   ]
+  }
  },
  "experiment_12h_gap": {
   "decided": "2026-12-05 (owner)",

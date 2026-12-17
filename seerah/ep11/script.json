@@ -1,0 +1,299 @@
+{
+  "episode": 11,
+  "title": "اقْرَأْ… أوّلُ الوحي",
+  "series_label": "السيرة النبوية · الحلقة ١١",
+  "sources": [
+    "الرحيق المختوم للمباركفوري — «في ظلال النبوة والرسالة»: «جبريل ينزل بالوحي» (ص ٥٥) و«فترة الوحي» (ص ٥٦–٥٧)",
+    "صحيح البخاري — كتاب بدء الوحي، حديث عائشة رضي الله عنها (رقم ٣): «أول ما بُدئ به رسول الله ﷺ من الوحي الرؤيا الصالحة…»",
+    "فتح الباري لابن حجر — شرح حديث بدء الوحي (رقم ٣): معنى «غطّني» و«زمّلوه» و«الروع» و«الناموس» و«جذعًا»، وحكمة فترة الوحي (١/ ٢٧)"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "احمد النبرة العميقة الدافئة"
+    },
+    "maryam": {
+      "voice_id": "NQyF5U0t336unYhQXcuv",
+      "name": "Mimi"
+    },
+    "omar": {
+      "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+      "name": "Salama"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "majlis": {
+      "file": "../assets/majlis.png",
+      "reuse": true
+    },
+    "jabal_nour": {
+      "file": "../ep10/img/jabal_nour.png",
+      "reuse": true
+    },
+    "hira_night": {
+      "file": "../ep10/img/hira_night.png",
+      "reuse": true
+    },
+    "khadija_house": {
+      "file": "../ep08/img/khadija_house.png",
+      "reuse": true
+    },
+    "hira_light": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Inside a small narrow rock cave high on a mountain at night, the whole cave suddenly filled with a strong soft white-golden light pouring in from its opening, glowing on the rough rock walls, a simple woven mat on the floor and a small clay water jar, a feeling of awe and majesty. Absolutely no people, no figures, no humans, no wings, no angels at all. Palette of deep night blue outside and warm white-gold light inside. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "night_path": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A narrow rocky path winding down a tall dark mountain at night toward the sleeping valley of old Mecca with tiny mud-brick houses and a few warm lamp-lit windows far below, a wind moving the dust, a deep blue sky full of stars, a mood of awe and haste. Absolutely no people, no figures, no humans at all. Palette of deep blue, violet and small warm orange lights. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "waraqa_room": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Inside a simple old Arabian mud-brick room at night: a low wooden table with old rolled parchment scrolls and an ink pot with a reed pen, a small clay oil lamp giving warm golden light, a wooden walking stick leaning on the wall, a woven floor cushion, quiet and old. The scrolls are blank or show only soft unreadable lines. Absolutely no people, no figures, no humans at all. Palette of warm amber, brown and deep blue shadows. No faces visible. No text, no letters, no symbols, no crosses, no calligraphy, no watermark."
+    },
+    "quiet_days": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A tall lonely rocky mountain with a tiny cave opening near its top, seen from far away in the soft pale light of early morning, a quiet empty desert valley, a few soft clouds drifting slowly, a calm waiting mood, gentle hope in the first rays of sunlight on the mountain top. Absolutely no people, no figures, no humans at all. Palette of pale rose, sand, lavender and soft blue. No faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "majlis",
+      "cam": "children",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ماذا قالَ جِبْرِيلُ للنبيِّ صلّى اللهُ عليهِ وسلَّم في غارِ حِراء؟",
+          "bubble": [
+            "يا أبي، ماذا قال جبريل",
+            "للنبيّ ﷺ في غار حراء؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "اسمَعوا يا عُمَر ما رَوَتْهُ أمُّ المؤمنينَ عائشةُ رضيَ اللهُ عنها.",
+          "bubble": [
+            "اسمعوا يا عمر",
+            "ما روته أمُّ المؤمنين عائشة رضي الله عنها"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "jabal_nour",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قالت: وكانَ يَخْلُو بغارِ حِراء، فيَتَحَنَّثُ فيه، وهو التَّعَبُّد، اللَّياليَ ذَواتِ العَدَد، ثُمَّ يَرجِعُ إلى خَدِيجةَ فيَتَزَوَّدُ لِمِثْلِها.",
+          "caption": "يتحنّث… وهو التعبّد"
+        },
+        {
+          "who": "father",
+          "tts": "حتّى جاءَهُ الحَقُّ وهو في غارِ حِراء.",
+          "caption": "حتى جاءه الحقّ"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "hira_light",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فجاءَهُ المَلَكُ فقال: اقْرَأْ. قال: ما أنا بِقارِئ.",
+          "caption": "«اقرأ»… «ما أنا بقارئ»"
+        },
+        {
+          "who": "father",
+          "tts": "قال صلّى اللهُ عليهِ وسلَّم: فأخَذَني فغَطَّني حتّى بَلَغَ مِنِّي الجَهْد، ثُمَّ أرْسَلَني فقال: اقْرَأْ. فقُلْتُ: ما أنا بِقارِئ.",
+          "caption": "فأخذني فغطّني حتى بلغ منّي الجَهد"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "يا أبي، ما معنى غَطَّني؟",
+          "bubble": [
+            "يا أبي،",
+            "ما معنى «غطّني»؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "أي ضَمَّني وعَصَرَني.",
+          "bubble": [
+            "أي: ضمّني",
+            "وعصرني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "hira_night",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فأخَذَهُ فغَطَّهُ الثّالِثة، ثُمَّ أرسَلَهُ فقال: اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ، خَلَقَ الْإِنْسانَ مِنْ عَلَقٍ، اقْرَأْ وَرَبُّكَ الْأَكْرَمُ.",
+          "caption": "﴿اقرأ باسم ربك الذي خلق﴾"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "night_path",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فرَجَعَ بها رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم يَرْجُفُ فُؤادُه، فدَخَلَ على خَدِيجةَ بِنْتِ خُوَيْلِدٍ فقال: زَمِّلُوني زَمِّلُوني.",
+          "caption": "يرجُف فؤادُه: «زمّلوني زمّلوني»"
+        },
+        {
+          "who": "father",
+          "tts": "فزَمَّلُوه، أي لَفُّوه، حتّى ذَهَبَ عنه الرَّوْع، وهو الفَزَع.",
+          "caption": "فزمّلوه… حتى ذهب عنه الرَّوع"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "khadija_house",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فقالَ لِخَدِيجة، وأخبَرَها الخَبَر: لقد خَشِيتُ على نفسي.",
+          "caption": "«لقد خشيتُ على نفسي»"
+        },
+        {
+          "who": "father",
+          "tts": "فقالت خَدِيجة: كلّا، واللهِ ما يُخْزِيكَ اللهُ أبدًا؛ إنّكَ لَتَصِلُ الرَّحِم، وتَحْمِلُ الكَلّ، وتَكْسِبُ المَعْدُوم، وتَقْرِي الضَّيْف، وتُعِينُ على نَوائِبِ الحَقّ.",
+          "caption": "«كلّا، والله ما يُخزيك الله أبدًا»"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "waraqa_room",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فانطَلَقَتْ به خَدِيجةُ حتّى أتَتْ بهِ وَرَقَةَ بْنَ نَوْفَل، ابْنَ عَمِّها، وكانَ شَيْخًا كبيرًا قد عَمِي.",
+          "caption": "ورقة بن نوفل… شيخٌ كبير قد عمي"
+        },
+        {
+          "who": "father",
+          "tts": "فأخبَرَهُ رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم خَبَرَ ما رأى، فقالَ وَرَقَة: هذا النّامُوسُ الذي نَزَّلَ اللهُ على موسى.",
+          "caption": "«هذا الناموس الذي نزّل الله على موسى»"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ما النّامُوس؟",
+          "bubble": [
+            "يا أبي،",
+            "ما الناموس؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "النّامُوسُ صاحِبُ السِّرّ، والمُرادُ به هنا جِبْرِيلُ عليهِ السَّلام.",
+          "bubble": [
+            "الناموس: صاحب السرّ",
+            "والمراد به جبريل عليه السلام"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "waraqa_room",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ قالَ وَرَقَة: يا لَيْتَني فيها جَذَعًا، أي شابًّا، لَيْتَني أكونُ حَيًّا إذ يُخْرِجُكَ قَوْمُك.",
+          "caption": "«ليتني أكون حيًّا إذ يُخرجك قومُك»"
+        },
+        {
+          "who": "father",
+          "tts": "فقالَ رسولُ اللهِ صلّى اللهُ عليهِ وسلَّم: أَوَ مُخْرِجِيَّ هُم؟ قال: نعم، لم يأتِ رَجُلٌ قَطُّ بِمِثْلِ ما جِئْتَ به إلّا عُودِي.",
+          "caption": "«أوَ مُخرجيَّ هم؟»"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "quiet_days",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ لم يَنْشَبْ وَرَقَةُ أنْ تُوُفِّي، وفَتَرَ الوَحْي، أي انقطَعَ أيّامًا.",
+          "caption": "وفتر الوحي… أيّامًا"
+        },
+        {
+          "who": "father",
+          "tts": "قالَ ابنُ حَجَر: لِيَذْهَبَ ما كانَ وَجَدَهُ مِنَ الرَّوْع، ولِيَحْصُلَ له التَّشَوُّفُ، أي الشَّوْقُ، إلى العَوْد.",
+          "caption": "ليذهب الروع… ويشتاق إلى عودة الوحي"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "majlis",
+      "cam": "wide",
+      "end_card": "تابعنا لتسمع البقية",
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "وهل عادَ جِبْرِيلُ يا أبي؟",
+          "bubble": [
+            "وهل عاد جبريل",
+            "يا أبي؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "هذه حكايةُ يومِ الخَمِيسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "bubble": [
+            "هذه حكايةُ الخميس إن شاء الله",
+            "فتابِعونا حتى لا تفوتَكم"
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "planned_slot": "2026-12-22 (Tuesday) 10:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "closing_line_rule": "Aired Tuesday → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "notes": [
+    "2026-12-17 S1: narration follows the hadith of Aisha as quoted in الرحيق المختوم p. 55 (shamela.ws/book/9820/55, checked): «وكان يخلو بغار حراء، فيتحنث فيه- وهو التعبد- الليالي ذوات العدد… ثم يرجع إلى خديجة فيتزود لمثلها، حتى جاءه الحق وهو في غار حراء، فجاءه الملك فقال: اقرأ… فأخذني فغطني حتى بلغ مني الجهد… فغطني الثالثة… فرجع بها رسول الله ﷺ يرجف فؤاده… زملوني زملوني، فزملوه حتى ذهب عنه الروع… لقد خشيت على نفسي… كلا، والله ما يخزيك الله أبدا… ورقة بن نوفل… ابن عم خديجة… يكتب من الإنجيل بالعبرانية… شيخا كبيرا قد عمي… هذا الناموس الذي نزله الله على موسى، يا ليتني فيها جذعا، ليتني أكون حيا إذ يخرجك قومك… أو مخرجي هم؟ قال: نعم، لم يأت رجل قط بمثل ما جئت به إلا عودي… ثم لم ينشب ورقة أن توفي وفتر الوحي». Fatra = «أياما» (p. 56, Ibn Sa'd from Ibn Abbas, the book's preferred view); Ibn Hajar's reason quoted from p. 57 (فتح الباري ١/ ٢٧).",
+    "Word explanations from فتح الباري (ar.wikisource فتح الباري/الحديث رقم 3, checked): «فغطني… كأنه أراد ضمني وعصرني»، «فزملوه أي لفوه، والروع بالفتح الفزع»، «والناموس صاحب السر… والمراد بالناموس هنا جبريل عليه السلام»، الجذع: «تمنى أن يكون… شابا».",
+    "Left out: «وكان امرأً تنصّر في الجاهلية، وكان يكتب الكتاب العبراني… من الإنجيل» (length), «اسمع من ابن أخيك/ماذا ترى» exchange (shortened to «فأخبره خبر ما رأى»), «وإن يدركني يومك أنصرك نصرا مؤزرا» (length), Tabari/Ibn Hisham reports of p. 56 and the Zuhri balagh of p. 57 (not for children; Zuhri's report is a balagh, not part of the connected hadith), the 'three years' fatra claim (the book rejects it), the second coming of Jibril and al-Muddaththir (next episode).",
+    "No image depicts the Prophet ﷺ, Jibril, Khadija, Waraqa or any face: mountain and cave empty (ep10 jabal_nour/hira_night + new hira_light = light only, no wings/figure), empty night path, Khadija's house (ep08), Waraqa's room with blank scrolls and lamp only, empty mountain at dawn.",
+    "For S2 (Pronunciation of names): «عُمَر» (u), «مَرْيَم» (a), «خَدِيجَة» (a), «حِراء» (i), «جِبْرِيل» (i), «وَرَقَة» (a), «نَوْفَل» (a), «خُوَيْلِد» (u). Quran verses (s05) — check the voice reads them clearly. Next topic in الرحيق المختوم: «جبريل ينزل بالوحي مرة ثانية» (حديث جابر: «فإذا الملك الذي جاءني بحراء قاعد على كرسي بين السماء والأرض… زملوني… فأنزل الله: يا أيها المدثر… ثم حمي الوحي وتتابع») then «أقسام الوحي» (p. 57)."
+  ],
+  "timing": {
+    "lead": 0.3,
+    "gap": 0.3,
+    "tail": 0.35
+  }
+}
