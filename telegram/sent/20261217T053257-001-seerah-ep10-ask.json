@@ -1,0 +1,11 @@
+{
+ "job": "20261217T053257-001-seerah-ep10-ask.json",
+ "ref": "seerah-ep10-ask",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-17T05:34:25Z",
+ "message_id": 710,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
