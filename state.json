@@ -297,21 +297,36 @@
   "pending": {
    "story": 4,
    "publish_date": "2026-12-19",
-   "status": "script_sent",
+   "status": "video_sent",
    "script_message_ids": [
     714,
     715,
     716
    ],
-   "preview_message_ids": [],
-   "messages": [],
+   "preview_message_ids": [
+    724,
+    725,
+    726,
+    727
+   ],
+   "messages": [
+    {
+     "message_id": 723,
+     "date_utc": "2026-12-18T16:02:11Z",
+     "reply_to": 716,
+     "text": "Ok"
+    }
+   ],
    "folder": "stories/st04",
    "part": 1,
    "queue_item": 6,
    "notes": [
     "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00.",
-    "Script sent: msgs 714–716 (2026-12-17 16:57 UTC; 716 = approval prompt). Seerah ep11 script is msg 713 just before — a reply_to 713 is for the seerah, a reply_to 714–716 or an ok naming the story is for story 4."
-   ]
+    "Script sent: msgs 714–716 (2026-12-17 16:57 UTC; 716 = approval prompt). Seerah ep11 script is msg 713 just before — a reply_to 713 is for the seerah, a reply_to 714–716 or an ok naming the story is for story 4.",
+    "2026-12-18 T2: owner ok (msg 723, reply to 716). Made stories/st04/episode.mp4 (2:06), st04b/episode.mp4 (1:46), st04/full.mp4 (3:21, Facebook), st04/long.mp4 (8:37, YouTube; the engagement/follow line of the story part was dropped because the benefits end with it). 13 images + 34 clips, 1 take each. Previews: 724 (part 1), 725 (part 2), 726 (full), 727 (approval + long link). One ok approves all four. T3: use media_commit for the raw URLs; captions: caption.txt / caption.tiktok.txt / caption.threads.txt in each folder, long.txt + long_title for YouTube."
+   ],
+   "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb",
+   "long_title": "رمى ألف دينار في البحر داخل خشبة… فهل وصلت إلى صاحبها؟ 😳 القصة كاملة | قصة من صحيح البخاري"
   },
   "published": {
    "st01": {
@@ -424,19 +439,32 @@
   "pending_part2": {
    "story": 4,
    "publish_date": "2026-12-19",
-   "status": "script_sent",
+   "status": "video_sent",
    "script_message_ids": [
     714,
     715,
     716
    ],
-   "preview_message_ids": [],
-   "messages": [],
+   "preview_message_ids": [
+    724,
+    725,
+    726,
+    727
+   ],
+   "messages": [
+    {
+     "message_id": 723,
+     "date_utc": "2026-12-18T16:02:11Z",
+     "reply_to": 716,
+     "text": "Ok"
+    }
+   ],
    "folder": "stories/st04b",
    "part": 2,
    "notes": [
     "Part 2 of story 4, Saturday 2026-12-19 18:00; approved by the same ok as Part 1."
-   ]
+   ],
+   "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb"
   }
  },
  "experiment_12h_gap": {
