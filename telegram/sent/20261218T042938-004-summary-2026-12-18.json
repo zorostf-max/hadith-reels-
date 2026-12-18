@@ -1,0 +1,11 @@
+{
+ "job": "20261218T042938-004-summary-2026-12-18.json",
+ "ref": "summary-2026-12-18",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-18T04:31:42Z",
+ "message_id": 718,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
