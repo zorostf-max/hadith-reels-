@@ -64,7 +64,9 @@
     "telegram_jobs": [
      "20261218T042938-000-channel-bukhari-037.json",
      "20261218T042938-001-channel-bukhari-037-text.json"
-    ]
+    ],
+    "youtube_error": "08:00 post 473921395: YouTube ERROR — Metricool's quota 'Video Uploads per day' exceeded (IG/FB/TikTok/Threads/story published).",
+    "youtube": "owner publishes it manually (live chat 2026-12-18) — do not re-schedule"
    },
    "38": {
     "slot": "2026-12-18T20:00:00+03:00",
