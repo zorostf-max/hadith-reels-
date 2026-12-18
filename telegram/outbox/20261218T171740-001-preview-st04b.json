@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/0556f518ec5cb3a6469e98a69c48f6f36c6e67eb/stories/st04b/episode.mp4",
+  "caption": "🎬 القصة ٤ — ألفُ دينارٍ في خشبة — الجزء الثاني (١:٤٦) — يُنشر السبت ٦:٠٠ مساءً",
+  "supports_streaming": true
+ },
+ "ref": "preview-st04b",
+ "fallback_text": "🎬 القصة ٤ — ألفُ دينارٍ في خشبة — الجزء الثاني (١:٤٦) — يُنشر السبت ٦:٠٠ مساءً\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/0556f518ec5cb3a6469e98a69c48f6f36c6e67eb/stories/st04b/episode.mp4"
+}

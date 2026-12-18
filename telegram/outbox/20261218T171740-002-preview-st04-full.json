@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/0556f518ec5cb3a6469e98a69c48f6f36c6e67eb/stories/st04/full.mp4",
+  "caption": "🎬 القصة ٤ كاملة (٣:٢١) — منشور فيديو على فيسبوك — السبت ٨:٠٠ صباحًا",
+  "supports_streaming": true
+ },
+ "ref": "preview-st04-full",
+ "fallback_text": "🎬 القصة ٤ كاملة (٣:٢١) — منشور فيديو على فيسبوك — السبت ٨:٠٠ صباحًا\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/0556f518ec5cb3a6469e98a69c48f6f36c6e67eb/stories/st04/full.mp4"
+}
