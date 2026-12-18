@@ -1,0 +1,11 @@
+{
+ "job": "20261218T042938-000-channel-bukhari-037.json",
+ "ref": "channel-bukhari-037",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-18T05:08:37Z",
+ "message_id": 98,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
