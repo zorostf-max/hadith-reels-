@@ -147,6 +147,7 @@ The voice often ignores the tashkeel on the FIRST letter of a name. For every cl
 | أبو بَكْرة | Abu Bakrah | a |
 | البَرَاء بن عازِب | al-Baraa' ibn 'Aazib | a (after al-) |
 | عبد الله بن مَسْعود | Abdullah ibn Mas'ood | a |
+| هِرَقْل | Hiraql | i |
 
 Add every new name you voice to this table (same commit), so later runs reuse it.
 
