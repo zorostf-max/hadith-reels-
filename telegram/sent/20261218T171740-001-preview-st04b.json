@@ -1,0 +1,11 @@
+{
+ "job": "20261218T171740-001-preview-st04b.json",
+ "ref": "preview-st04b",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-18T17:19:46Z",
+ "message_id": 725,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}

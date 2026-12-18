@@ -1,0 +1,11 @@
+{
+ "job": "20261218T171740-003-preview-st04-approval.json",
+ "ref": "preview-st04-approval",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-18T17:19:54Z",
+ "message_id": 727,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
