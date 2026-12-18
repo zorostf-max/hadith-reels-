@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-039.mp4",
+  "caption": "(١/٢) الحديث رقم 39 — إن الدين يسر — يُنشر الاثنين ٨:٠٠ صباحًا",
+  "supports_streaming": true
+ },
+ "ref": "preview-039"
+}

@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-040.mp4",
+  "caption": "(٢/٢) الحديث رقم 40 — تحويل القبلة إلى الكعبة (مختصر) — يُنشر الاثنين ٨:٠٠ مساءً",
+  "supports_streaming": true
+ },
+ "ref": "preview-040"
+}
