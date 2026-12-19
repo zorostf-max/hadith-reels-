@@ -1,0 +1,11 @@
+{
+ "job": "20261219T044912-004-story-st04-confirm.json",
+ "ref": "story-st04-confirm",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-19T04:53:06Z",
+ "message_id": 730,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
