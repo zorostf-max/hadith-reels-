@@ -1,0 +1,11 @@
+{
+ "job": "20261219T044857-003-story-st04b-text.json",
+ "ref": "story-st04b-text",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-19T15:08:15Z",
+ "message_id": 105,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
