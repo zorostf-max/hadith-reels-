@@ -293,42 +293,8 @@
   "days": [
    "Sat"
   ],
-  "next_story": 4,
-  "pending": {
-   "story": 4,
-   "publish_date": "2026-12-19",
-   "status": "video_sent",
-   "script_message_ids": [
-    714,
-    715,
-    716
-   ],
-   "preview_message_ids": [
-    724,
-    725,
-    726,
-    727
-   ],
-   "messages": [
-    {
-     "message_id": 723,
-     "date_utc": "2026-12-18T16:02:11Z",
-     "reply_to": 716,
-     "text": "Ok"
-    }
-   ],
-   "folder": "stories/st04",
-   "part": 1,
-   "queue_item": 6,
-   "notes": [
-    "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00.",
-    "Script sent: msgs 714–716 (2026-12-17 16:57 UTC; 716 = approval prompt). Seerah ep11 script is msg 713 just before — a reply_to 713 is for the seerah, a reply_to 714–716 or an ok naming the story is for story 4.",
-    "2026-12-18 T2: owner ok (msg 723, reply to 716). Made stories/st04/episode.mp4 (2:06), st04b/episode.mp4 (1:46), st04/full.mp4 (3:21, Facebook), st04/long.mp4 (8:37, YouTube; the engagement/follow line of the story part was dropped because the benefits end with it). 13 images + 34 clips, 1 take each. Previews: 724 (part 1), 725 (part 2), 726 (full), 727 (approval + long link). One ok approves all four. T3: use media_commit for the raw URLs; captions: caption.txt / caption.tiktok.txt / caption.threads.txt in each folder, long.txt + long_title for YouTube.",
-    "2026-12-18 T3 (Fri 23:24 Istanbul): inbox refreshed, no reply after previews 724-727 (last owner msg is 723, the script ok). Nothing scheduled; reminder sent (job 20261218T202643-000-story-st04-reminder.json). Status stays video_sent."
-   ],
-   "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb",
-   "long_title": "رمى ألف دينار في البحر داخل خشبة… فهل وصلت إلى صاحبها؟ 😳 القصة كاملة | قصة من صحيح البخاري"
-  },
+  "next_story": 5,
+  "pending": null,
   "published": {
    "st01": {
     "publish_at": "2026-11-15T11:00:00+03:00",
@@ -429,6 +395,76 @@
       "text": "Ok"
      }
     ]
+   },
+   "st04": {
+    "story": 4,
+    "publish_date": "2026-12-19",
+    "approved": "2026-12-19T04:30:45Z (msg 729 'Ok')",
+    "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb",
+    "publish_at": "2026-12-19T08:00:00+03:00",
+    "posts": {
+     "instagram_reel_youtube_short": 475488386,
+     "tiktok": 475488394,
+     "threads": 475488408,
+     "facebook_story": 475488417,
+     "instagram_story_cover": 475488426,
+     "facebook_full_post": 475488444
+    },
+    "telegram_job": [
+     "20261219T044857-000-story-st04.json",
+     "20261219T044857-001-story-st04-text.json"
+    ],
+    "confirm_job": "20261219T044912-004-story-st04-confirm.json",
+    "queue_item": 6,
+    "preview_message_ids": [
+     724,
+     725,
+     726,
+     727
+    ],
+    "notes": [
+     "2026-12-17 T1: queue item 6 (الرجل الذي أسلف ألف دينار والخشبة في البحر, Bukhari 2291, verified: فتح الباري ط السلفية on shamela.ws/book/1673/2759 + hadeethenc 8318) chosen under «patience first» (hardship then relief / trust in Allah; items 3 and 4 are not about patience/affliction). Two parts: Part 1 = stories/st04 (~177 words, ends when the wood enters the sea), Part 2 = stories/st04b (~161 words); benefits = stories/st04/benefits.json (~543 words, Ibn Hajar's own list in فتح الباري + Bukhari 2387). One owner ok approves all. Times: Part 1 08:00, Part 2 18:00, YouTube long 08:00.",
+     "Script sent: msgs 714–716 (2026-12-17 16:57 UTC; 716 = approval prompt). Seerah ep11 script is msg 713 just before — a reply_to 713 is for the seerah, a reply_to 714–716 or an ok naming the story is for story 4.",
+     "2026-12-18 T2: owner ok (msg 723, reply to 716). Made stories/st04/episode.mp4 (2:06), st04b/episode.mp4 (1:46), st04/full.mp4 (3:21, Facebook), st04/long.mp4 (8:37, YouTube; the engagement/follow line of the story part was dropped because the benefits end with it). 13 images + 34 clips, 1 take each. Previews: 724 (part 1), 725 (part 2), 726 (full), 727 (approval + long link). One ok approves all four. T3: use media_commit for the raw URLs; captions: caption.txt / caption.tiktok.txt / caption.threads.txt in each folder, long.txt + long_title for YouTube.",
+     "2026-12-18 T3 (Fri 23:24 Istanbul): inbox refreshed, no reply after previews 724-727 (last owner msg is 723, the script ok). Nothing scheduled; reminder sent (job 20261218T202643-000-story-st04-reminder.json). Status stays video_sent.",
+     "2026-12-19 07:48 Istanbul (live chat): owner ok msg 729 (after previews 724-727 and reminder 728), confirmed in chat. Scheduled all four. YouTube long title uses the «… مع الفوائد» form."
+    ],
+    "messages": [
+     {
+      "message_id": 723,
+      "date_utc": "2026-12-18T16:02:11Z",
+      "reply_to": 716,
+      "text": "Ok"
+     },
+     {
+      "message_id": 729,
+      "date_utc": "2026-12-19T04:30:45Z",
+      "reply_to": null,
+      "text": "Ok"
+     }
+    ]
+   },
+   "st04b": {
+    "story": 4,
+    "publish_date": "2026-12-19",
+    "approved": "2026-12-19T04:30:45Z (msg 729 'Ok')",
+    "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb",
+    "publish_at": "2026-12-19T18:00:00+03:00",
+    "posts": {
+     "instagram_reel_youtube_short": 475488747,
+     "tiktok": 475488756,
+     "threads": 475488766,
+     "facebook_story": 475488774,
+     "instagram_story_cover": 475488787
+    },
+    "telegram_job": [
+     "20261219T044857-002-story-st04b.json",
+     "20261219T044857-003-story-st04b-text.json"
+    ]
+   },
+   "st04_long": {
+    "publish_at": "2026-12-19T08:00:00+03:00",
+    "metricool_post_id": 475488474
    }
   },
   "slots": {
@@ -436,36 +472,6 @@
    "part2": "18:00",
    "facebook_full": "08:00",
    "youtube_long": "08:00"
-  },
-  "pending_part2": {
-   "story": 4,
-   "publish_date": "2026-12-19",
-   "status": "video_sent",
-   "script_message_ids": [
-    714,
-    715,
-    716
-   ],
-   "preview_message_ids": [
-    724,
-    725,
-    726,
-    727
-   ],
-   "messages": [
-    {
-     "message_id": 723,
-     "date_utc": "2026-12-18T16:02:11Z",
-     "reply_to": 716,
-     "text": "Ok"
-    }
-   ],
-   "folder": "stories/st04b",
-   "part": 2,
-   "notes": [
-    "Part 2 of story 4, Saturday 2026-12-19 18:00; approved by the same ok as Part 1."
-   ],
-   "media_commit": "0556f518ec5cb3a6469e98a69c48f6f36c6e67eb"
   }
  },
  "experiment_12h_gap": {
