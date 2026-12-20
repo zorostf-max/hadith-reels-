@@ -137,5 +137,79 @@
       }
     },
     "telegram_message_id": 684
+  },
+  {
+    "date": "2026-12-20",
+    "period": "2026-12-14/2026-12-20",
+    "instagram": {
+      "followers": null,
+      "views": 665,
+      "reels": 10,
+      "avg_skip_rate_pct": 56.3
+    },
+    "youtube": {
+      "subscribers": null,
+      "views": 1019,
+      "videos": 5,
+      "note": "no videos after 2026-12-16 in Metricool data yet"
+    },
+    "tiktok": {
+      "followers": 571,
+      "total_likes": 1700,
+      "views": 2834,
+      "videos": 10,
+      "note": "total_likes shown by vidIQ as 1.7K"
+    },
+    "experiment_12h_gap": {
+      "instagram": {
+        "2026-12-07": [
+          8,
+          164
+        ],
+        "2026-12-09": [
+          222,
+          6
+        ],
+        "2026-12-11": [
+          7,
+          1271
+        ],
+        "2026-12-14": [
+          35,
+          18
+        ],
+        "2026-12-16": [
+          6,
+          5
+        ],
+        "2026-12-18": [
+          192,
+          4
+        ]
+      },
+      "youtube": {
+        "2026-12-07": [
+          770,
+          998
+        ],
+        "2026-12-09": [
+          584,
+          4
+        ],
+        "2026-12-11": [
+          948,
+          3
+        ],
+        "2026-12-14": [
+          524,
+          1
+        ],
+        "2026-12-16": [
+          485,
+          0
+        ]
+      }
+    },
+    "telegram_message_id": 731
   }
 ]
