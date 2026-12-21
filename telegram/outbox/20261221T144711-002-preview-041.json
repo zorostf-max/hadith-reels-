@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/05f1f31013846d93b2e6b20cbb824bd688ef6b65/videos/bukhari-041.mp4",
+  "caption": "(١/٢) الحديث رقم 41 — الإسلام الحسن يكفّر ما قبله — يُنشر الأربعاء ٨:٠٠ صباحًا",
+  "supports_streaming": true
+ },
+ "ref": "preview-041",
+ "fallback_text": "(١/٢) الحديث رقم 41 — الإسلام الحسن يكفّر ما قبله — يُنشر الأربعاء ٨:٠٠ صباحًا\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/05f1f31013846d93b2e6b20cbb824bd688ef6b65/videos/bukhari-041.mp4"
+}

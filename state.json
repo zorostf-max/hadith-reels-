@@ -1,5 +1,5 @@
 {
- "next_hadith": 41,
+ "next_hadith": 43,
  "published": [
   1,
   2,
@@ -43,56 +43,22 @@
   40
  ],
  "pending_batch": {
-  "publish_date": "2026-12-21",
+  "publish_date": "2026-12-23",
   "hadiths": [
-   39,
-   40
+   41,
+   42
   ],
-  "status": "done",
-  "approved": [
-   39,
-   40
-  ],
+  "status": "awaiting",
+  "approved": [],
   "rejected": [],
-  "scheduled": {
-   "39": {
-    "slot": "2026-12-21T10:15:00+03:00",
-    "theme": "morning",
-    "late_run_fallback": true,
-    "metricool_post_id": 478002188,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-4560076366846080860",
-    "metricool_tiktok_post_id": 478002870,
-    "metricool_threads_post_id": 478002888,
-    "metricool_fb_story_post_id": 478002907,
-    "telegram_jobs": [
-     "20261221T065849-000-channel-bukhari-039.json",
-     "20261221T065849-001-channel-bukhari-039-text.json"
-    ]
-   },
-   "40": {
-    "slot": "2026-12-21T20:00:00+03:00",
-    "theme": "night",
-    "metricool_post_id": 478002930,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3554912835387634810",
-    "metricool_tiktok_post_id": 478002950,
-    "metricool_threads_post_id": 478002965,
-    "metricool_fb_story_post_id": 478002976,
-    "telegram_jobs": [
-     "20261221T065849-002-channel-bukhari-040.json",
-     "20261221T065849-003-channel-bukhari-040-text.json"
-    ]
-   }
+  "scheduled": {},
+  "themes": {
+   "41": "morning",
+   "42": "night"
   },
+  "commit": "05f1f31013846d93b2e6b20cbb824bd688ef6b65",
   "notes": [
-   "2026-12-18 A: 39 (الدين يسر) morning 54.0 s, 40 (تحويل القبلة، مختصر) night 54.9 s; narrated (Hijazi, 1 take each; 39 isnad clip reused from 036). Points from Ibn Uthaymeen شرح صحيح البخاري 04b (alathar.net coid 39343 / 39350), caption point 3 of 40 from al-fatawa.com 59798. Matn checked on sunnah.com 39/40. On-screen hook of 39 is a shorter wording than the voice (did not fit the arch)."
-  ],
-  "preview_message_ids": [
-   719,
-   720,
-   721
-  ],
-  "messages": [
-   "2026-12-21 live chat (owner): «انشر الاحاديث اليوم» = approval of 39 and 40 (after the 08:00 slot had passed; no Telegram reply in inbox)"
+   "2026-12-21 A: 41 (حسن الإسلام يكفّر ما قبله، معلّق عن مالك) morning 54.9 s (isnad shortened to the Companion + point shortened after a first 63.5 s render; only those 2 clips regenerated), 42 (الحسنة بعشر أمثالها) night 53.6 s; narrated (Hijazi, 1 take each). Matn checked on surahquran.com (Hadith-2482 / 2481) + alathar.net. Points from Ibn Uthaymeen شرح صحيح البخاري 04b/05a (alathar.net coid 39356, 39358, 39359); his lesson on 42 (coid 39360) is reading only, so 42's point is his comment in the same باب (said in preview)."
   ]
  },
  "rejected_notes": {},
@@ -132,16 +98,25 @@
   "pending": {
    "episode": 11,
    "publish_date": "2026-12-22",
-   "status": "script_sent",
+   "status": "video_sent",
    "script_message_ids": [
     713
    ],
    "preview_message_ids": [],
    "notes": [
     "2026-12-17 S1: wrote ep11 (اقرأ… أول الوحي: حديث بدء الوحي من «وكان يخلو بغار حراء» إلى «وفتر الوحي» + حكمة الفترة عن ابن حجر) from الرحيق المختوم pp. 55–57 (shamela.ws/book/9820, phrase-checked) and فتح الباري (word meanings). 12 scenes, ~286 spoken words. Closing line → Thursday + follow line. 4 new image prompts (hira_light, night_path, waraqa_room, quiet_days), reused majlis, jabal_nour + hira_night (ep10), khadija_house (ep08). No Prophet ﷺ/Jibril/faces. Next topic: Jibril's second coming (المدثر).",
-    "Script sent: msg 713 (2026-12-17 16:57 UTC). Story 4 scripts follow as 714–716 — a reply_to 713 is for the seerah; a plain 'ok' after 716 is ambiguous (ask or treat as both if he says so)."
+    "Script sent: msg 713 (2026-12-17 16:57 UTC). Story 4 scripts follow as 714–716 — a reply_to 713 is for the seerah; a plain 'ok' after 716 is ambiguous (ask or treat as both if he says so).",
+    "2026-12-21 S2: approved (msg 722 'Ok' reply to 713). Video rendered 176.7 s / 15.3 MB, cover.jpg + caption.txt written; preview sent for Tue 2026-12-22 10:00."
    ],
-   "messages": []
+   "messages": [
+    {
+     "message_id": 722,
+     "date_utc": "2026-12-18T16:02:03Z",
+     "text": "Ok",
+     "reply_to_message_id": 713
+    }
+   ],
+   "video_commit": "05f1f31013846d93b2e6b20cbb824bd688ef6b65"
   },
   "compilation_overrides": {
    "2026-11-22": [

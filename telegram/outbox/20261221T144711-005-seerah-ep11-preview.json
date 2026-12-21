@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/05f1f31013846d93b2e6b20cbb824bd688ef6b65/seerah/ep11/episode.mp4",
+  "caption": "🎬 الحلقة 11 — اقْرَأْ… أوّلُ الوحي — تُنشر الثلاثاء ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "seerah-ep11-preview",
+ "fallback_text": "🎬 الحلقة 11 — اقْرَأْ… أوّلُ الوحي — تُنشر الثلاثاء ١٠:٠٠\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/05f1f31013846d93b2e6b20cbb824bd688ef6b65/seerah/ep11/episode.mp4"
+}
