@@ -38,7 +38,9 @@
   35,
   36,
   37,
-  38
+  38,
+  39,
+  40
  ],
  "pending_batch": {
   "publish_date": "2026-12-21",
@@ -46,10 +48,41 @@
    39,
    40
   ],
-  "status": "awaiting",
-  "approved": [],
+  "status": "done",
+  "approved": [
+   39,
+   40
+  ],
   "rejected": [],
-  "scheduled": {},
+  "scheduled": {
+   "39": {
+    "slot": "2026-12-21T10:15:00+03:00",
+    "theme": "morning",
+    "late_run_fallback": true,
+    "metricool_post_id": 478002188,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-4560076366846080860",
+    "metricool_tiktok_post_id": 478002870,
+    "metricool_threads_post_id": 478002888,
+    "metricool_fb_story_post_id": 478002907,
+    "telegram_jobs": [
+     "20261221T065849-000-channel-bukhari-039.json",
+     "20261221T065849-001-channel-bukhari-039-text.json"
+    ]
+   },
+   "40": {
+    "slot": "2026-12-21T20:00:00+03:00",
+    "theme": "night",
+    "metricool_post_id": 478002930,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-3554912835387634810",
+    "metricool_tiktok_post_id": 478002950,
+    "metricool_threads_post_id": 478002965,
+    "metricool_fb_story_post_id": 478002976,
+    "telegram_jobs": [
+     "20261221T065849-002-channel-bukhari-040.json",
+     "20261221T065849-003-channel-bukhari-040-text.json"
+    ]
+   }
+  },
   "notes": [
    "2026-12-18 A: 39 (الدين يسر) morning 54.0 s, 40 (تحويل القبلة، مختصر) night 54.9 s; narrated (Hijazi, 1 take each; 39 isnad clip reused from 036). Points from Ibn Uthaymeen شرح صحيح البخاري 04b (alathar.net coid 39343 / 39350), caption point 3 of 40 from al-fatawa.com 59798. Matn checked on sunnah.com 39/40. On-screen hook of 39 is a shorter wording than the voice (did not fit the arch)."
   ],
@@ -57,6 +90,9 @@
    719,
    720,
    721
+  ],
+  "messages": [
+   "2026-12-21 live chat (owner): «انشر الاحاديث اليوم» = approval of 39 and 40 (after the 08:00 slot had passed; no Telegram reply in inbox)"
   ]
  },
  "rejected_notes": {},
