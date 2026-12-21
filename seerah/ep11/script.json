@@ -289,11 +289,12 @@
     "Word explanations from فتح الباري (ar.wikisource فتح الباري/الحديث رقم 3, checked): «فغطني… كأنه أراد ضمني وعصرني»، «فزملوه أي لفوه، والروع بالفتح الفزع»، «والناموس صاحب السر… والمراد بالناموس هنا جبريل عليه السلام»، الجذع: «تمنى أن يكون… شابا».",
     "Left out: «وكان امرأً تنصّر في الجاهلية، وكان يكتب الكتاب العبراني… من الإنجيل» (length), «اسمع من ابن أخيك/ماذا ترى» exchange (shortened to «فأخبره خبر ما رأى»), «وإن يدركني يومك أنصرك نصرا مؤزرا» (length), Tabari/Ibn Hisham reports of p. 56 and the Zuhri balagh of p. 57 (not for children; Zuhri's report is a balagh, not part of the connected hadith), the 'three years' fatra claim (the book rejects it), the second coming of Jibril and al-Muddaththir (next episode).",
     "No image depicts the Prophet ﷺ, Jibril, Khadija, Waraqa or any face: mountain and cave empty (ep10 jabal_nour/hira_night + new hira_light = light only, no wings/figure), empty night path, Khadija's house (ep08), Waraqa's room with blank scrolls and lamp only, empty mountain at dawn.",
-    "For S2 (Pronunciation of names): «عُمَر» (u), «مَرْيَم» (a), «خَدِيجَة» (a), «حِراء» (i), «جِبْرِيل» (i), «وَرَقَة» (a), «نَوْفَل» (a), «خُوَيْلِد» (u). Quran verses (s05) — check the voice reads them clearly. Next topic in الرحيق المختوم: «جبريل ينزل بالوحي مرة ثانية» (حديث جابر: «فإذا الملك الذي جاءني بحراء قاعد على كرسي بين السماء والأرض… زملوني… فأنزل الله: يا أيها المدثر… ثم حمي الوحي وتتابع») then «أقسام الوحي» (p. 57)."
+    "For S2 (Pronunciation of names): «عُمَر» (u), «مَرْيَم» (a), «خَدِيجَة» (a), «حِراء» (i), «جِبْرِيل» (i), «وَرَقَة» (a), «نَوْفَل» (a), «خُوَيْلِد» (u). Quran verses (s05) — check the voice reads them clearly. Next topic in الرحيق المختوم: «جبريل ينزل بالوحي مرة ثانية» (حديث جابر: «فإذا الملك الذي جاءني بحراء قاعد على كرسي بين السماء والأرض… زملوني… فأنزل الله: يا أيها المدثر… ثم حمي الوحي وتتابع») then «أقسام الوحي» (p. 57).",
+    "2026-12-21 S2: owner approved the script (msg 722 'Ok', reply to 713, 2026-12-18 16:02 UTC). 4 new images (gpt-image-2.5-sunburst, 1 take each, cropped/resized 720x1280; checked: no people/faces/prophet/angel/text). 23 clips eleven_v4, 1 take each; bracket directions on s01a/s02a/s02b (حِراء), s01a/s09b/s12a (جِبْرِيل), s01b (عُمَر), s06a (خُوَيْلِد) were voiced and trimmed after the Arabic. Vowel check: s01a جبريل/حراء, s02a حراء, s12a جبريل, s06a خويلد OK; s01b عمر and s09b جبريل 'unclear' (not wrong). First render 186 s: silences trimmed (lead 0.05 s, tail 0.12 s, inner pauses ≤0.28 s), clips sped 3% (atempo 1.03), timing lead/gap/tail 0.25/0.25/0.3 → 176.7 s, 15.3 MB."
   ],
   "timing": {
-    "lead": 0.3,
-    "gap": 0.3,
-    "tail": 0.35
+    "lead": 0.25,
+    "gap": 0.25,
+    "tail": 0.3
   }
 }

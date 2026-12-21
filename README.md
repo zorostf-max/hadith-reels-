@@ -148,6 +148,10 @@ The voice often ignores the tashkeel on the FIRST letter of a name. For every cl
 | البَرَاء بن عازِب | al-Baraa' ibn 'Aazib | a (after al-) |
 | عبد الله بن مَسْعود | Abdullah ibn Mas'ood | a |
 | هِرَقْل | Hiraql | i |
+| جِبْرِيل | Jibreel | i |
+| حِراء (غار) | Hiraa' | i |
+| خَدِيجة بنت خُوَيْلِد | Khadeejah bint Khuwaylid | a, then u |
+| وَرَقَة بن نَوْفَل | Waraqah ibn Nawfal | a |
 
 Add every new name you voice to this table (same commit), so later runs reuse it.
 
