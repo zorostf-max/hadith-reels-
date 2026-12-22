@@ -1,0 +1,11 @@
+{
+ "job": "20261222T062759-001-seerah-ep11-rest.json",
+ "ref": "seerah-ep11-rest",
+ "method": "sendMessage",
+ "ok": false,
+ "sent_at": "2026-12-22T07:08:36Z",
+ "message_id": null,
+ "message_ids": null,
+ "error": "<urlopen error [Errno 104] Connection reset by peer>",
+ "fallback_used": false
+}
