@@ -1,0 +1,307 @@
+{
+  "episode": 12,
+  "title": "يا أيُّها المُدَّثِّر… وعاد الوحي",
+  "series_label": "السيرة النبوية · الحلقة ١٢",
+  "sources": [
+    "الرحيق المختوم للمباركفوري — «جبريل ينزل بالوحي مرة ثانية» و«استطراد في بيان أقسام الوحي» (ص ٥٩–٦٠ من الطبعة المرقّمة في الشاملة)",
+    "صحيح البخاري — حديث جابر بن عبد الله رضي الله عنهما في فترة الوحي (كتاب بدء الوحي رقم ٤، وكتاب التفسير: باب ﴿والرجز فاهجر﴾)",
+    "فتح الباري لابن حجر — شرح الحديث رقم ٤: «فرعبت منه: أي فزعت»، ﴿قم فأنذر﴾: «حذّر من العذاب من لم يؤمن بك»، ﴿وربك فكبر﴾: «عظّم»، «الرجز هنا الأوثان»، «فحمي الوحي: أي جاء كثيرًا»",
+    "زاد المعاد لابن القيم (١/ ١٨) — مراتب الوحي، كما نقلها الرحيق المختوم"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "احمد النبرة العميقة الدافئة"
+    },
+    "maryam": {
+      "voice_id": "NQyF5U0t336unYhQXcuv",
+      "name": "Mimi"
+    },
+    "omar": {
+      "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+      "name": "Salama"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "majlis": {
+      "file": "../assets/majlis.png",
+      "reuse": true
+    },
+    "quiet_days": {
+      "file": "../ep11/img/quiet_days.png",
+      "reuse": true
+    },
+    "khadija_house": {
+      "file": "../ep08/img/khadija_house.png",
+      "reuse": true
+    },
+    "mecca_dawn": {
+      "file": "../ep02/img/mecca_dawn.png",
+      "reuse": true
+    },
+    "hira_inside": {
+      "file": "../ep10/img/hira_inside.png",
+      "reuse": true
+    },
+    "sky_voice": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A narrow sandy path through a quiet rocky valley near old Mecca in daylight, seen from low on the ground looking up: the path leads the eye toward a vast open sky that fills most of the frame, soft white-golden light breaking through high clouds, a feeling of a sudden call from above, awe and stillness, a few small stones and dry desert plants beside the path. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of sand, ochre, sky blue and soft gold."
+    },
+    "sky_light": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A vast majestic sky above a wide desert horizon: between heaven and earth a great calm glow of white-golden light fills the whole sky from one side of the horizon to the other, layered soft clouds lit from within, the tiny rocky mountains and valley far below look very small, a feeling of awe and majesty. Only light and clouds, no shape, no throne, no chair, no object in the sky. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of white-gold, pale blue and soft rose."
+    },
+    "cold_camel": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A cold clear winter morning in the Arabian desert: a single saddled camel kneeling down calmly on the sand beside a simple path, pale frosty light, a thin cold mist low over the ground, soft breath of cold air, distant bare mountains, an empty quiet scene. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of pale blue, silver, sand and soft lavender."
+    },
+    "night_sky": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A deep night sky over the dark mountains of Mecca seen from far away: countless bright stars rising in soft layered bands higher and higher into the heavens, a gentle glowing path of light going upward between the stars, the small sleeping valley town below with a few warm lamps, a peaceful majestic mood. Only sky, stars and light. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of deep navy, violet, silver and soft gold."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "majlis",
+      "cam": "children",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ماذا رأى النبيُّ صلّى اللهُ عليهِ وسلَّم حينَ رَفَعَ بَصَرَهُ إلى السَّماء؟",
+          "bubble": [
+            "يا أبي، ماذا رأى النبيّ ﷺ",
+            "حين رفع بصره إلى السماء؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "اسمَعوا يا عُمَر ما رواهُ جابِرُ بنُ عبدِ اللهِ رضيَ اللهُ عنهما.",
+          "bubble": [
+            "اسمعوا يا عمر ما رواه",
+            "جابر بن عبد الله رضي الله عنهما"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "quiet_days",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فَتَرَ الوَحْيُ أيّامًا، فلمّا تَقَلَّصَتْ ظِلالُ الحَيْرة، وثَبَتَتْ أعلامُ الحقيقة، وعَرَفَ صلّى اللهُ عليهِ وسلَّم مَعرفةَ اليقينِ أنّه أضحى نبيًّا للهِ الكبيرِ المُتَعال، جاءَهُ جِبْرِيلُ للمرّةِ الثانية.",
+          "caption": "عرف ﷺ معرفة اليقين أنه أضحى نبيًّا"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "sky_voice",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قال صلّى اللهُ عليهِ وسلَّم: فبَيْنا أنا أمشي سَمِعْتُ صوتًا مِنَ السَّماء، فرَفَعْتُ بَصَري قِبَلَ السَّماء،",
+          "caption": "«سمعتُ صوتًا من السماء»"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "sky_light",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فإذا المَلَكُ الذي جاءَني بِحِراء قاعِدٌ على كُرْسِيٍّ بينَ السَّماءِ والأرض، فجُئِثْتُ منه حتّى هَوَيْتُ إلى الأرض.",
+          "caption": "«قاعدٌ على كرسيّ بين السماء والأرض»"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "يا أبي، ما معنى جُئِثْتُ؟",
+          "bubble": [
+            "يا أبي،",
+            "ما معنى «جُئِثْتُ»؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "أي فَزِعْتُ، وفي روايةٍ أخرى عندَ البُخاريّ: فرُعِبْتُ منه.",
+          "bubble": [
+            "أي: فزِعتُ",
+            "وفي رواية: «فرُعِبتُ منه»"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "khadija_house",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فجِئْتُ أهلي فقُلْتُ: زَمِّلُوني زَمِّلُوني، فزَمَّلُوني.",
+          "caption": "«زمّلوني زمّلوني»"
+        },
+        {
+          "who": "father",
+          "tts": "فأنزَلَ اللهُ تعالى: يا أَيُّهَا الْمُدَّثِّرُ، قُمْ فَأَنْذِرْ، وَرَبَّكَ فَكَبِّرْ، وَثِيابَكَ فَطَهِّرْ، وَالرُّجْزَ فَاهْجُرْ.",
+          "caption": "﴿يا أيها المدثر ۝ قم فأنذر﴾"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ما معنى قُمْ فأنْذِرْ؟",
+          "bubble": [
+            "يا أبي، ما معنى",
+            "﴿قم فأنذر﴾؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "قالَ ابنُ حَجَر: أي حَذِّرْ مِنَ العذابِ مَنْ لم يُؤمِنْ بك. ورَبَّكَ فكَبِّرْ أي عَظِّمْ، والرُّجْزُ هنا الأوثان.",
+          "bubble": [
+            "أي: حذِّر من العذاب",
+            "من لم يؤمن بك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "mecca_dawn",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ حَمِيَ الوَحْيُ وتَتابَع. قالَ ابنُ حَجَر: أي جاءَ كثيرًا.",
+          "caption": "ثم حَمِيَ الوحيُ وتتابع"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "وكيفَ كانَ يأتيهِ الوَحْيُ يا أبي؟",
+          "bubble": [
+            "وكيف كان يأتيه",
+            "الوحي يا أبي؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "ذَكَرَ ابنُ القَيِّمِ مراتِبَ الوَحْي: أُولاها الرُّؤيا الصّادِقة، وكانَ مَبْدَأَ وَحْيِهِ صلّى اللهُ عليهِ وسلَّم.",
+          "bubble": [
+            "مراتب الوحي عند ابن القيّم:",
+            "١- الرؤيا الصادقة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "hira_inside",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "والثّانية: ما كانَ يُلْقيهِ المَلَكُ في رُوعِهِ وقَلْبِه مِن غيرِ أنْ يَراه.",
+          "caption": "٢- يُلقيه الملَك في رُوعه وقلبه"
+        },
+        {
+          "who": "father",
+          "tts": "والثّالثة: أنْ يَتَمَثَّلَ لهُ المَلَكُ رَجُلًا فيُخاطِبَه، وفي هذهِ المرتبةِ كانَ يَراهُ الصَّحابةُ أحيانًا.",
+          "caption": "٣- يتمثّل له الملَك رجلًا"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "cold_camel",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "والرّابعة: أنْ يأتِيَهُ في مِثْلِ صَلْصَلَةِ الجَرَس، وكانَ أشَدَّهُ عليه، حتّى إنَّ جَبينَهُ لَيَتَفَصَّدُ عَرَقًا في اليومِ الشّديدِ البَرْد، وحتّى إنَّ راحِلَتَهُ لَتَبْرُكُ بهِ إلى الأرض.",
+          "caption": "٤- مثل صلصلة الجرس… وكان أشدّه عليه"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "night_sky",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "والخامسة: أنْ يَرى المَلَكَ في صورتِهِ التي خُلِقَ عليها، وهذا وَقَعَ لهُ مَرَّتَيْن.",
+          "caption": "٥- يرى الملَك في صورته التي خُلق عليها"
+        },
+        {
+          "who": "father",
+          "tts": "والسّادسة: ما أوحاهُ اللهُ إليهِ وهوَ فوقَ السَّماواتِ ليلةَ المِعْراج، مِن فَرْضِ الصَّلاةِ وغيرِها. والسّابعة: كلامُ اللهِ لهُ بلا واسِطةِ مَلَك، كما كَلَّمَ اللهُ موسى.",
+          "caption": "٦- ليلة المعراج  ·  ٧- كلام الله له بلا واسطة"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "majlis",
+      "cam": "wide",
+      "end_card": "تابعنا لتسمع البقية",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "وماذا فَعَلَ النبيُّ صلّى اللهُ عليهِ وسلَّم بعدَ أنْ قيلَ لهُ: قُمْ فأنْذِرْ؟",
+          "bubble": [
+            "وماذا فعل النبيّ ﷺ بعد",
+            "﴿قم فأنذر﴾؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "هذه حكايةُ يومِ الثُّلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "bubble": [
+            "هذه حكايةُ الثلاثاء إن شاء الله",
+            "فتابِعونا حتى لا تفوتَكم"
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "planned_slot": "2026-12-24 (Thursday) 10:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "closing_line_rule": "Aired Thursday → last father line «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "notes": [
+    "2026-12-22 S1: narration follows الرحيق المختوم shamela.ws/book/9820/57–58 (printed pp. 59–60, fetched and read): «فلما تقلصت ظلال الحيرة، وثبتت أعلام الحقيقة، وعرف ﷺ معرفة اليقين أنه أضحى نبيا لله الكبير المتعال… وجاءه جبريل للمرة الثانية. روى البخاري عن جابر… فبينا أنا أمشي سمعت صوتا من السماء، فرفعت بصري قبل السماء، فإذا الملك الذي جاءني بحراء قاعد على كرسي بين السماء والأرض، فجثثت منه حتى هويت إلى الأرض، فجئت أهلي فقلت: زملوني زملوني، فزملوني، فأنزل الله تعالى: يا أيها المدثر إلى قوله: فاهجر، ثم حمي الوحي وتتابع». «فجثثت» is written «فجُئِثْتُ» as in the Bukhari editions (Ibn Hajar: both readings, meaning fear). Then the seven ranks of revelation from Zad al-Ma'ad as quoted by the book (8th, disputed rank left out, as the book also only mentions it).",
+    "Word meanings from فتح الباري، شرح الحديث رقم ٤ (ar.wikisource, fetched): «فرعبت منه… أي: فزعت»، «قم فأنذر أي: حذر من العذاب من لم يؤمن بك، وربك فكبر أي عظم… والرجز هنا الأوثان»، «فحمي الوحي أي جاء كثيرا».",
+    "Left out: the Zuhri balagh at the top of the page (not for children, a balagh, not part of the connected hadith — same choice as ep11); rank 2's hadith «إن روح القدس نفث في روعي…» and the Zayd ibn Thabit detail of rank 4 (length); «كما ذكر الله ذلك في سورة النجم» shortened; the 8th rank (disputed).",
+    "No image depicts the Prophet ﷺ, Jibril, any angel, a throne/chair or a face: empty valley path under the sky (sky_voice), sky filled with light only (sky_light — the prompt forbids any shape, throne or chair), Khadija's house (ep08), Mecca at dawn (ep02), empty cave (ep10 hira_inside), a kneeling camel alone on a cold morning (cold_camel), starry night sky (night_sky), quiet mountain (ep11 quiet_days).",
+    "For S2 (Pronunciation of names): «عُمَر» (u), «مَرْيَم» (a), «جابِر» (a), «جِبْرِيل» (i), «حِراء» (i), «ابنُ حَجَر» (a), «ابنُ القَيِّم» (a). Quran verses (s06b) — check the voice reads them clearly. Next topic in الرحيق المختوم: «أمر القيام بالدعوة إلى الله، وموادها» (printed p. 61–62: the commands of al-Muddaththir 1–7 and the matters of the call), then «مراحل الدعوة وأطوارها» / «المرحلة الأولى: الدعوة سرًّا»."
+  ],
+  "timing": {
+    "lead": 0.25,
+    "gap": 0.25,
+    "tail": 0.3
+  }
+}
