@@ -70,7 +70,6 @@
   "telegram_chat_id": "6875821347",
   "metricool_blog_id": "7884161",
   "slots": [
-    "08:00",
     "20:00"
   ],
   "timezone": "Europe/Istanbul",
@@ -491,7 +490,7 @@
     },
     "slots": {
       "part1": "08:00",
-      "part2": "18:00",
+      "part2": "Sun 20:00",
       "facebook_full": "08:00",
       "youtube_long": "08:00"
     }
@@ -502,6 +501,7 @@
     "first_day": "2026-12-07",
     "review_on": "2026-12-20 (weekly report)",
     "metric": "views of the 2nd video of the day as % of the 1st, on Instagram and YouTube (before: ~10%)",
-    "rule": ">= 50% keep two videos; stays ~10% -> one video a day at 18:00, the 2nd hadith to TikTok + Telegram only"
+    "rule": ">= 50% keep two videos; stays ~10% -> one video a day at 18:00, the 2nd hadith to TikTok + Telegram only",
+    "result": "2026-12-22 (owner, live chat after vidIQ audit): 2nd video of the day still ~1-2% of the 1st on YouTube (#33 524 vs #34 2, #35 517 vs #36 0, #37 156 vs #38 10) -> one hadith video per day at 20:00 (owner chose 20:00, not 18:00). Batch of 41+42 for 2026-12-23: 41 at 20:00 on 12-23 (re-render as night), 42 at 20:00 on Fri 12-25. Review again with vidIQ around 2027-01-05."
   }
 }

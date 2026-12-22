@@ -6,6 +6,8 @@ Each episode tells ONE story that the Prophet ﷺ told or that is narrated in **
 
 **Schedule (owner's decision 2026-11-19 — replaces Saturday + Sunday 11:00):** ONE story per week, all on **Saturday** (Sunday now belongs to the seerah compilation):
 
+**Part 2 moves to Sunday (owner, live chat 2026-12-22 — overrides every Part 2 time/day below):** one video per day on the channel, because the 2nd video of a day gets almost no reach. Part 1 (and the Facebook full story, Stories and the long YouTube video) stay **Saturday 08:00**; **Part 2 is published Sunday 20:00 Istanbul** (Telegram `--not-before <Sunday>T16:55:00Z`). Friday's T3 still schedules everything on `ok`, with Part 2 dated Sunday 20:00. Part 1's last line becomes «وماذا حدثَ بعدَ ذلك؟ تابِعنا غدًا الساعةَ الثامنةَ مساءً حتى لا يفوتَك الجزءُ الثاني» (not «السادسة مساءً»); Part 2's recap stays «في الجزء الأول: …». `state.json → stories.slots.part2` = `"Sun 20:00"`.
+
 **Time change (owner, live chat 2026-12-12 — overrides every time below that differs):** Saturday stories are published at **08:00 Istanbul**: Part 1 (or the single-part episode), the Facebook full story, the Instagram/Facebook Stories AND the long YouTube video with the benefits all at **08:00**; Telegram channel jobs `--not-before <day>T04:55:00Z`. Part 2 of a two-part story stays at 18:00 (its Part 1 ending announces 6 pm) unless the owner says otherwise. `state.json → stories.slots` = `{"part1": "08:00", "part2": "18:00", "facebook_full": "08:00", "youtube_long": "08:00"}`.
 
 | Saturday (Istanbul) | What | Where |
