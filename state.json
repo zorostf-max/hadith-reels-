@@ -101,37 +101,18 @@
     ],
     "slot": "10:00",
     "pending": {
-      "episode": 11,
-      "publish_date": "2026-12-22",
-      "status": "scheduled",
+      "episode": 12,
+      "publish_date": "2026-12-24",
+      "status": "script_sent",
       "script_message_ids": [
-        713
+        740
       ],
-      "preview_message_ids": [
-        736,
-        737
-      ],
+      "preview_message_ids": [],
       "notes": [
-        "2026-12-17 S1: wrote ep11 (اقرأ… أول الوحي: حديث بدء الوحي من «وكان يخلو بغار حراء» إلى «وفتر الوحي» + حكمة الفترة عن ابن حجر) from الرحيق المختوم pp. 55–57 (shamela.ws/book/9820, phrase-checked) and فتح الباري (word meanings). 12 scenes, ~286 spoken words. Closing line → Thursday + follow line. 4 new image prompts (hira_light, night_path, waraqa_room, quiet_days), reused majlis, jabal_nour + hira_night (ep10), khadija_house (ep08). No Prophet ﷺ/Jibril/faces. Next topic: Jibril's second coming (المدثر).",
-        "Script sent: msg 713 (2026-12-17 16:57 UTC). Story 4 scripts follow as 714–716 — a reply_to 713 is for the seerah; a plain 'ok' after 716 is ambiguous (ask or treat as both if he says so).",
-        "2026-12-21 S2: approved (msg 722 'Ok' reply to 713). Video rendered 176.7 s / 15.3 MB, cover.jpg + caption.txt written; preview sent for Tue 2026-12-22 10:00.",
-        "2026-12-22 S3: approved (msg 738 'Ok' reply to preview 737). Scheduled 10:00 IG+YT+FB 479878729, TikTok 479878937, Threads 479878952, FB story 479878961, IG story 479878973; Telegram channel queued for 06:55Z."
+        "2026-12-22 S1: wrote ep12 (يا أيُّها المُدَّثِّر… وعاد الوحي: Jibril's second coming — hadith of Jabir as quoted in الرحيق المختوم (shamela 9820/57, printed p. 59), «حمي الوحي وتتابع», then the 7 ranks of revelation from زاد المعاد as quoted by the book (p. 59–60)); meanings from فتح الباري (hadith 4). 13 scenes, ~288 spoken words. Closing line → Tuesday + follow line. 4 new image prompts (sky_voice, sky_light, cold_camel, night_sky); reused majlis, quiet_days (ep11), khadija_house (ep08), mecca_dawn (ep02), hira_inside (ep10). No Prophet ﷺ/Jibril/angel/throne/faces.",
+        "Script sent: msg 740 (2026-12-22 16:59 UTC), one message."
       ],
-      "messages": [
-        {
-          "message_id": 722,
-          "date_utc": "2026-12-18T16:02:03Z",
-          "text": "Ok",
-          "reply_to_message_id": 713
-        },
-        {
-          "message_id": 738,
-          "date_utc": "2026-12-22T04:25:59Z",
-          "text": "Ok",
-          "reply_to_message_id": 737
-        }
-      ],
-      "video_commit": "05f1f31013846d93b2e6b20cbb824bd688ef6b65"
+      "messages": []
     },
     "compilation_overrides": {
       "2026-11-22": [
