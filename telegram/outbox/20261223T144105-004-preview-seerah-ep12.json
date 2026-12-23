@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/834d7be8c78392da09b99517b8491742606395ae/seerah/ep12/episode.mp4",
+  "caption": "🎬 الحلقة ١٢ — يا أيُّها المُدَّثِّر… وعاد الوحي — تُنشر الخميس ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "preview-seerah-ep12",
+ "fallback_text": "🎬 الحلقة ١٢ — يا أيُّها المُدَّثِّر… وعاد الوحي — تُنشر الخميس ١٠:٠٠\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/834d7be8c78392da09b99517b8491742606395ae/seerah/ep12/episode.mp4"
+}
