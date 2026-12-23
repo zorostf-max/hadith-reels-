@@ -172,16 +172,28 @@
     "pending": {
       "episode": 12,
       "publish_date": "2026-12-24",
-      "status": "script_sent",
+      "status": "video_sent",
       "script_message_ids": [
         740
       ],
-      "preview_message_ids": [],
+      "preview_message_ids": [
+        744,
+        745
+      ],
       "notes": [
         "2026-12-22 S1: wrote ep12 (يا أيُّها المُدَّثِّر… وعاد الوحي: Jibril's second coming — hadith of Jabir as quoted in الرحيق المختوم (shamela 9820/57, printed p. 59), «حمي الوحي وتتابع», then the 7 ranks of revelation from زاد المعاد as quoted by the book (p. 59–60)); meanings from فتح الباري (hadith 4). 13 scenes, ~288 spoken words. Closing line → Tuesday + follow line. 4 new image prompts (sky_voice, sky_light, cold_camel, night_sky); reused majlis, quiet_days (ep11), khadija_house (ep08), mecca_dawn (ep02), hira_inside (ep10). No Prophet ﷺ/Jibril/angel/throne/faces.",
-        "Script sent: msg 740 (2026-12-22 16:59 UTC), one message."
+        "Script sent: msg 740 (2026-12-22 16:59 UTC), one message.",
+        "2026-12-23 S2: script approved (msg 742). Video rendered 171.9 s / 15.7 MB (commit 834d7be), cover.jpg + caption/tiktok/threads written; preview sent (msgs 744 video, 745 instructions) with a note to listen to «عُمَر» in scene 1. Stage A skipped this run: Fri 12-25 20:00 already holds hadith 42."
       ],
-      "messages": []
+      "messages": [
+        {
+          "message_id": 742,
+          "date_utc": "2026-12-22T18:17:09Z",
+          "text": "Ok",
+          "reply_to_message_id": 740
+        }
+      ],
+      "video_commit": "834d7be8c78392da09b99517b8491742606395ae"
     },
     "compilation_overrides": {
       "2026-11-22": [
