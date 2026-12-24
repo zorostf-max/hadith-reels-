@@ -162,8 +162,8 @@
       "approved": "2026-11-11",
       "metricool_uuid": "-1903460450320038547"
     },
-    "next_episode": 12,
-    "next_topic": "جبريل ينزل بالوحي مرة ثانية (حديث جابر: الملك على كرسي بين السماء والأرض، زمّلوني، نزول «يا أيها المدثر»، ثم حمي الوحي وتتابع) ثم أقسام الوحي — حسب ترتيب الرحيق المختوم (ص ٥٧)",
+    "next_episode": 13,
+    "next_topic": "مراحل الدعوة وأطوارها، ثم المرحلة الأولى: الدعوة السرية (ثلاث سنوات) والسابقون الأولون إلى الإسلام (خديجة، علي، زيد، أبو بكر…) — حسب ترتيب الرحيق المختوم (بعد أقسام الوحي)",
     "days": [
       "Tue",
       "Thu"
@@ -172,7 +172,7 @@
     "pending": {
       "episode": 12,
       "publish_date": "2026-12-24",
-      "status": "video_sent",
+      "status": "scheduled",
       "script_message_ids": [
         740
       ],
@@ -183,7 +183,8 @@
       "notes": [
         "2026-12-22 S1: wrote ep12 (يا أيُّها المُدَّثِّر… وعاد الوحي: Jibril's second coming — hadith of Jabir as quoted in الرحيق المختوم (shamela 9820/57, printed p. 59), «حمي الوحي وتتابع», then the 7 ranks of revelation from زاد المعاد as quoted by the book (p. 59–60)); meanings from فتح الباري (hadith 4). 13 scenes, ~288 spoken words. Closing line → Tuesday + follow line. 4 new image prompts (sky_voice, sky_light, cold_camel, night_sky); reused majlis, quiet_days (ep11), khadija_house (ep08), mecca_dawn (ep02), hira_inside (ep10). No Prophet ﷺ/Jibril/angel/throne/faces.",
         "Script sent: msg 740 (2026-12-22 16:59 UTC), one message.",
-        "2026-12-23 S2: script approved (msg 742). Video rendered 171.9 s / 15.7 MB (commit 834d7be), cover.jpg + caption/tiktok/threads written; preview sent (msgs 744 video, 745 instructions) with a note to listen to «عُمَر» in scene 1. Stage A skipped this run: Fri 12-25 20:00 already holds hadith 42."
+        "2026-12-23 S2: script approved (msg 742). Video rendered 171.9 s / 15.7 MB (commit 834d7be), cover.jpg + caption/tiktok/threads written; preview sent (msgs 744 video, 745 instructions) with a note to listen to «عُمَر» in scene 1. Stage A skipped this run: Fri 12-25 20:00 already holds hadith 42.",
+        "2026-12-24 S3: approved (msg 746 'Ok' reply to 745). Metricool: IG Reel+YT Short+FB Reel 483742202 (first comment ok), TikTok 483742394, Threads 483742408, FB Story 483742421, IG Story 483742429 — all 10:00 Istanbul; Telegram channel jobs queued for 06:55Z."
       ],
       "messages": [
         {
@@ -191,6 +192,12 @@
           "date_utc": "2026-12-22T18:17:09Z",
           "text": "Ok",
           "reply_to_message_id": 740
+        },
+        {
+          "message_id": 746,
+          "date_utc": "2026-12-23T20:27:58Z",
+          "text": "Ok",
+          "reply_to_message_id": 745
         }
       ],
       "video_commit": "834d7be8c78392da09b99517b8491742606395ae"
@@ -390,6 +397,21 @@
       "telegram_job_rest": "20261222T062759-001-seerah-ep11-rest.json",
       "approved": "2026-12-22 (owner, Telegram msg 738 'Ok' reply to preview 737)",
       "video_commit": "05f1f31013846d93b2e6b20cbb824bd688ef6b65"
+    },
+    "ep12": {
+      "publish_at": "2026-12-24T10:00:00+03:00",
+      "metricool_post_id": 483742202,
+      "metricool_uuid": "-2061549856860778803",
+      "metricool_tiktok_post_id": 483742394,
+      "metricool_threads_post_id": 483742408,
+      "metricool_fb_story_post_id": 483742421,
+      "metricool_ig_story_post_id": 483742429,
+      "youtube_title": "ماذا رأى النبي ﷺ حين رفع بصره إلى السماء؟ | السيرة النبوية للأطفال – الحلقة 12",
+      "first_comment": "أيُّ مرتبةٍ من مراتب الوحي لم تكن تعرفها من قبل؟ 👇",
+      "telegram_job": "20261224T062831-002-seerah-ep12.json",
+      "telegram_job_rest": "20261224T062831-003-seerah-ep12-rest.json",
+      "approved": "2026-12-24 (owner, Telegram msg 746 'Ok' reply to preview 745)",
+      "video_commit": "834d7be8c78392da09b99517b8491742606395ae"
     }
   },
   "stories": {
