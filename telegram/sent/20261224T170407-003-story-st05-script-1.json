@@ -1,0 +1,11 @@
+{
+ "job": "20261224T170407-003-story-st05-script-1.json",
+ "ref": "story-st05-script-1",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-24T17:06:15Z",
+ "message_id": 749,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
