@@ -1,0 +1,287 @@
+{
+  "episode": 13,
+  "title": "قُمْ فأنذِرْ… ومراحلُ الدعوة",
+  "series_label": "السيرة النبوية · الحلقة ١٣",
+  "sources": [
+    "الرحيق المختوم للمباركفوري — «أمر القيام بالدعوة إلى الله، وموادها» (ص ٦١–٦٢ من الطبعة المرقّمة في الشاملة)",
+    "الرحيق المختوم — «أدوار الدعوة ومراحلها» و«مراحل الدور المكي» (ص ٦٤)",
+    "الرحيق المختوم — «المرحلة الأولى: جهاد الدعوة سرًّا — ثلاث سنوات من الدعوة السرية» (ص ٦٥)",
+    "القرآن الكريم — سورة المدثر، الآيات ١–٧"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "احمد النبرة العميقة الدافئة"
+    },
+    "maryam": {
+      "voice_id": "NQyF5U0t336unYhQXcuv",
+      "name": "Mimi"
+    },
+    "omar": {
+      "voice_id": "0pDT8WvJXiBq0hxYB2Cp",
+      "name": "Salama"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "majlis": {
+      "file": "../assets/majlis.png",
+      "reuse": true
+    },
+    "mecca_market": {
+      "file": "../ep10/img/mecca_market.png",
+      "reuse": true
+    },
+    "kaaba": {
+      "file": "../ep01/img/kaaba.png",
+      "reuse": true
+    },
+    "night_path": {
+      "file": "../ep11/img/night_path.png",
+      "reuse": true
+    },
+    "hira_light": {
+      "file": "../ep11/img/hira_light.png",
+      "reuse": true
+    },
+    "mecca_dawn": {
+      "file": "../ep02/img/mecca_dawn.png",
+      "reuse": true
+    },
+    "madinah_palms": {
+      "file": "../ep02/img/madinah_palms.png",
+      "reuse": true
+    },
+    "mecca_dusk": {
+      "file": "../ep05/img/mecca_dusk.png",
+      "reuse": true
+    },
+    "cloak_lamp": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The inside of a simple old Meccan mud-brick house at night: a low sleeping mat with a thick folded woven wool cloak lying on it, a small clay oil lamp glowing warmly beside it, a wooden door slightly open onto a dark blue starry sky, a feeling of warmth and quiet about to give way to a great call. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of amber, warm brown, navy and soft gold."
+    },
+    "white_cloth": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A clean bright white cloth garment hanging on a wooden line in the courtyard of a simple old Arabian house in clear morning sunlight, beside it a stone basin of pure clear water reflecting the sky, a few green leaves of a small palm, a feeling of purity, freshness and calm. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark. Palette of white, sky blue, sand and soft green."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "majlis",
+      "cam": "children",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "maryam",
+          "tts": "يا أبي، قيلَ للنبيِّ صلّى اللهُ عليهِ وسلَّم: قُمْ فأنذِرْ، فهلْ أعلَنَ دعوتَهُ للنّاسِ مِنْ أوَّلِ يوم؟",
+          "bubble": [
+            "يا أبي، هل أعلن النبيّ ﷺ",
+            "دعوته من أوّل يوم؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "لا يا مَرْيَم، كانتِ الدَّعوةُ في بَدْءِ أمرِها سِرِّيّةً ثلاثَ سِنين. اجلِسوا أحكي لكم.",
+          "bubble": [
+            "كانت الدعوة في بدء أمرها",
+            "سرّيةً ثلاث سنين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "cloak_lamp",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "تَلَقّى النبيُّ صلّى اللهُ عليهِ وسلَّم أوامرَ عديدةً في قولِهِ تعالى: يا أَيُّهَا الْمُدَّثِّرُ، قُمْ فَأَنْذِرْ، وَرَبَّكَ فَكَبِّرْ، وَثِيابَكَ فَطَهِّرْ، وَالرُّجْزَ فَاهْجُرْ، وَلا تَمْنُنْ تَسْتَكْثِرُ، وَلِرَبِّكَ فَاصْبِرْ.",
+          "caption": "﴿يا أيها المدثر ۝ قم فأنذر﴾"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "mecca_market",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فغايةُ القيامِ بالإنذار: ألّا يَتْرُكَ أحدًا ممَّنْ يُخالِفُ مَرْضاةَ اللهِ إلّا ويُنذِرُهُ بعواقبِهِ الوَخيمة.",
+          "caption": "١- قم فأنذر: ينذر بالعواقب الوخيمة"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "kaaba",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وغايةُ تكبيرِ الرَّبّ: ألّا يَتْرُكَ لأحدٍ كِبرياءَ في الأرضِ إلّا وتُكْسَرُ شَوْكَتُها، حتّى لا يَبقى في الأرضِ إلّا كِبرياءُ اللهِ تعالى.",
+          "caption": "٢- وربك فكبر: لا كبرياء إلا لله"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "white_cloth",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وغايةُ تطهيرِ الثِّيابِ وهِجْرانِ الرُّجْز: أنْ يَبلُغَ في تطهيرِ الظّاهرِ والباطن، وفي تزكيةِ النَّفس، إلى أقصى حَدّ.",
+          "caption": "٣- طهارة الظاهر والباطن وتزكية النفس"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "يا أبي، ما معنى: وَلا تَمْنُنْ تَسْتَكْثِرُ؟",
+          "bubble": [
+            "يا أبي، ما معنى",
+            "﴿ولا تمنن تستكثر﴾؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "أي ألّا يَعُدَّ جُهودَهُ عظيمة، بل لا يَزالُ يَجتهِدُ في عملٍ بعدَ عمل.",
+          "bubble": [
+            "ألّا يعُدّ جهوده عظيمة",
+            "بل يجتهد في عملٍ بعد عمل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "night_path",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وفي الآيةِ الأخيرة: وَلِرَبِّكَ فَاصْبِرْ، إشارةٌ إلى ما سَيَلْقاهُ مِنْ أذى المُعانِدين، مِنَ الاستهزاءِ والسُّخرية، فأمَرَهُ اللهُ أنْ يَصبِرَ على ذلك، لمُجَرَّدِ مَرْضاةِ ربِّه.",
+          "caption": "٥- ولربك فاصبر: الصبر على أذى المعاندين"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "hira_light",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "والآياتُ نفسُها تشتمِلُ على مَوادِّ الدَّعوة: التَّوحيد، والإيمانِ باليومِ الآخِر، وتزكيةِ النَّفس، وتفويضِ الأمورِ إلى الله، وكلُّ ذلك بعدَ الإيمانِ برسالةِ مُحمَّدٍ صلّى اللهُ عليهِ وسلَّم.",
+          "caption": "التوحيد · اليوم الآخر · تزكية النفس · التفويض إلى الله"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "majlis",
+      "cam": "children_then_father",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "وكيفَ مَضَتِ الدَّعوةُ بعدَ ذلكَ يا أبي؟",
+          "bubble": [
+            "وكيف مضت الدعوة",
+            "بعد ذلك يا أبي؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "يُمكِنُ أنْ نَقسِمَ عهدَ الدَّعوةِ إلى دَوْرَيْن: الدَّوْرِ المَكِّيّ، ثلاثَ عَشْرةَ سنةً تقريبًا، والدَّوْرِ المَدَنيّ، عشرَ سنواتٍ كاملة.",
+          "bubble": [
+            "الدور المكي: ١٣ سنة تقريبًا",
+            "الدور المدني: ١٠ سنوات كاملة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "mecca_dawn",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "والدَّوْرُ المَكِّيُّ ثلاثُ مراحل: مرحلةُ الدَّعوةِ السِّرِّيّة، ثلاثَ سِنين، ثُمَّ مرحلةُ إعلانِ الدَّعوةِ في أهلِ مكّة، مِنْ بدايةِ السَّنةِ الرّابعةِ مِنَ النُّبوّة إلى أواخرِ السَّنةِ العاشرة،",
+          "caption": "١- الدعوة السرية · ٢- إعلان الدعوة في مكة"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "madinah_palms",
+      "cam": "pan_left",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثُمَّ مرحلةُ الدَّعوةِ خارجَ مكّة، مِنْ أواخرِ السَّنةِ العاشرة إلى هِجرتِهِ صلّى اللهُ عليهِ وسلَّم إلى المدينة.",
+          "caption": "٣- الدعوة خارج مكة حتى الهجرة"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "mecca_dusk",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وكانت مكّةُ مَرْكَزَ دينِ العرب، وبها القُوّامُ على الأوثانِ والأصنام، فكانَ مِنَ الحِكمةِ أنْ تكونَ الدَّعوةُ في بَدْءِ أمرِها سِرِّيّة، لِئَلّا يُفاجِئَ أهلَ مكّةَ بما يُهَيِّجُهُم.",
+          "caption": "من الحكمة أن تكون الدعوة أوّلًا سرّية"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "majlis",
+      "cam": "wide",
+      "end_card": "تابعنا لتسمع البقية",
+      "lines": [
+        {
+          "who": "omar",
+          "tts": "فمَنْ أوَّلُ مَنْ آمَنَ بهِ يا أبي؟",
+          "bubble": [
+            "فمن أوّل من آمن",
+            "به يا أبي؟"
+          ]
+        },
+        {
+          "who": "father",
+          "tts": "هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "bubble": [
+            "هذه حكايةُ الخميس إن شاء الله",
+            "فتابِعونا حتى لا تفوتَكم"
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "planned_slot": "2026-12-29 (Tuesday) 10:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  },
+  "closing_line_rule": "Aired Tuesday → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "notes": [
+    "2026-12-24 S1: narration follows الرحيق المختوم shamela.ws/book/9820/59–63 (printed pp. 61–65, fetched and read). Commands of al-Muddaththir 1–7 and their aims (book's points 1–5, shortened, wording kept), the matters of the call (p. 62: التوحيد، الإيمان باليوم الآخر، تزكية النفس، تفويض الأمور إلى الله، بعد الإيمان برسالة محمد ﷺ), the two periods and three Meccan stages (p. 64), and why the call began in secret (p. 65).",
+    "Left out on purpose: the long passage of p. 62–63 (from «ثم إن مطلع الآيات تضمنت النداء العلوي…» to «…خير الجزاء»), because the book quotes it from «في ظلال القرآن» (its footnote 1, p. 63) — kept to the author's own words and to the Qur'an only. In point 5 the mention of attempts to kill him and his companions was left out for the children (shortened, not changed). Points 3–5 shortened for length (no words added): point 3 ends at «إلى أقصى حد»; point 4 «ألا يعد فعالاته وجهوده فخيمة عظيمة، بل لا يزال يجتهد في عمل بعد عمل»; point 5 without «المخالفة» and «بقوة وجلادة». «سدنة الكعبة» left out of p. 65's sentence (length).",
+    "Child-word explanation: «ولا تمنن تستكثر» = the book's own explanation (point 4).",
+    "No image depicts the Prophet ﷺ, any angel or a face: an empty room with a folded cloak and a lamp (cloak_lamp, new), a white cloth and clear water (white_cloth, new); reused majlis, mecca_market (ep10), kaaba (ep01), night_path (ep11), hira_light (ep11), mecca_dawn (ep02), madinah_palms (ep02), mecca_dusk (ep05).",
+    "For S2 (Pronunciation of names): «مَرْيَم» (a), «عُمَر» (u — measured 'a' in ep12, use a strong direction), «مُحَمَّد» (u). Quran verses in s02a — check the voice reads them clearly. Next topic in الرحيق المختوم: «الرعيل الأول» (p. 65–66: خديجة، زيد بن حارثة، علي، أبو بكر، then those who became Muslim through Abu Bakr), then «الصلاة» (p. 66–67)."
+  ],
+  "timing": {
+    "lead": 0.25,
+    "gap": 0.25,
+    "tail": 0.3
+  }
+}

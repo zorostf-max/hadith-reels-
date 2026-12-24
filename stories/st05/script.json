@@ -1,0 +1,153 @@
+{
+ "story": 5,
+ "part": 1,
+ "title": "موسى والخَضِر (الجزء 1)",
+ "series_label": "قصص من صحيح البخاري · القصة ٥",
+ "hadith_ref": "صحيح البخاري ١٢٢ (عن أُبَيّ بن كعب رضي الله عنه)",
+ "sources": [
+  "صحيح البخاري، كتاب العلم، باب ما يُستحب للعالم إذا سُئل: أيُّ الناس أعلم؟ فيَكِل العلم إلى الله، ح (١٢٢) — عن سعيد بن جبير عن ابن عباس عن أُبَيّ بن كعب رضي الله عنهم (وأطرافه في أحاديث الأنبياء ح ٣٤٠١ والتفسير ح ٤٧٢٥) — النص كما في فتح الباري ط السلفية ١/ ٢١٨ (shamela.ws/book/1673/704) وموسوعة الأحاديث النبوية hadeethenc.com/ar/browse/hadith/8304",
+  "فتح الباري لابن حجر العسقلاني — شرح الحديث (١٢٢)، ج ١ ص ٢١٨–٢٢٢: «مِكْتَل: وعاء»، «أنّى: أي كيف بأرضك السلام»، «نَوْل: أي أجرة»، «فعَمَد: قصد»"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "الراوي"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "sea_meet": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A majestic place where two vast seas meet: two bodies of water of slightly different blue colours joining along a soft line, a single great smooth rock standing on the sandy shore where they meet, golden late-afternoon light, wide sky with soft clouds, a feeling of mystery and a long journey. Palette of teal, deep blue, sand and gold. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "crowd_far": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient Middle-Eastern open gathering place under a clear sky, seen from far away and from behind: simple tents and stone houses, palm trees, an empty raised stone platform in the distance, rows of tiny dots of colour suggesting a distant crowd too small to show any person, warm daylight. Palette of sand, ochre, blue and soft green. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "basket_fish": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close view on a flat rock by the sea: a woven palm-leaf basket (a simple traditional basket made of palm fronds) with a single silver fish inside, beside it a small water skin and a wooden walking staff lying on the rock, soft morning light, calm waves behind. Palette of straw yellow, silver, sea blue and sand. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "rock_night": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A great smooth rock on a quiet seashore at night under a big moon and stars, beside it an empty woven palm-leaf basket tipped over, and in the moonlit sea a single small silver fish swimming away leaving a strange glowing tunnel-like path in the water, a sense of wonder. Palette of deep navy, silver and soft gold. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "dawn_shore": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A long empty sandy seashore at sunrise: two lines of footprints in the wet sand turning back the way they came, toward a distant great rock where two seas meet, gentle waves, pink and gold sky. Palette of rose, gold, sand and pale blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "rock_day": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. The same great smooth rock where two seas meet, now in clear bright daylight, a long green cloth lying draped over a low shape on the flat stone beside the rock, seen from a distance (no person visible, only the folded cloth), seabirds, calm water. Palette of turquoise, sand, white and green. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "sea_meet",
+   "cam": "slow_push",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "father",
+     "tts": "عبدٌ مِنْ عِبادِ الله… هو أعلَمُ مِنْ نبيِّ اللهِ مُوسى! فسافَرَ مُوسى ليتعلَّمَ منه. فماذا رأى؟",
+     "caption": "عبدٌ أعلم من موسى… فماذا رأى؟"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "crowd_far",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "حدَّثَ أُبَيُّ بنُ كَعْبٍ رضيَ اللهُ عنه، عنِ النبيِّ صلّى اللهُ عليهِ وسلّم قال: قامَ مُوسى النبيُّ خَطيبًا في بني إسرائيل، فسُئِلَ: أيُّ النّاسِ أعلَم؟ فقال: أنا أعلَم.",
+     "caption": "«أيُّ الناس أعلم؟»"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "sea_meet",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فعَتَبَ اللهُ عليه، إذْ لم يَرُدَّ العِلْمَ إليه، فأوحى اللهُ إليه: أنَّ عبدًا مِنْ عِبادي بمَجْمَعِ البَحْرَيْن، هو أعلَمُ مِنك.",
+     "caption": "عبدٌ بمجمع البحرين هو أعلم منك"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "basket_fish",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "قال: يا رَبّ، وكيفَ بِه؟ فقيلَ له: احْمِلْ حُوتًا في مِكْتَل، فإذا فَقَدْتَهُ فهو ثَمَّ.",
+     "caption": "احمل حوتًا في مِكتَل (وعاء)"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "rock_night",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فانطلَقَ، وانطلَقَ بفَتاهُ يُوشَعَ بنِ نُون، وحَمَلا حُوتًا في مِكْتَل، حتّى كانا عندَ الصَّخْرةِ وَضَعا رُؤوسَهُما وناما، فانْسَلَّ الحوتُ مِنَ المِكْتَل، فاتَّخَذَ سبيلَهُ في البحرِ سَرَبًا، وكانَ لمُوسى وفَتاهُ عَجَبًا.",
+     "caption": "فاتّخذ سبيله في البحر سَرَبًا"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "dawn_shore",
+   "cam": "pan_left",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فلمّا أصبَحَ قالَ مُوسى لفَتاه: آتِنا غَداءَنا، لقد لَقِينا مِنْ سَفَرِنا هذا نَصَبًا. فقالَ له فَتاه: أرأيتَ إذْ أوَيْنا إلى الصَّخْرة، فإنّي نَسِيتُ الحوت. قالَ مُوسى: ذلكَ ما كُنّا نَبْغي، فارْتَدّا على آثارِهِما قَصَصًا.",
+     "caption": "«ذلك ما كنّا نبغي»"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "rock_day",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فلمّا انتهيا إلى الصَّخْرة، إذا رَجُلٌ مُسَجًّى بثَوْب، فسَلَّمَ مُوسى، فقالَ الخَضِر: وأنّى بأرضِكَ السَّلام؟ فقال: أنا مُوسى. فقال: مُوسى بني إسرائيل؟ قال: نَعَم.",
+     "caption": "«وأنّى بأرضك السلام؟»"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "image": "sea_meet",
+   "cam": "slow_pull",
+   "end_card": "الجزء الثاني غدًا ٨ مساءً",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "قال: هل أتَّبِعُكَ على أنْ تُعَلِّمَني ممّا عُلِّمْتَ رُشْدًا؟ قال: إنَّكَ لنْ تستطيعَ مَعِيَ صَبْرًا. قال: ستجِدُني إنْ شاءَ اللهُ صابرًا، ولا أعصي لكَ أمرًا.",
+     "caption": "«إنك لن تستطيع معي صبرًا»"
+    },
+    {
+     "who": "father",
+     "tts": "فهل صَبَرَ مُوسى؟ وماذا حدثَ بعدَ ذلك؟ تابِعنا غدًا الساعةَ الثامنةَ مساءً حتى لا يفوتَك الجزءُ الثاني.",
+     "caption": "فهل صبر؟ الجزء الثاني غدًا"
+    }
+   ]
+  }
+ ],
+ "notes_for_production": [
+  "No prophet, angel or person shown at all: places, the basket and fish, the rock, footprints, a cloth on the rock (no figure under it visible), a distant crowd as dots only.",
+  "Wording = Bukhari 122 as printed with فتح الباري (shamela 1673/704) and hadeethenc 8304. Left out for length/children: the opening exchange of Sa'id ibn Jubayr and Ibn Abbas about Nawf al-Bikali; «ولم يجد موسى مسًّا من النصب…»; «يا موسى إني على علم من علم الله…» (kept for the benefits video).",
+  "Names (root README «Pronunciation of names»): «أُبَيّ بن كَعْب» (u — direction 'Ubayy ibn Ka\\'b'), «مُوسى» (u), «يُوشَع بن نُون» (u — 'Yoosha\\' ibn Noon'), «الخَضِر» (a — 'al-Khadir').",
+  "Part 2 = stories/st05b, published Sunday 2026-12-27 20:00 (owner, live chat 2026-12-22); Part 1 ends announcing «غدًا الساعة الثامنة مساءً»."
+ ],
+ "publish": {
+  "publish_date": "2026-12-26 (Saturday) 08:00 Europe/Istanbul",
+  "needs_owner_approval": true
+ }
+}

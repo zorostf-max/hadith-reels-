@@ -1,0 +1,153 @@
+{
+ "story": 5,
+ "part": 2,
+ "title": "موسى والخَضِر (الجزء 2)",
+ "series_label": "قصص من صحيح البخاري · القصة ٥",
+ "hadith_ref": "صحيح البخاري ١٢٢ (عن أُبَيّ بن كعب رضي الله عنه)",
+ "sources": [
+  "صحيح البخاري، كتاب العلم، باب ما يُستحب للعالم إذا سُئل: أيُّ الناس أعلم؟ فيَكِل العلم إلى الله، ح (١٢٢) — عن سعيد بن جبير عن ابن عباس عن أُبَيّ بن كعب رضي الله عنهم (وأطرافه في أحاديث الأنبياء ح ٣٤٠١ والتفسير ح ٤٧٢٥) — النص كما في فتح الباري ط السلفية ١/ ٢١٨ (shamela.ws/book/1673/704) وموسوعة الأحاديث النبوية hadeethenc.com/ar/browse/hadith/8304",
+  "فتح الباري لابن حجر العسقلاني — شرح الحديث (١٢٢)، ج ١ ص ٢١٨–٢٢٢: «مِكْتَل: وعاء»، «أنّى: أي كيف بأرضك السلام»، «نَوْل: أي أجرة»، «فعَمَد: قصد»",
+  "سورة الكهف، الآية ٧٤: ﴿حَتَّى إِذَا لَقِيَا غُلَامًا فَقَتَلَهُ﴾",
+  "فتح الباري (١/ ٢٢١) نقلًا عن القرطبي: «وأنّ لله تعالى فيما يقضيه حِكَمًا وأسرارًا في مصالح خفية»"
+ ],
+ "voices": {
+  "father": {
+   "voice_id": "YKGG8oefXIWbncG7wgoX",
+   "name": "الراوي"
+  }
+ },
+ "tts_model": "eleven_v4",
+ "images": {
+  "sea_meet": {
+   "file": "../st05/img/sea_meet.png",
+   "reuse": true
+  },
+  "ship_shore": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient small wooden sailing boat with a patched square sail coming close to a quiet sandy shore to pick up passengers, seen from far away, calm turquoise sea, soft morning light, a few seabirds, no visible sailors. Palette of turquoise, sand, warm brown and white. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "sparrow_ship": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close view of the wooden edge of an ancient boat on the open sea: a single small sparrow perched on the rail, dipping its beak toward the vast sparkling sea, a few tiny drops of water falling from its beak, endless blue water to the horizon, bright sky. Palette of blue, white, warm wood brown and gold. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "plank_hole": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Inside the lower deck of an ancient wooden boat: one wooden plank of the hull pulled out and lying aside, a gap in the hull with sea water starting to trickle in, a wooden mallet nearby, light coming through the gap, a tense mood. Palette of dark wood brown, sea blue and amber. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "village_lane": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A quiet empty lane of an ancient stone village at dusk, low houses with wooden doors, a small ball made of rags left alone on the ground, long shadows, a heavy, solemn mood. Palette of dusty violet, amber and grey-blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "wall_village": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An old mud-brick wall in an ancient village, leaning and about to fall, with a few cracks, beside closed wooden doors of unwelcoming houses, late-afternoon light, dust in the air. Palette of ochre, sand, dusty blue and warm brown. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  },
+  "sunset_sea": {
+   "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A calm wide sea at sunset with a great smooth rock on the shore where two seas meet, warm golden light spreading over the water, peaceful clouds, a feeling of wisdom and calm after a long journey. Palette of gold, rose, deep blue and sand. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "image": "sea_meet",
+   "cam": "slow_push",
+   "title_card": true,
+   "lines": [
+    {
+     "who": "father",
+     "tts": "في الجزءِ الأوّل: سافَرَ مُوسى ليتعلَّمَ مِنَ الخَضِر، فقالَ له الخَضِر: إنَّكَ لنْ تستطيعَ مَعِيَ صَبْرًا. فهل صَبَر؟",
+     "caption": "«لن تستطيع معي صبرًا»… فهل صبر؟"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "image": "ship_shore",
+   "cam": "pan_right",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فانطلَقا يمشِيانِ على ساحلِ البحر، ليسَ لهما سفينة، فمَرَّتْ بهما سفينة، فعُرِفَ الخَضِر، فحَمَلوهُما بغيرِ نَوْل، أي بغيرِ أُجرة.",
+     "caption": "حملوهما بغير نَوْل (أجرة)"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "image": "sparrow_ship",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فجاءَ عُصْفورٌ فوَقَعَ على حَرْفِ السَّفينة، فنَقَرَ نَقْرةً أو نَقْرتَيْنِ في البحر، فقالَ الخَضِر: يا مُوسى، ما نَقَصَ عِلْمي وعِلْمُكَ مِنْ عِلْمِ الله، إلّا كنَقْرةِ هذا العُصْفورِ في البحر.",
+     "caption": "كنقرة هذا العصفور في البحر"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "image": "plank_hole",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فعَمَدَ الخَضِرُ إلى لَوْحٍ مِنْ ألواحِ السَّفينةِ فنَزَعَه! فقالَ مُوسى: قَوْمٌ حمَلونا بغيرِ نَوْل، عَمَدْتَ إلى سفينتِهِم فخَرَقْتَها لتُغْرِقَ أهلَها؟",
+     "caption": "«خرقتَها لتُغرق أهلها؟»"
+    },
+    {
+     "who": "father",
+     "tts": "قال: ألَمْ أقُلْ إنَّكَ لنْ تستطيعَ مَعِيَ صَبْرًا؟ قال: لا تُؤاخِذْني بما نَسِيت. فكانتِ الأُولى مِنْ مُوسى نِسْيانًا.",
+     "caption": "فكانت الأولى نسيانًا"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "village_lane",
+   "cam": "slow_pull",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فانطلَقا، فإذا غُلامٌ يلعَبُ مَعَ الغِلْمان، فقَتَلَهُ الخَضِر. فقالَ مُوسى: أقَتَلْتَ نَفْسًا زَكِيّةً بغيرِ نَفْس؟ قال: ألَمْ أقُلْ لكَ إنَّكَ لنْ تستطيعَ مَعِيَ صَبْرًا؟",
+     "caption": "«ألم أقل لك…؟»"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "wall_village",
+   "cam": "slow_push",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "فانطلَقا، حتّى إذا أتَيا أهلَ قَرْيةٍ اسْتَطْعَما أهلَها، فأبَوْا أنْ يُضَيِّفوهُما، فوَجَدا فيها جِدارًا يُريدُ أنْ يَنْقَضَّ، فأقامَهُ الخَضِرُ بيدِه. فقالَ له مُوسى: لو شِئْتَ لاتَّخَذْتَ عليه أجرًا. قال: هذا فِراقُ بيني وبينِك.",
+     "caption": "«هذا فراق بيني وبينك»"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "image": "sunset_sea",
+   "cam": "wide",
+   "end_card": "قصة جديدة كل سبت",
+   "lines": [
+    {
+     "who": "father",
+     "tts": "قالَ النبيُّ صلّى اللهُ عليهِ وسلّم: يَرْحَمُ اللهُ مُوسى، لَوَدِدْنا لو صَبَرَ حتّى يُقَصَّ علينا مِنْ أمرِهِما.",
+     "caption": "«لوددنا لو صبر»"
+    },
+    {
+     "who": "father",
+     "tts": "ولماذا فعَلَ الخَضِرُ ذلك؟ بيَّنَهُ اللهُ في سورةِ الكهف، ونذكُرُهُ في الفيديو الكاملِ على يوتيوب. ما الدَّرْسُ الذي تعلَّمْتَهُ مِنْ هذه القصة؟ اكتُبْهُ في التعليقات، وتابِعنا لتصلَك قصةٌ جديدة كلَّ سبت.",
+     "caption": "ما الدرس الذي تعلّمته؟"
+    }
+   ]
+  }
+ ],
+ "notes_for_production": [
+  "No prophet, angel, person or child shown: boat from far without sailors, the sparrow, the open plank, an empty village lane with a rag ball (no child, no violence), a leaning wall, the sea at sunset.",
+  "The killing of the boy: the hadith's graphic detail («فأخذ الخضر برأسه من أعلاه فاقتلع رأسه بيده») is left out for children; «فقتله الخضر» = the Qur'an's own word (al-Kahf 74). «قال ابن عيينة: وهذا أوكد» left out (a narrator's remark).",
+  "«ولا ترهقني من أمري عسرًا» is not in the Fath al-Bari print of 122 (only «لا تؤاخذني بما نسيت»), so it is left out.",
+  "The reasons for Khidr's acts are not in Bukhari 122; Part 2 only points to Surat al-Kahf; the long YouTube video gives al-Kahf 79–82 verbatim in the benefits.",
+  "Names: «مُوسى» (u), «الخَضِر» (a)."
+ ],
+ "publish": {
+  "publish_date": "2026-12-27 (Sunday) 20:00 Europe/Istanbul (owner, live chat 2026-12-22: Part 2 on Sunday 20:00)",
+  "needs_owner_approval": true
+ }
+}
