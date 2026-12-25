@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/d681f47a5f4918ea3aa517be22aa85088447cfe9/videos/bukhari-043.mp4",
+  "caption": "الحديث رقم 43 — أحبّ الدين إلى الله أدومه («عليكم بما تطيقون») — يُنشر الاثنين ٢٨ ديسمبر الساعة ٨ مساءً"
+ },
+ "ref": "preview-043",
+ "fallback_text": "الحديث رقم 43 — الفيديو: https://raw.githubusercontent.com/zorostf-max/hadith-reels-/main/videos/bukhari-043.mp4"
+}

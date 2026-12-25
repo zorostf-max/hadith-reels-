@@ -1,5 +1,5 @@
 {
-  "next_hadith": 43,
+  "next_hadith": 44,
   "published": [
     1,
     2,
@@ -45,97 +45,20 @@
     42
   ],
   "pending_batch": {
-    "publish_date": "2026-12-23",
+    "publish_date": "2026-12-28",
     "hadiths": [
-      41,
-      42
+      43
     ],
-    "status": "done",
-    "approved": [
-      41,
-      42
-    ],
+    "status": "awaiting",
+    "approved": [],
     "rejected": [],
-    "scheduled": {
-      "41": {
-        "slot": "2026-12-23T20:00:00+03:00",
-        "theme": "night",
-        "rerendered": "morning -> night",
-        "media_commit": "3d18874f8fd84b8a15887c42b75afe363b9b3f44",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 481735777,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-7449750542149858883"
-          },
-          "tiktok": {
-            "id": 481735979,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=4089273543583483986"
-          },
-          "threads": {
-            "id": 481736005,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3923816565731511529"
-          },
-          "fb_story": {
-            "id": 481736021,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-2299790619930703801"
-          }
-        },
-        "telegram_jobs": [
-          "20261223T043609-000-channel-bukhari-041.json",
-          "20261223T043609-001-channel-bukhari-041-text.json"
-        ]
-      },
-      "42": {
-        "slot": "2026-12-25T08:30:00+03:00",
-        "theme": "night",
-        "media_commit": "3d18874f8fd84b8a15887c42b75afe363b9b3f44",
-        "metricool": {
-          "ig_yt_fb": {
-            "id": 485163726,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=1197504447327390673"
-          },
-          "tiktok": {
-            "id": 485163735,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-4666013586684817526"
-          },
-          "threads": {
-            "id": 485163746,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-309933894543913593"
-          },
-          "fb_story": {
-            "id": 485163754,
-            "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=2460777413603901543"
-          }
-        },
-        "telegram_jobs": [
-          "20261223T043609-002-channel-bukhari-042.json",
-          "20261223T043609-003-channel-bukhari-042-text.json"
-        ],
-        "moved": "2026-12-25 owner (live chat): moved from 20:00 to 08:30 Istanbul; Metricool posts updated, Telegram jobs not_before 05:25Z; video kept night theme"
-      }
-    },
+    "scheduled": {},
     "themes": {
-      "41": "night",
-      "42": "night"
+      "43": "night"
     },
-    "commit": "05f1f31013846d93b2e6b20cbb824bd688ef6b65",
+    "commit": "d681f47a5f4918ea3aa517be22aa85088447cfe9",
     "notes": [
-      "2026-12-21 A: 41 (حسن الإسلام يكفّر ما قبله، معلّق عن مالك) morning 54.9 s (isnad shortened to the Companion + point shortened after a first 63.5 s render; only those 2 clips regenerated), 42 (الحسنة بعشر أمثالها) night 53.6 s; narrated (Hijazi, 1 take each). Matn checked on surahquran.com (Hadith-2482 / 2481) + alathar.net. Points from Ibn Uthaymeen شرح صحيح البخاري 04b/05a (alathar.net coid 39356, 39358, 39359); his lesson on 42 (coid 39360) is reading only, so 42's point is his comment in the same باب (said in preview).",
-      "2026-12-23 B: owner approved with «Ok» (msg 741, reply to 735). 41 re-rendered as night, scheduled Wed 12-23 20:00; 42 scheduled Fri 12-25 20:00 (one video per day). IG+YT+FB reel with first comment, TikTok, Threads, FB Story and Telegram channel all queued, no skips.",
-      "2026-12-25 owner asked in live chat to publish 42 today at 08:30 instead of 20:00; all 4 Metricool posts + Telegram channel jobs moved to 08:30."
-    ],
-    "preview_message_ids": [
-      733,
-      734,
-      735
-    ],
-    "messages": [
-      {
-        "message_id": 741,
-        "date_utc": "2026-12-22T18:16:57Z",
-        "text": "Ok",
-        "reply_to_message_id": 735
-      }
+      "2026-12-25 A: 43 (أحب الدين إلى الله أدومه) night 54.1 s, narrated (Hijazi, 1 take each; long pauses in hook/matn0/matn1 shortened to 0.25 s after a 56.1 s first render; matn0 bracket direction trimmed, فُلانة vowel F1 347/F2 1040-1268 → u). Matn: surahquran.com Hadith-2477 (dorar). Points from Ibn Uthaymeen شرح صحيح البخاري 05a (alathar.net coid 39362)."
     ]
   },
   "rejected_notes": {},
