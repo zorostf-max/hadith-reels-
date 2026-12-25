@@ -341,14 +341,18 @@
         753,
         754
       ],
-      "preview_message_ids": [],
+      "preview_message_ids": [
+        759,
+        760,
+        761
+      ],
       "messages": [
         {
           "source": "live session reply 2026-12-25 ~17:20 UTC",
           "text": "موافقة"
         }
       ],
-      "status": "script_approved",
+      "status": "video_sent",
       "folder": "stories/st05",
       "part": 1,
       "queue_item": 12,
@@ -359,8 +363,10 @@
         "Script queued: jobs 20261224T170407-003-story-st05-script-1.json, 20261224T170407-004-story-st05-script-2.json, 20261224T170407-005-story-st05-script-3.json, 20261224T170407-006-story-st05-script-4.json, 20261224T170407-007-story-st05-script-5.json, 20261224T170407-008-story-st05-script-6.json",
         "Script sent: msgs 749–754 (2026-12-24 17:06 UTC; 754 = approval prompt). Seerah ep13 script is msg 748 just before — a reply_to 748 is for the seerah; a reply_to 749–754 or an ok naming the story is for story 5.",
         "2026-12-25 T2 (17:30 UTC): no owner reply after msg 749 in the inbox (refreshed via bridge); videos not produced; reminder queued (20261225T171204-000-story-st05-reminder.json). Reminder sent: msg 757.",
-        "2026-12-25: owner approved the script in the live session («موافقة»); production started."
-      ]
+        "2026-12-25: owner approved the script in the live session («موافقة»); production started.",
+        "2026-12-25 T2 (live, after owner's «موافقة»): ElevenLabs flow story-st05 (ShRoG4Qmny5PmZDXTtbB); 12 images (gpt-image-2.5-sunburst 9:16), 29 voice clips (1 take each). Part 1 2:18 (14.2 MB), Part 2 2:18 (12.6 MB), full.mp4 4:10 (32 MB, link), long.mp4 9:23 (66 MB, link; benefits chapter at 04:06), all in commit 5b8cec876e2085bbc94930de704e0c4ce3c0fa00. Previews msgs 759 (P1), 760 (P2), 761 (approval + full/long links). Names: أُبَيّ checked u ×2; يُوشَع check unclear → owner asked to listen."
+      ],
+      "video_commit": "5b8cec876e2085bbc94930de704e0c4ce3c0fa00"
     },
     "published": {
       "st01": {
@@ -551,20 +557,25 @@
         753,
         754
       ],
-      "preview_message_ids": [],
+      "preview_message_ids": [
+        759,
+        760,
+        761
+      ],
       "messages": [
         {
           "source": "live session reply 2026-12-25 ~17:20 UTC",
           "text": "موافقة"
         }
       ],
-      "status": "script_approved",
+      "status": "video_sent",
       "folder": "stories/st05b",
       "part": 2,
       "publish_at": "2026-12-27T20:00:00+03:00",
       "notes": [
         "Part 2 of story 5; approved by the same ok as Part 1; scheduled by Friday's T3 for Sunday 2026-12-27 20:00 (Telegram --not-before 2026-12-27T16:55:00Z)."
-      ]
+      ],
+      "video_commit": "5b8cec876e2085bbc94930de704e0c4ce3c0fa00"
     }
   },
   "experiment_12h_gap": {
