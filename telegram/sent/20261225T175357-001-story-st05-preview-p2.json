@@ -1,0 +1,11 @@
+{
+ "job": "20261225T175357-001-story-st05-preview-p2.json",
+ "ref": "story-st05-preview-p2",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-25T17:57:07Z",
+ "message_id": 760,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}

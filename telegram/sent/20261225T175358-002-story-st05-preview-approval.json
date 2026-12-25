@@ -1,0 +1,11 @@
+{
+ "job": "20261225T175358-002-story-st05-preview-approval.json",
+ "ref": "story-st05-preview-approval",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-25T17:57:09Z",
+ "message_id": 761,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
