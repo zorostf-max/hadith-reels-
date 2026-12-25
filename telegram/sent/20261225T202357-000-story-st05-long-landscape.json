@@ -1,0 +1,11 @@
+{
+ "job": "20261225T202357-000-story-st05-long-landscape.json",
+ "ref": "story-st05-long-landscape",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-25T20:27:11Z",
+ "message_id": 762,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}

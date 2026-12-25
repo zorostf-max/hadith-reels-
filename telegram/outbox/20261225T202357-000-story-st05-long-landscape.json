@@ -1,9 +1,0 @@
-{
- "method": "sendMessage",
- "params": {
-  "chat_id": "6875821347",
-  "text": "🖥 الفيديو الطويل للقصة 5 أصبح أفقيًا ١٦:٩ (صورة كاملة على يوتيوب) بصور جديدة، والصوت كما هو (9:23):\nhttps://raw.githubusercontent.com/zorostf-max/hadith-reels-/2b69f2976ee6920c73c9845091deecc082055382/stories/st05/long.mp4\n\nردّك ok على الرسالة السابقة يوافق على الأربعة بهذه النسخة الجديدة. وستُصنع الفيديوهات الطويلة أفقية كل أسبوع.",
-  "disable_web_page_preview": true
- },
- "ref": "story-st05-long-landscape"
-}
