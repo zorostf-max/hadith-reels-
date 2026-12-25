@@ -59,6 +59,10 @@
     "commit": "d681f47a5f4918ea3aa517be22aa85088447cfe9",
     "notes": [
       "2026-12-25 A: 43 (أحب الدين إلى الله أدومه) night 54.1 s, narrated (Hijazi, 1 take each; long pauses in hook/matn0/matn1 shortened to 0.25 s after a 56.1 s first render; matn0 bracket direction trimmed, فُلانة vowel F1 347/F2 1040-1268 → u). Matn: surahquran.com Hadith-2477 (dorar). Points from Ibn Uthaymeen شرح صحيح البخاري 05a (alathar.net coid 39362)."
+    ],
+    "preview_message_ids": [
+      755,
+      756
     ]
   },
   "rejected_notes": {},
