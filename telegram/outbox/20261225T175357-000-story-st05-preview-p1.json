@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/5b8cec876e2085bbc94930de704e0c4ce3c0fa00/stories/st05/episode.mp4",
+  "caption": "🎬 القصة 5 — موسى والخَضِر — الجزء الأول (2:18) — يُنشر السبت ٨:٠٠ صباحًا (إنستغرام، تيك توك، شورتس، ثريدز، تيليغرام)",
+  "supports_streaming": true
+ },
+ "ref": "story-st05-preview-p1"
+}
