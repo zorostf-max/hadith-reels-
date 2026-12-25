@@ -5,11 +5,19 @@ captions + voice clips.  Usage:
   render_episode.py seerah/ep01 --check    -> one still per scene in seerah/ep01/check/
 Audio clips are expected at <ep>/audio/sNN[a-d].mp3 in script order; images at
 <ep>/img/<name>.png (or the path given in script.json "images.<name>.file").
+A script with "landscape": true (or the --landscape flag) renders at 1920x1080 instead of 1080x1920
+(long YouTube story videos, owner 2026-12-25); landscape pictures then fill the frame.
 """
 import sys, os, json, math, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
+LANDSCAPE = False   # set from script.json "landscape": true -> 1920x1080 (long YouTube videos, owner 2026-12-25)
+
+
+def set_landscape():
+    global W, H, LANDSCAPE
+    W, H, LANDSCAPE = 1920, 1080, True
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = os.path.join(HERE, "assets", "Baloo.ttf")
 LEAD, GAP, TAIL, XF = 0.45, 0.35, 0.55, 0.45   # seconds
@@ -74,7 +82,7 @@ _bg = {}
 
 def shot(src, z, cxf, cyf):
     sw, sh = src.size
-    if sw > sh:
+    if sw > sh and not LANDSCAPE:
         if id(src) not in _bg:
             bh = H; bw = int(sw * H / sh)
             b = src.resize((bw, bh), Image.BILINEAR).crop(((bw - W) // 2, 0, (bw - W) // 2 + W, H))
@@ -156,11 +164,12 @@ def wrap(text, f, maxw, d):
 def draw_caption(layer, text, k):
     f = font(58, 700)
     tile = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(tile)
-    lines = wrap(text, f, W - 200, td)
+    mx = (W - 1400) // 2 if LANDSCAPE else 70
+    lines = wrap(text, f, W - 2 * mx - 130, td)
     lh = 84; bh = lh * len(lines) + 60
-    y1 = H - 250; y0 = y1 - bh
+    y1 = H - (70 if LANDSCAPE else 250); y0 = y1 - bh
     dy = int(24 * (1 - ease(k)))
-    td.rounded_rectangle((70, y0 + dy, W - 70, y1 + dy), radius=40, fill=(14, 24, 48, 205),
+    td.rounded_rectangle((mx, y0 + dy, W - mx, y1 + dy), radius=40, fill=(14, 24, 48, 205),
                          outline=(232, 190, 96, 255), width=3)
     for i, s in enumerate(lines):
         td.text((W // 2, y0 + dy + 30 + i * lh + lh // 2), s, font=f, fill=(255, 246, 225), anchor="mm",
@@ -192,7 +201,7 @@ def draw_follow(layer, handle, k, pulse):
     tile = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(tile)
     s = 1.0 + 0.05 * math.sin(pulse * 2 * math.pi * 1.6)   # gentle pulse
     bw, bh = int(430 * s), int(132 * s)
-    cx, cy = W // 2, 1215 + int(40 * (1 - ease(k)))
+    cx, cy = W // 2, (560 if LANDSCAPE else 1215) + int(40 * (1 - ease(k)))
     x0, y0 = cx - bw // 2, cy - bh // 2
     td.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=bh // 2, fill=(232, 190, 96, 255),
                          outline=(255, 246, 225, 255), width=5)
@@ -276,7 +285,7 @@ class Episode:
         if sc.get("end_card"):
             t0 = sc["lines"][-1]["t1"] + 0.3
             if lt >= t0:
-                draw_card(layer, self.s["title"], sc["end_card"], (lt - t0) / 0.5, y=820)
+                draw_card(layer, self.s["title"], sc["end_card"], (lt - t0) / 0.5, y=230 if LANDSCAPE else 820)
         if sc.get("follow"):
             t0 = sc["length"] - FOLLOW_SECS - 0.25
             if lt >= t0:
@@ -315,6 +324,8 @@ class Episode:
 
 def main():
     ep = sys.argv[1].rstrip("/")
+    if json.load(open(os.path.join(ep, "script.json"))).get("landscape") or "--landscape" in sys.argv:
+        set_landscape()
     e = Episode(ep)
     print("duration %.1fs, %d scenes" % (e.total, len(e.scenes)))
     if "--check" in sys.argv:
