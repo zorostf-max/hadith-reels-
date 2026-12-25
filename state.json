@@ -364,9 +364,10 @@
         "Script sent: msgs 749–754 (2026-12-24 17:06 UTC; 754 = approval prompt). Seerah ep13 script is msg 748 just before — a reply_to 748 is for the seerah; a reply_to 749–754 or an ok naming the story is for story 5.",
         "2026-12-25 T2 (17:30 UTC): no owner reply after msg 749 in the inbox (refreshed via bridge); videos not produced; reminder queued (20261225T171204-000-story-st05-reminder.json). Reminder sent: msg 757.",
         "2026-12-25: owner approved the script in the live session («موافقة»); production started.",
-        "2026-12-25 T2 (live, after owner's «موافقة»): ElevenLabs flow story-st05 (ShRoG4Qmny5PmZDXTtbB); 12 images (gpt-image-2.5-sunburst 9:16), 29 voice clips (1 take each). Part 1 2:18 (14.2 MB), Part 2 2:18 (12.6 MB), full.mp4 4:10 (32 MB, link), long.mp4 9:23 (66 MB, link; benefits chapter at 04:06), all in commit 5b8cec876e2085bbc94930de704e0c4ce3c0fa00. Previews msgs 759 (P1), 760 (P2), 761 (approval + full/long links). Names: أُبَيّ checked u ×2; يُوشَع check unclear → owner asked to listen."
+        "2026-12-25 T2 (live, after owner's «موافقة»): ElevenLabs flow story-st05 (ShRoG4Qmny5PmZDXTtbB); 12 images (gpt-image-2.5-sunburst 9:16), 29 voice clips (1 take each). Part 1 2:18 (14.2 MB), Part 2 2:18 (12.6 MB), full.mp4 4:10 (32 MB, link), long.mp4 9:23 (66 MB, link; benefits chapter at 04:06), all in commit 5b8cec876e2085bbc94930de704e0c4ce3c0fa00. Previews msgs 759 (P1), 760 (P2), 761 (approval + full/long links). Names: أُبَيّ checked u ×2; يُوشَع check unclear → owner asked to listen.",
+        "2026-12-25 ~20:20 UTC: owner asked (live) for the long videos as a big picture → landscape 16:9 with new wide images, every week (stories/README.md T2). long.mp4 re-made 1920x1080 (9:23, chapter 04:06) in commit 2b69f2976ee6920c73c9845091deecc082055382; use THIS commit for all four media URLs. Landscape thumbnail: stories/st05/long_cover.jpg. Notice job 20261225T202357-000-story-st05-long-landscape.json."
       ],
-      "video_commit": "5b8cec876e2085bbc94930de704e0c4ce3c0fa00"
+      "video_commit": "2b69f2976ee6920c73c9845091deecc082055382"
     },
     "published": {
       "st01": {
@@ -575,7 +576,7 @@
       "notes": [
         "Part 2 of story 5; approved by the same ok as Part 1; scheduled by Friday's T3 for Sunday 2026-12-27 20:00 (Telegram --not-before 2026-12-27T16:55:00Z)."
       ],
-      "video_commit": "5b8cec876e2085bbc94930de704e0c4ce3c0fa00"
+      "video_commit": "2b69f2976ee6920c73c9845091deecc082055382"
     }
   },
   "experiment_12h_gap": {
