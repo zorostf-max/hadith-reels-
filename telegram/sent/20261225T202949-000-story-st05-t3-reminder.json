@@ -1,0 +1,11 @@
+{
+ "job": "20261225T202949-000-story-st05-t3-reminder.json",
+ "ref": "story-st05-t3-reminder",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-25T20:32:13Z",
+ "message_id": 763,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
