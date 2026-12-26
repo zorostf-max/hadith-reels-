@@ -1,0 +1,11 @@
+{
+ "job": "20261226T115927-000-story-st05.json",
+ "ref": "story-st05",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-26T12:02:19Z",
+ "message_id": 117,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
