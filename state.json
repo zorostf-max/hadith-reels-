@@ -329,48 +329,7 @@
     "days": [
       "Sat"
     ],
-    "next_story": 5,
-    "pending": {
-      "story": 5,
-      "publish_date": "2026-12-26",
-      "script_message_ids": [
-        749,
-        750,
-        751,
-        752,
-        753,
-        754
-      ],
-      "preview_message_ids": [
-        759,
-        760,
-        761,
-        762
-      ],
-      "messages": [
-        {
-          "source": "live session reply 2026-12-25 ~17:20 UTC",
-          "text": "موافقة"
-        }
-      ],
-      "status": "video_sent",
-      "folder": "stories/st05",
-      "part": 1,
-      "queue_item": 12,
-      "publish_at": "2026-12-26T08:00:00+03:00",
-      "notes": [
-        "2026-12-24 T1: queue item 12 (موسى والخضر, Bukhari 122 — verified: فتح الباري ط السلفية 1/218 shamela.ws/book/1673/704 + hadeethenc 8304) chosen under «patience first»: items 3,4,7–11 are not about patience; this story is (\"إنك لن تستطيع معي صبرا\", \"لوددنا لو صبر\"). Part 1 = stories/st05 (~209 words, ends at Musa's promise «ستجدني إن شاء الله صابرا» + «فهل صبر موسى؟»), Part 2 = stories/st05b (~209 words), benefits = stories/st05/benefits.json (~504 words; Fath al-Bari 1/218–222 + al-Kahf 79–82). One owner ok approves all.",
-        "TIMES: the stored task prompt (12-12) says Part 2 Saturday 18:00, but the owner's later decision (live chat 2026-12-22, stories/README.md) moved Part 2 to SUNDAY 20:00; Part 1 ends «تابِعنا غدًا الساعةَ الثامنةَ مساءً». Messages to the owner say: Part 1 Sat 08:00, long YouTube Sat 08:00, Part 2 Sun 27 Dec 20:00. pending_part2.publish_date is kept = Saturday so T2/T3 handle both parts together; its publish_at is Sunday 20:00.",
-        "Script queued: jobs 20261224T170407-003-story-st05-script-1.json, 20261224T170407-004-story-st05-script-2.json, 20261224T170407-005-story-st05-script-3.json, 20261224T170407-006-story-st05-script-4.json, 20261224T170407-007-story-st05-script-5.json, 20261224T170407-008-story-st05-script-6.json",
-        "Script sent: msgs 749–754 (2026-12-24 17:06 UTC; 754 = approval prompt). Seerah ep13 script is msg 748 just before — a reply_to 748 is for the seerah; a reply_to 749–754 or an ok naming the story is for story 5.",
-        "2026-12-25 T2 (17:30 UTC): no owner reply after msg 749 in the inbox (refreshed via bridge); videos not produced; reminder queued (20261225T171204-000-story-st05-reminder.json). Reminder sent: msg 757.",
-        "2026-12-25: owner approved the script in the live session («موافقة»); production started.",
-        "2026-12-25 T2 (live, after owner's «موافقة»): ElevenLabs flow story-st05 (ShRoG4Qmny5PmZDXTtbB); 12 images (gpt-image-2.5-sunburst 9:16), 29 voice clips (1 take each). Part 1 2:18 (14.2 MB), Part 2 2:18 (12.6 MB), full.mp4 4:10 (32 MB, link), long.mp4 9:23 (66 MB, link; benefits chapter at 04:06), all in commit 5b8cec876e2085bbc94930de704e0c4ce3c0fa00. Previews msgs 759 (P1), 760 (P2), 761 (approval + full/long links). Names: أُبَيّ checked u ×2; يُوشَع check unclear → owner asked to listen.",
-        "2026-12-25 ~20:20 UTC: owner asked (live) for the long videos as a big picture → landscape 16:9 with new wide images, every week (stories/README.md T2). long.mp4 re-made 1920x1080 (9:23, chapter 04:06) in commit 2b69f2976ee6920c73c9845091deecc082055382; use THIS commit for all four media URLs. Landscape thumbnail: stories/st05/long_cover.jpg. Notice job 20261225T202357-000-story-st05-long-landscape.json.",
-        "2026-12-25 T3 (~20:30 UTC): inbox refreshed; no owner reply after preview msg 759 (msg 758 «Ok» at 17:26 replied to the script reminder 757, before the previews). Nothing scheduled; not skipped; reminder queued (20261225T202949-000-story-st05-t3-reminder.json)."
-      ],
-      "video_commit": "2b69f2976ee6920c73c9845091deecc082055382"
-    },
+    "next_story": 6,
     "published": {
       "st01": {
         "publish_at": "2026-11-15T11:00:00+03:00",
@@ -541,6 +500,107 @@
       "st04_long": {
         "publish_at": "2026-12-19T08:00:00+03:00",
         "metricool_post_id": 475488474
+      },
+      "st05": {
+        "story": 5,
+        "publish_date": "2026-12-26",
+        "script_message_ids": [
+          749,
+          750,
+          751,
+          752,
+          753,
+          754
+        ],
+        "preview_message_ids": [
+          759,
+          760,
+          761,
+          762
+        ],
+        "messages": [
+          {
+            "source": "live session reply 2026-12-25 ~17:20 UTC",
+            "text": "موافقة"
+          }
+        ],
+        "status": "scheduled",
+        "folder": "stories/st05",
+        "part": 1,
+        "queue_item": 12,
+        "publish_at": "2026-12-26T15:05:00+03:00",
+        "notes": [
+          "2026-12-24 T1: queue item 12 (موسى والخضر, Bukhari 122 — verified: فتح الباري ط السلفية 1/218 shamela.ws/book/1673/704 + hadeethenc 8304) chosen under «patience first»: items 3,4,7–11 are not about patience; this story is (\"إنك لن تستطيع معي صبرا\", \"لوددنا لو صبر\"). Part 1 = stories/st05 (~209 words, ends at Musa's promise «ستجدني إن شاء الله صابرا» + «فهل صبر موسى؟»), Part 2 = stories/st05b (~209 words), benefits = stories/st05/benefits.json (~504 words; Fath al-Bari 1/218–222 + al-Kahf 79–82). One owner ok approves all.",
+          "TIMES: the stored task prompt (12-12) says Part 2 Saturday 18:00, but the owner's later decision (live chat 2026-12-22, stories/README.md) moved Part 2 to SUNDAY 20:00; Part 1 ends «تابِعنا غدًا الساعةَ الثامنةَ مساءً». Messages to the owner say: Part 1 Sat 08:00, long YouTube Sat 08:00, Part 2 Sun 27 Dec 20:00. pending_part2.publish_date is kept = Saturday so T2/T3 handle both parts together; its publish_at is Sunday 20:00.",
+          "Script queued: jobs 20261224T170407-003-story-st05-script-1.json, 20261224T170407-004-story-st05-script-2.json, 20261224T170407-005-story-st05-script-3.json, 20261224T170407-006-story-st05-script-4.json, 20261224T170407-007-story-st05-script-5.json, 20261224T170407-008-story-st05-script-6.json",
+          "Script sent: msgs 749–754 (2026-12-24 17:06 UTC; 754 = approval prompt). Seerah ep13 script is msg 748 just before — a reply_to 748 is for the seerah; a reply_to 749–754 or an ok naming the story is for story 5.",
+          "2026-12-25 T2 (17:30 UTC): no owner reply after msg 749 in the inbox (refreshed via bridge); videos not produced; reminder queued (20261225T171204-000-story-st05-reminder.json). Reminder sent: msg 757.",
+          "2026-12-25: owner approved the script in the live session («موافقة»); production started.",
+          "2026-12-25 T2 (live, after owner's «موافقة»): ElevenLabs flow story-st05 (ShRoG4Qmny5PmZDXTtbB); 12 images (gpt-image-2.5-sunburst 9:16), 29 voice clips (1 take each). Part 1 2:18 (14.2 MB), Part 2 2:18 (12.6 MB), full.mp4 4:10 (32 MB, link), long.mp4 9:23 (66 MB, link; benefits chapter at 04:06), all in commit 5b8cec876e2085bbc94930de704e0c4ce3c0fa00. Previews msgs 759 (P1), 760 (P2), 761 (approval + full/long links). Names: أُبَيّ checked u ×2; يُوشَع check unclear → owner asked to listen.",
+          "2026-12-25 ~20:20 UTC: owner asked (live) for the long videos as a big picture → landscape 16:9 with new wide images, every week (stories/README.md T2). long.mp4 re-made 1920x1080 (9:23, chapter 04:06) in commit 2b69f2976ee6920c73c9845091deecc082055382; use THIS commit for all four media URLs. Landscape thumbnail: stories/st05/long_cover.jpg. Notice job 20261225T202357-000-story-st05-long-landscape.json.",
+          "2026-12-25 T3 (~20:30 UTC): inbox refreshed; no owner reply after preview msg 759 (msg 758 «Ok» at 17:26 replied to the script reminder 757, before the previews). Nothing scheduled; not skipped; reminder queued (20261225T202949-000-story-st05-t3-reminder.json).",
+          "2026-12-26 ~12:00 UTC (live chat): owner's 'Okok' (msg 764) found unprocessed; owner asked to publish Part 1 now and Part 2 Sun 2026-12-27 08:00 Istanbul (one-off; slots unchanged). Part 1 ending re-voiced «غدًا الساعة الثامنة صباحًا» (new s08b.mp3, 1 take) + end card «الجزء الثاني غدًا ٨ صباحًا», re-rendered in commit 11c3070; captions say ٨ صباحًا. Facebook full story and YouTube long video NOT scheduled yet (owner to decide)."
+        ],
+        "video_commit": "2b69f2976ee6920c73c9845091deecc082055382",
+        "approved": "2026-12-25T20:32:34Z (msg 764 'Okok', reply to reminder 763); publish times set by owner in live chat 2026-12-26",
+        "media_commit": "11c3070f939145017d8c8a244893af934aceb51a",
+        "posts": {
+          "instagram_reel_youtube_short": 486669741,
+          "tiktok": 486670024,
+          "threads": 486670039,
+          "facebook_story": 486670061,
+          "instagram_story_cover": 486670077
+        },
+        "telegram_job": [
+          "20261226T115927-000-story-st05.json",
+          "20261226T115927-001-story-st05-text.json"
+        ]
+      },
+      "st05b": {
+        "story": 5,
+        "publish_date": "2026-12-26",
+        "script_message_ids": [
+          749,
+          750,
+          751,
+          752,
+          753,
+          754
+        ],
+        "preview_message_ids": [
+          759,
+          760,
+          761,
+          762
+        ],
+        "messages": [
+          {
+            "source": "live session reply 2026-12-25 ~17:20 UTC",
+            "text": "موافقة"
+          }
+        ],
+        "status": "scheduled",
+        "folder": "stories/st05b",
+        "part": 2,
+        "publish_at": "2026-12-27T08:00:00+03:00",
+        "notes": [
+          "Part 2 of story 5; approved by the same ok as Part 1; scheduled by Friday's T3 for Sunday 2026-12-27 20:00 (Telegram --not-before 2026-12-27T16:55:00Z).",
+          "2026-12-26 live chat: moved to Sun 2026-12-27 08:00 Istanbul (Telegram --not-before 04:55Z)."
+        ],
+        "video_commit": "2b69f2976ee6920c73c9845091deecc082055382",
+        "approved": "2026-12-25T20:32:34Z (msg 764 'Okok', reply to reminder 763); publish times set by owner in live chat 2026-12-26",
+        "media_commit": "2b69f2976ee6920c73c9845091deecc082055382",
+        "posts": {
+          "instagram_reel_youtube_short": 486670533,
+          "tiktok": 486670549,
+          "threads": 486670568,
+          "facebook_story": 486670587,
+          "instagram_story_cover": 486670603
+        },
+        "telegram_job": [
+          "20261226T115927-002-story-st05b.json",
+          "20261226T115927-003-story-st05b-text.json"
+        ]
       }
     },
     "slots": {
@@ -549,38 +609,7 @@
       "facebook_full": "08:00",
       "youtube_long": "08:00"
     },
-    "pending_part2": {
-      "story": 5,
-      "publish_date": "2026-12-26",
-      "script_message_ids": [
-        749,
-        750,
-        751,
-        752,
-        753,
-        754
-      ],
-      "preview_message_ids": [
-        759,
-        760,
-        761,
-        762
-      ],
-      "messages": [
-        {
-          "source": "live session reply 2026-12-25 ~17:20 UTC",
-          "text": "موافقة"
-        }
-      ],
-      "status": "video_sent",
-      "folder": "stories/st05b",
-      "part": 2,
-      "publish_at": "2026-12-27T20:00:00+03:00",
-      "notes": [
-        "Part 2 of story 5; approved by the same ok as Part 1; scheduled by Friday's T3 for Sunday 2026-12-27 20:00 (Telegram --not-before 2026-12-27T16:55:00Z)."
-      ],
-      "video_commit": "2b69f2976ee6920c73c9845091deecc082055382"
-    }
+    "pending": null
   },
   "experiment_12h_gap": {
     "decided": "2026-12-05 (owner)",
