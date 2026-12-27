@@ -211,5 +211,30 @@
       }
     },
     "telegram_message_id": 731
+  },
+  {
+    "date": "2026-12-27",
+    "period": "2026-12-21/2026-12-27",
+    "instagram": {
+      "followers": null,
+      "views": 1772,
+      "reels": 7,
+      "avg_skip_rate_pct": 58.2
+    },
+    "youtube": {
+      "subscribers": null,
+      "views": 30,
+      "videos": 6,
+      "note": "hadith 40 and 41 at 0 views in Metricool"
+    },
+    "tiktok": {
+      "followers": 694,
+      "total_likes": 2100,
+      "views": 7463,
+      "videos": 8,
+      "videos_total": 62,
+      "note": "total_likes shown by vidIQ as 2.1K; 3 video view counts rounded (2K, 1.9K, 1.6K)"
+    },
+    "telegram_message_id": 765
   }
 ]
