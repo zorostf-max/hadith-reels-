@@ -258,9 +258,9 @@
         },
         {
           "who": "father",
-          "tts": "هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "tts": "هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
           "bubble": [
-            "هذه حكايةُ الثلاثاء إن شاء الله",
+            "هذه حكايةُ الخميس إن شاء الله",
             "فتابِعونا حتى لا تفوتَكم"
           ]
         }
@@ -268,10 +268,10 @@
     }
   ],
   "publish": {
-    "planned_slot": "2026-12-31 (Thursday) 10:00 Europe/Istanbul (moved from Tue 12-29 by owner, live chat 2026-12-29)",
+    "planned_slot": "2026-12-29 (Tuesday) 10:00 Europe/Istanbul",
     "needs_owner_approval": true
   },
-  "closing_line_rule": "Aired Thursday → last father line «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "closing_line_rule": "Aired Tuesday → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
   "notes": [
     "2026-12-24 S1: narration follows الرحيق المختوم shamela.ws/book/9820/59–63 (printed pp. 61–65, fetched and read). Commands of al-Muddaththir 1–7 and their aims (book's points 1–5, shortened, wording kept), the matters of the call (p. 62: التوحيد، الإيمان باليوم الآخر، تزكية النفس، تفويض الأمور إلى الله، بعد الإيمان برسالة محمد ﷺ), the two periods and three Meccan stages (p. 64), and why the call began in secret (p. 65).",
     "Left out on purpose: the long passage of p. 62–63 (from «ثم إن مطلع الآيات تضمنت النداء العلوي…» to «…خير الجزاء»), because the book quotes it from «في ظلال القرآن» (its footnote 1, p. 63) — kept to the author's own words and to the Qur'an only. In point 5 the mention of attempts to kill him and his companions was left out for the children (shortened, not changed). Points 3–5 shortened for length (no words added): point 3 ends at «إلى أقصى حد»; point 4 «ألا يعد فعالاته وجهوده فخيمة عظيمة، بل لا يزال يجتهد في عمل بعد عمل»; point 5 without «المخالفة» and «بقوة وجلادة». «سدنة الكعبة» left out of p. 65's sentence (length).",

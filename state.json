@@ -98,7 +98,7 @@
   "slot": "10:00",
   "pending": {
    "episode": 13,
-   "publish_date": "2026-12-31",
+   "publish_date": "2026-12-29",
    "status": "script_approved",
    "script_message_ids": [
     748
@@ -109,7 +109,7 @@
     "Script queued: jobs 20261224T170407-002-seerah-ep13-script-1.json",
     "Script sent: msg 748 (2026-12-24 17:06 UTC), one message. Story 5 scripts follow as msgs 749–754 — a reply_to 748 is for the seerah.",
     "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced.",
-    "2026-12-29 live chat (01:4x Istanbul): owner approved the script (msg 771 'Ok' reply to reminder 770, after the S2 run) and moved ep13 to Thursday 2026-12-31 10:00. Closing line changed to «هذه حكايةُ يومِ الثلاثاءِ…». Wednesday's S2 produces the video; caption's next episode = الثلاثاء."
+    "2026-12-29 ~01:50 Istanbul live chat: owner approved the script (msg 771 'Ok' to reminder 770) and said keep ep13 on its date (Tue 2026-12-29 10:00, «خليها لبكرة، لا تحركها»). A brief move to Thursday was reverted. Producing the video now (S2) so S3 can check approval at 09:23."
    ],
    "messages": [
     {
