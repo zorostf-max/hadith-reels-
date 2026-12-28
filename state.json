@@ -43,17 +43,38 @@
   40,
   41,
   42,
-  43
+  43,
+  44
  ],
  "pending_batch": {
   "publish_date": "2026-12-30",
   "hadiths": [
    44
   ],
-  "status": "awaiting",
-  "approved": [],
+  "status": "done",
+  "approved": [
+   44
+  ],
   "rejected": [],
-  "scheduled": {},
+  "scheduled": {
+   "44": {
+    "slot": "2026-12-30T08:00:00+03:00",
+    "theme": "morning",
+    "media_commit": "c8c4b315a3c32f3c6e184716137ea7cb35b5e093",
+    "posts": {
+     "instagram_reel_youtube_short_facebook_reel": 491081664,
+     "tiktok": 491081673,
+     "threads": 491081686,
+     "facebook_story": 491081701
+    },
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5251106726501529066",
+    "telegram_jobs": [
+     "20261228T234303-002-channel-bukhari-044.json",
+     "20261228T234304-003-channel-bukhari-044-text.json"
+    ],
+    "note": "owner moved it from 20:00 to 08:00 (live chat); re-rendered with morning theme"
+   }
+  },
   "media_commit": "02f22bb69cf6a1afb01c7f474519b6e20e66613b",
   "notes": [
    "2026-12-28 RUNBOOK A: sharh from Ibn Baz (binbaz.org.sa audios/2124 lesson 02) — Ibn Uthaymeen's transcript (alathar 05a/05b) could not be fetched; matn abridged in video (1st + 3rd clause), full text in caption; 54.7 s"
@@ -61,6 +82,9 @@
   "preview_message_ids": [
    768,
    769
+  ],
+  "messages": [
+   "live chat 2026-12-29 ~02:40 Istanbul: «حديث الأربعاء انشره الساعة 8 صباحا» (approval + time)"
   ]
  },
  "rejected_notes": {},
