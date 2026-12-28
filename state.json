@@ -57,6 +57,10 @@
   "media_commit": "02f22bb69cf6a1afb01c7f474519b6e20e66613b",
   "notes": [
    "2026-12-28 RUNBOOK A: sharh from Ibn Baz (binbaz.org.sa audios/2124 lesson 02) — Ibn Uthaymeen's transcript (alathar 05a/05b) could not be fetched; matn abridged in video (1st + 3rd clause), full text in caption; 54.7 s"
+  ],
+  "preview_message_ids": [
+   768,
+   769
   ]
  },
  "rejected_notes": {},
@@ -106,7 +110,10 @@
     "Script sent: msg 748 (2026-12-24 17:06 UTC), one message. Story 5 scripts follow as msgs 749–754 — a reply_to 748 is for the seerah.",
     "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced."
    ],
-   "messages": []
+   "messages": [],
+   "reminder_message_ids": [
+    770
+   ]
   },
   "compilation_overrides": {
    "2026-11-22": [
