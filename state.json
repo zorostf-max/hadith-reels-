@@ -42,27 +42,57 @@
     39,
     40,
     41,
-    42
+    42,
+    43
   ],
   "pending_batch": {
     "publish_date": "2026-12-28",
     "hadiths": [
       43
     ],
-    "status": "awaiting",
-    "approved": [],
+    "status": "done",
+    "approved": [
+      43
+    ],
     "rejected": [],
-    "scheduled": {},
+    "scheduled": {
+      "43": {
+        "slot": "2026-12-28T20:00:00+03:00",
+        "theme": "night",
+        "media_commit": "7827cc570509865faddec4c842dab0f93defccd2",
+        "posts": {
+          "instagram_reel_youtube_short_facebook_reel": 489299653,
+          "tiktok": 489299804,
+          "threads": 489299823,
+          "facebook_story": 489299836
+        },
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-8935789387464290540",
+        "first_comment": true,
+        "telegram_jobs": [
+          "20261228T043159-000-channel-bukhari-043.json",
+          "20261228T043159-001-channel-bukhari-043-text.json"
+        ]
+      }
+    },
     "themes": {
       "43": "night"
     },
     "commit": "d681f47a5f4918ea3aa517be22aa85088447cfe9",
     "notes": [
-      "2026-12-25 A: 43 (أحب الدين إلى الله أدومه) night 54.1 s, narrated (Hijazi, 1 take each; long pauses in hook/matn0/matn1 shortened to 0.25 s after a 56.1 s first render; matn0 bracket direction trimmed, فُلانة vowel F1 347/F2 1040-1268 → u). Matn: surahquran.com Hadith-2477 (dorar). Points from Ibn Uthaymeen شرح صحيح البخاري 05a (alathar.net coid 39362)."
+      "2026-12-25 A: 43 (أحب الدين إلى الله أدومه) night 54.1 s, narrated (Hijazi, 1 take each; long pauses in hook/matn0/matn1 shortened to 0.25 s after a 56.1 s first render; matn0 bracket direction trimmed, فُلانة vowel F1 347/F2 1040-1268 → u). Matn: surahquran.com Hadith-2477 (dorar). Points from Ibn Uthaymeen شرح صحيح البخاري 05a (alathar.net coid 39362).",
+      "2026-12-28 B: owner approved with msg 766 'Ok' (reply to batch msg 756, 2026-12-27 18:29 UTC). Scheduled 43 at Mon 2026-12-28 20:00 Istanbul (night theme, no re-render): IG Reel+YT Short+FB Reel with first comment, TikTok, Threads, FB Story all accepted; Telegram channel jobs --at 16:55Z."
     ],
     "preview_message_ids": [
       755,
       756
+    ],
+    "messages": [
+      {
+        "message_id": 766,
+        "date_utc": "2026-12-27T18:29:30Z",
+        "reply_to_message_id": 756,
+        "text": "Ok"
+      }
     ]
   },
   "rejected_notes": {},
