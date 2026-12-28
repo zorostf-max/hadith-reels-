@@ -1,0 +1,10 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "6875821347",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/ce44a46b451cac8bf9ce2908374ac3777879f027/seerah/ep13/episode.mp4",
+  "caption": "🎬 الحلقة 13 — قُمْ فأنذِرْ… ومراحلُ الدعوة — تُنشر اليوم الثلاثاء ١٠:٠٠",
+  "supports_streaming": true
+ },
+ "ref": "preview-seerah-ep13"
+}
