@@ -1,0 +1,11 @@
+{
+ "method": "sendVideo",
+ "params": {
+  "chat_id": "@HadithDailyAr",
+  "video": "https://raw.githubusercontent.com/zorostf-max/hadith-reels-/489795db7c6e4f9da5dbaa03290c6a3a3980b87e/videos/owner/newyear/newyear.mp4",
+  "caption": "هل رأس السنة الميلادية مجرد مناسبة اجتماعية؟ 🤔\n📌 تابِعنا: حديث كل اثنين وأربعاء وجمعة، وحلقة سيرة كل ثلاثاء وخميس\n💬 لو دعاك صديقك إلى سهرة رأس السنة، فماذا تقول له؟\n\nحوار هادئ بين صديقين، يوسف وسامي، حول الاحتفال برأس السنة، وكيف نُحسن إلى غيرنا دون أن نشاركهم أعيادهم.\n\n📚 المصادر:\n📖 سورة الفرقان، الآية ٧٢، وتفسير ابن كثير لها\n📖 سورة الممتحنة، الآية ٨\n📖 صحيح البخاري (٩٥٢)\n📖 سنن أبي داود (١١٣٤)\n\n🤍 شارك الفيديو ليصل لكل مسلم، فالدال على الخير كفاعله 👇\n\n━━━━━━━━━━\n📲 تابعنا:\n▶️ يوتيوب: https://www.youtube.com/@hadithdailybukhari\n📸 إنستغرام: https://www.instagram.com/hadithdaily.bukhari\n🎵 تيك توك: https://www.tiktok.com/@hadithdaily.bukhari\n📘 فيسبوك: https://www.facebook.com/hadithdaily.bukhari\n🧵 ثريدز: https://www.threads.com/@hadithdaily.bukhari\n✈️ تيليغرام: https://t.me/HadithDailyAr\n\n📢 شارك القناة: t.me/HadithDailyAr\nفالدال على الخير كفاعله 🤍",
+  "supports_streaming": true
+ },
+ "ref": "owner-newyear",
+ "not_before": "2026-12-31T05:55:00Z"
+}

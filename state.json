@@ -686,6 +686,22 @@
     "20261228T230853-000-owner-christmas.json",
     "20261228T230853-001-owner-christmas-rest.json"
    ]
+  },
+  "2026-12-31-newyear": {
+   "what": "New-Year dialogue (Yusuf & Sami) made from owner's script, style of his Christmas video",
+   "publish_at": "2026-12-31T09:00:00+03:00",
+   "status": "scheduled",
+   "media_commit": "489795db7c6e4f9da5dbaa03290c6a3a3980b87e",
+   "posts": {
+    "instagram_reel_youtube_short_facebook_reel": 491084438,
+    "tiktok": 491084459,
+    "threads": 491084479,
+    "facebook_story": 491084495
+   },
+   "telegram_jobs": [
+    "20261228T234510-004-owner-newyear.json"
+   ],
+   "approved": "live chat 2026-12-29 ~02:45 «خميس صبح»"
   }
  }
 }
