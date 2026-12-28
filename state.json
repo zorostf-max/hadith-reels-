@@ -99,18 +99,22 @@
   "pending": {
    "episode": 13,
    "publish_date": "2026-12-29",
-   "status": "script_approved",
+   "status": "video_sent",
    "script_message_ids": [
     748
    ],
-   "preview_message_ids": [],
+   "preview_message_ids": [
+    772,
+    773
+   ],
    "notes": [
     "2026-12-24 S1: wrote ep13 (قُمْ فأنذِرْ… ومراحلُ الدعوة): the commands of al-Muddaththir 1–7 and their aims, the matters of the call, the two periods and three Meccan stages, why the call began in secret — الرحيق المختوم pp. 61–65 (shamela 9820/59–63). 13 scenes, ~292 spoken words. Closing line → Thursday + follow line. 2 new image prompts (cloak_lamp, white_cloth); 8 reused. The passage the book quotes from «في ظلال القرآن» was left out.",
     "Script queued: jobs 20261224T170407-002-seerah-ep13-script-1.json",
     "Script sent: msg 748 (2026-12-24 17:06 UTC), one message. Story 5 scripts follow as msgs 749–754 — a reply_to 748 is for the seerah.",
     "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced.",
     "2026-12-29 ~01:50 Istanbul live chat: owner approved the script (msg 771 'Ok' to reminder 770) and said keep ep13 on its date (Tue 2026-12-29 10:00, «خليها لبكرة، لا تحركها»). A brief move to Thursday was reverted. Producing the video now (S2) so S3 can check approval at 09:23.",
-    "2026-12-29 live: owner — ep13 closing line «هذه حكايةُ يومِ الثلاثاءِ…» (next seerah Tue 2027-01-05); no seerah on Thu 12-31 (owner publishes his own video that day)."
+    "2026-12-29 live: owner — ep13 closing line «هذه حكايةُ يومِ الثلاثاءِ…» (next seerah Tue 2027-01-05); no seerah on Thu 12-31 (owner publishes his own video that day).",
+    "2026-12-29 ~02:00 live S2: 2 new images (gpt-image-2.5-sunburst), 17 clips; all clips silence-trimmed + atempo 1.035 to fit ≤2:58 (was 3:02); scene 2 caption ۝ → «،» (tofu glyph); preview msgs 772/773."
    ],
    "messages": [
     {
@@ -122,7 +126,9 @@
    ],
    "reminder_message_ids": [
     770
-   ]
+   ],
+   "video_commit": "ce44a46b451cac8bf9ce2908374ac3777879f027",
+   "duration_s": 173.6
   },
   "compilation_overrides": {
    "2026-11-22": [
@@ -637,6 +643,9 @@
  },
  "owner_video_2026-12-31": {
   "what": "owner will send a video on Thursday; publish it Thu 2026-12-31 09:00 Europe/Istanbul (owner, live chat 2026-12-29). Platforms/caption: ask him if not given.",
-  "status": "waiting_for_video"
+  "status": "received_draft_caption",
+  "video": "videos/owner/2026-12-31-christmas.mp4",
+  "caption": "videos/owner/2026-12-31-christmas.txt",
+  "commit": "ce44a46b451cac8bf9ce2908374ac3777879f027"
  }
 }
