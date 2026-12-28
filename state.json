@@ -99,7 +99,7 @@
   "pending": {
    "episode": 13,
    "publish_date": "2026-12-29",
-   "status": "video_sent",
+   "status": "skipped",
    "script_message_ids": [
     748
    ],
@@ -114,7 +114,8 @@
     "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced.",
     "2026-12-29 ~01:50 Istanbul live chat: owner approved the script (msg 771 'Ok' to reminder 770) and said keep ep13 on its date (Tue 2026-12-29 10:00, «خليها لبكرة، لا تحركها»). A brief move to Thursday was reverted. Producing the video now (S2) so S3 can check approval at 09:23.",
     "2026-12-29 live: owner — ep13 closing line «هذه حكايةُ يومِ الثلاثاءِ…» (next seerah Tue 2027-01-05); no seerah on Thu 12-31 (owner publishes his own video that day).",
-    "2026-12-29 ~02:00 live S2: 2 new images (gpt-image-2.5-sunburst), 17 clips; all clips silence-trimmed + atempo 1.035 to fit ≤2:58 (was 3:02); scene 2 caption ۝ → «،» (tofu glyph); preview msgs 772/773."
+    "2026-12-29 ~02:00 live S2: 2 new images (gpt-image-2.5-sunburst), 17 clips; all clips silence-trimmed + atempo 1.035 to fit ≤2:58 (was 3:02); scene 2 caption ۝ → «،» (tofu glyph); preview msgs 772/773.",
+    "2026-12-29 ~02:05 live: owner cancelled Tuesday's seerah («الغي بكرة فيديو السيرة») — his Christmas video takes Tue 09:00. ep13 video (commit ce44a46) is ready; not published. No seerah Thu 12-31 either (skip_dates). Next S1 carries ep13 over to Tue 2027-01-05: closing line must then name Thursday (re-voice s13b only)."
    ],
    "messages": [
     {
@@ -343,6 +344,7 @@
    "video_commit": "834d7be8c78392da09b99517b8491742606395ae"
   },
   "skip_dates": [
+   "2026-12-29",
    "2026-12-31"
   ]
  },
@@ -641,11 +643,25 @@
   "rule": ">= 50% keep two videos; stays ~10% -> one video a day at 18:00, the 2nd hadith to TikTok + Telegram only",
   "result": "2026-12-22 (owner, live chat after vidIQ audit): 2nd video of the day still ~1-2% of the 1st on YouTube (#33 524 vs #34 2, #35 517 vs #36 0, #37 156 vs #38 10) -> one hadith video per day at 20:00 (owner chose 20:00, not 18:00). Batch of 41+42 for 2026-12-23: 41 at 20:00 on 12-23 (re-render as night), 42 at 20:00 on Fri 12-25. Review again with vidIQ around 2027-01-05."
  },
- "owner_video_2026-12-31": {
-  "what": "owner will send a video on Thursday; publish it Thu 2026-12-31 09:00 Europe/Istanbul (owner, live chat 2026-12-29). Platforms/caption: ask him if not given.",
-  "status": "received_draft_caption",
-  "video": "videos/owner/2026-12-31-christmas.mp4",
-  "caption": "videos/owner/2026-12-31-christmas.txt",
-  "commit": "ce44a46b451cac8bf9ce2908374ac3777879f027"
+ "owner_videos": {
+  "2026-12-29-christmas": {
+   "what": "owner will send a video on Thursday; publish it Thu 2026-12-31 09:00 Europe/Istanbul (owner, live chat 2026-12-29). Platforms/caption: ask him if not given.",
+   "status": "scheduled",
+   "video": "videos/owner/2026-12-31-christmas.mp4",
+   "caption": "videos/owner/2026-12-31-christmas.txt",
+   "commit": "ce44a46b451cac8bf9ce2908374ac3777879f027",
+   "publish_at": "2026-12-29T09:00:00+03:00",
+   "note": "owner moved it from Thu 12-31 to Tue 12-29 09:00 (live chat ~02:05); file names keep 2026-12-31",
+   "posts": {
+    "instagram_reel_youtube_short_facebook_reel": 491035440,
+    "tiktok": 491035465,
+    "threads": 491035489,
+    "facebook_story": 491035508
+   },
+   "telegram_jobs": [
+    "20261228T230853-000-owner-christmas.json",
+    "20261228T230853-001-owner-christmas-rest.json"
+   ]
+  }
  }
 }
