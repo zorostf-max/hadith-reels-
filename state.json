@@ -98,8 +98,8 @@
   "slot": "10:00",
   "pending": {
    "episode": 13,
-   "publish_date": "2026-12-29",
-   "status": "script_sent",
+   "publish_date": "2026-12-31",
+   "status": "script_approved",
    "script_message_ids": [
     748
    ],
@@ -108,9 +108,17 @@
     "2026-12-24 S1: wrote ep13 (قُمْ فأنذِرْ… ومراحلُ الدعوة): the commands of al-Muddaththir 1–7 and their aims, the matters of the call, the two periods and three Meccan stages, why the call began in secret — الرحيق المختوم pp. 61–65 (shamela 9820/59–63). 13 scenes, ~292 spoken words. Closing line → Thursday + follow line. 2 new image prompts (cloak_lamp, white_cloth); 8 reused. The passage the book quotes from «في ظلال القرآن» was left out.",
     "Script queued: jobs 20261224T170407-002-seerah-ep13-script-1.json",
     "Script sent: msg 748 (2026-12-24 17:06 UTC), one message. Story 5 scripts follow as msgs 749–754 — a reply_to 748 is for the seerah.",
-    "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced."
+    "2026-12-28 S2: inbox refreshed; no reply to script msg 748 (later replies 758/764 were to story reminders, 766 to hadith 43 approval). Reminder queued (seerah-ep13-reminder); video not produced.",
+    "2026-12-29 live chat (01:4x Istanbul): owner approved the script (msg 771 'Ok' reply to reminder 770, after the S2 run) and moved ep13 to Thursday 2026-12-31 10:00. Closing line changed to «هذه حكايةُ يومِ الثلاثاءِ…». Wednesday's S2 produces the video; caption's next episode = الثلاثاء."
    ],
-   "messages": [],
+   "messages": [
+    {
+     "message_id": 771,
+     "date_utc": "2026-12-28T15:10:25Z",
+     "text": "Ok",
+     "reply_to_message_id": 770
+    }
+   ],
    "reminder_message_ids": [
     770
    ]
