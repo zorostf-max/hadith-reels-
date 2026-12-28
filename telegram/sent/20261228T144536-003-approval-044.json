@@ -1,0 +1,11 @@
+{
+ "job": "20261228T144536-003-approval-044.json",
+ "ref": "approval-044",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-28T14:48:51Z",
+ "message_id": 769,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
