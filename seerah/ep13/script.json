@@ -258,9 +258,9 @@
         },
         {
           "who": "father",
-          "tts": "هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
+          "tts": "هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم.",
           "bubble": [
-            "هذه حكايةُ الثلاثاء إن شاء الله",
+            "هذه حكايةُ الخميس إن شاء الله",
             "فتابِعونا حتى لا تفوتَكم"
           ]
         }
@@ -268,16 +268,17 @@
     }
   ],
   "publish": {
-    "planned_slot": "2026-12-29 (Tuesday) 10:00 Europe/Istanbul",
+    "planned_slot": "2027-01-05 (Tuesday) 10:00 Europe/Istanbul",
     "needs_owner_approval": true
   },
-  "closing_line_rule": "Aired Tue 12-29 but next seerah is Tue 2027-01-05 (owner: no seerah on Thu 12-31) → last father line «هذه حكايةُ يومِ الثلاثاءِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
+  "closing_line_rule": "Carried over to Tue 2027-01-05 (owner cancelled Tue 12-29; no seerah Thu 12-31) → aired Tuesday, next is Thu 2027-01-07 → last father line «هذه حكايةُ يومِ الخميسِ إن شاءَ الله، فتابِعونا حتى لا تفوتَكم» (owner 2026-11-11 + Follow plan 2026-11-19).",
   "notes": [
     "2026-12-24 S1: narration follows الرحيق المختوم shamela.ws/book/9820/59–63 (printed pp. 61–65, fetched and read). Commands of al-Muddaththir 1–7 and their aims (book's points 1–5, shortened, wording kept), the matters of the call (p. 62: التوحيد، الإيمان باليوم الآخر، تزكية النفس، تفويض الأمور إلى الله، بعد الإيمان برسالة محمد ﷺ), the two periods and three Meccan stages (p. 64), and why the call began in secret (p. 65).",
     "Left out on purpose: the long passage of p. 62–63 (from «ثم إن مطلع الآيات تضمنت النداء العلوي…» to «…خير الجزاء»), because the book quotes it from «في ظلال القرآن» (its footnote 1, p. 63) — kept to the author's own words and to the Qur'an only. In point 5 the mention of attempts to kill him and his companions was left out for the children (shortened, not changed). Points 3–5 shortened for length (no words added): point 3 ends at «إلى أقصى حد»; point 4 «ألا يعد فعالاته وجهوده فخيمة عظيمة، بل لا يزال يجتهد في عمل بعد عمل»; point 5 without «المخالفة» and «بقوة وجلادة». «سدنة الكعبة» left out of p. 65's sentence (length).",
     "Child-word explanation: «ولا تمنن تستكثر» = the book's own explanation (point 4).",
     "No image depicts the Prophet ﷺ, any angel or a face: an empty room with a folded cloak and a lamp (cloak_lamp, new), a white cloth and clear water (white_cloth, new); reused majlis, mecca_market (ep10), kaaba (ep01), night_path (ep11), hira_light (ep11), mecca_dawn (ep02), madinah_palms (ep02), mecca_dusk (ep05).",
-    "For S2 (Pronunciation of names): «مَرْيَم» (a), «عُمَر» (u — measured 'a' in ep12, use a strong direction), «مُحَمَّد» (u). Quran verses in s02a — check the voice reads them clearly. Next topic in الرحيق المختوم: «الرعيل الأول» (p. 65–66: خديجة، زيد بن حارثة، علي، أبو بكر، then those who became Muslim through Abu Bakr), then «الصلاة» (p. 66–67)."
+    "For S2 (Pronunciation of names): «مَرْيَم» (a), «عُمَر» (u — measured 'a' in ep12, use a strong direction), «مُحَمَّد» (u). Quran verses in s02a — check the voice reads them clearly. Next topic in الرحيق المختوم: «الرعيل الأول» (p. 65–66: خديجة، زيد بن حارثة، علي، أبو بكر، then those who became Muslim through Abu Bakr), then «الصلاة» (p. 66–67).",
+    "2026-12-29 S1 (scheduled): carried over to Tue 2027-01-05; only the closing line changed (الثلاثاء → الخميس). S2 must re-voice s13b only (father voice, generations_count 1, same trim + atempo 1.035 as the other clips) and re-render; everything else as in commit ce44a46."
   ],
   "timing": {
     "lead": 0.25,
