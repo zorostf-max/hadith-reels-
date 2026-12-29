@@ -1,0 +1,11 @@
+{
+ "job": "20261228T230853-001-owner-christmas-rest.json",
+ "ref": "owner-christmas-rest",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2026-12-29T07:08:19Z",
+ "message_id": 124,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}

@@ -1,0 +1,11 @@
+{
+ "job": "20261228T230853-000-owner-christmas.json",
+ "ref": "owner-christmas",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-29T07:08:17Z",
+ "message_id": 123,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
