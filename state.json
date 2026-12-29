@@ -140,7 +140,8 @@
     "2026-12-29 live: owner — ep13 closing line «هذه حكايةُ يومِ الثلاثاءِ…» (next seerah Tue 2027-01-05); no seerah on Thu 12-31 (owner publishes his own video that day).",
     "2026-12-29 ~02:00 live S2: 2 new images (gpt-image-2.5-sunburst), 17 clips; all clips silence-trimmed + atempo 1.035 to fit ≤2:58 (was 3:02); scene 2 caption ۝ → «،» (tofu glyph); preview msgs 772/773.",
     "2026-12-29 ~02:05 live: owner cancelled Tuesday's seerah («الغي بكرة فيديو السيرة») — his Christmas video takes Tue 09:00. ep13 video (commit ce44a46) is ready; not published. No seerah Thu 12-31 either (skip_dates). Next S1 carries ep13 over to Tue 2027-01-05: closing line must then name Thursday (re-voice s13b only).",
-    "2026-12-29 S1 (scheduled, Tue): carried ep13 over to Tue 2027-01-05 (12-31 in skip_dates). Script already approved (msg 771); only the closing line changed to «هذه حكايةُ يومِ الخميسِ…» + caption «الحلقة القادمة يوم الخميس». Owner informed (job seerah-ep13-carryover). S2 Mon 01-04: re-voice s13b only, re-render, send preview; status script_approved — proceed unless the owner replies 'no' after the carry-over message."
+    "2026-12-29 S1 (scheduled, Tue): carried ep13 over to Tue 2027-01-05 (12-31 in skip_dates). Script already approved (msg 771); only the closing line changed to «هذه حكايةُ يومِ الخميسِ…» + caption «الحلقة القادمة يوم الخميس». Owner informed (job seerah-ep13-carryover). S2 Mon 01-04: re-voice s13b only, re-render, send preview; status script_approved — proceed unless the owner replies 'no' after the carry-over message.",
+    "Carry-over message sent: msg 775 (2026-12-29 16:52 UTC)."
    ],
    "messages": [
     {
@@ -154,7 +155,10 @@
     770
    ],
    "video_commit": "ce44a46b451cac8bf9ce2908374ac3777879f027",
-   "duration_s": 173.6
+   "duration_s": 173.6,
+   "carryover_message_ids": [
+    775
+   ]
   },
   "compilation_overrides": {
    "2026-11-22": [
