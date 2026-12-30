@@ -1,5 +1,5 @@
 {
- "next_hadith": 45,
+ "next_hadith": 46,
  "published": [
   1,
   2,
@@ -47,44 +47,20 @@
   44
  ],
  "pending_batch": {
-  "publish_date": "2026-12-30",
+  "publish_date": "2027-01-01",
   "hadiths": [
-   44
+   45
   ],
-  "status": "done",
-  "approved": [
-   44
-  ],
+  "status": "awaiting",
+  "approved": [],
   "rejected": [],
-  "scheduled": {
-   "44": {
-    "slot": "2026-12-30T08:00:00+03:00",
-    "theme": "morning",
-    "media_commit": "c8c4b315a3c32f3c6e184716137ea7cb35b5e093",
-    "posts": {
-     "instagram_reel_youtube_short_facebook_reel": 491081664,
-     "tiktok": 491081673,
-     "threads": 491081686,
-     "facebook_story": 491081701
-    },
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=-5251106726501529066",
-    "telegram_jobs": [
-     "20261228T234303-002-channel-bukhari-044.json",
-     "20261228T234304-003-channel-bukhari-044-text.json"
-    ],
-    "note": "owner moved it from 20:00 to 08:00 (live chat); re-rendered with morning theme"
-   }
-  },
-  "media_commit": "02f22bb69cf6a1afb01c7f474519b6e20e66613b",
+  "scheduled": {},
+  "media_commit": "15aeee48c0ca5398ebf858a9f3aaf8e4025bf41f",
+  "theme": "morning",
+  "duration_s": 54.6,
   "notes": [
-   "2026-12-28 RUNBOOK A: sharh from Ibn Baz (binbaz.org.sa audios/2124 lesson 02) — Ibn Uthaymeen's transcript (alathar 05a/05b) could not be fetched; matn abridged in video (1st + 3rd clause), full text in caption; 54.7 s"
-  ],
-  "preview_message_ids": [
-   768,
-   769
-  ],
-  "messages": [
-   "live chat 2026-12-29 ~02:40 Istanbul: «حديث الأربعاء انشره الساعة 8 صباحا» (approval + time)"
+   "2026-12-30 A: Bukhari 45 (Umar & the Jew, al-Ma'idah 3). Sharh: Ibn Uthaymeen, شرح صحيح البخاري (بدء الوحي والإيمان والعلم 05a, alathar.net coid=39369). Video mukhtasar: hook then verse then Umar's reply (the Jew's words are in the hook + full text in caption). Clips atempo 1.07 to fit 55 s. Umar vowel check reported 'a' on both clips; the one-time regeneration was blocked by auto mode, so the owner was asked to listen to the name.",
+   "Queued: 20261230T143222-001-preview-045.json, 20261230T143222-002-approval-045.json"
   ]
  },
  "rejected_notes": {},
@@ -141,7 +117,8 @@
     "2026-12-29 ~02:00 live S2: 2 new images (gpt-image-2.5-sunburst), 17 clips; all clips silence-trimmed + atempo 1.035 to fit ≤2:58 (was 3:02); scene 2 caption ۝ → «،» (tofu glyph); preview msgs 772/773.",
     "2026-12-29 ~02:05 live: owner cancelled Tuesday's seerah («الغي بكرة فيديو السيرة») — his Christmas video takes Tue 09:00. ep13 video (commit ce44a46) is ready; not published. No seerah Thu 12-31 either (skip_dates). Next S1 carries ep13 over to Tue 2027-01-05: closing line must then name Thursday (re-voice s13b only).",
     "2026-12-29 S1 (scheduled, Tue): carried ep13 over to Tue 2027-01-05 (12-31 in skip_dates). Script already approved (msg 771); only the closing line changed to «هذه حكايةُ يومِ الخميسِ…» + caption «الحلقة القادمة يوم الخميس». Owner informed (job seerah-ep13-carryover). S2 Mon 01-04: re-voice s13b only, re-render, send preview; status script_approved — proceed unless the owner replies 'no' after the carry-over message.",
-    "Carry-over message sent: msg 775 (2026-12-29 16:52 UTC)."
+    "Carry-over message sent: msg 775 (2026-12-29 16:52 UTC).",
+    "2026-12-30 (Wed) merged run, Stage B: S2 not due — publish_date 2027-01-05 is not tomorrow; S2 on Mon 2027-01-04 handles it. Nothing done."
    ],
    "messages": [
     {
