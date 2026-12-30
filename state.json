@@ -60,7 +60,12 @@
   "duration_s": 54.6,
   "notes": [
    "2026-12-30 A: Bukhari 45 (Umar & the Jew, al-Ma'idah 3). Sharh: Ibn Uthaymeen, شرح صحيح البخاري (بدء الوحي والإيمان والعلم 05a, alathar.net coid=39369). Video mukhtasar: hook then verse then Umar's reply (the Jew's words are in the hook + full text in caption). Clips atempo 1.07 to fit 55 s. Umar vowel check reported 'a' on both clips; the one-time regeneration was blocked by auto mode, so the owner was asked to listen to the name.",
-   "Queued: 20261230T143222-001-preview-045.json, 20261230T143222-002-approval-045.json"
+   "Queued: 20261230T143222-001-preview-045.json, 20261230T143222-002-approval-045.json",
+   "Sent: msg 776 (video), 777 (approval text) at 2026-12-30 14:34 UTC."
+  ],
+  "preview_message_ids": [
+   776,
+   777
   ]
  },
  "rejected_notes": {},
