@@ -1,0 +1,11 @@
+{
+ "job": "20261228T234510-004-owner-newyear.json",
+ "ref": "owner-newyear",
+ "method": "sendVideo",
+ "ok": true,
+ "sent_at": "2026-12-31T07:10:02Z",
+ "message_id": 127,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
