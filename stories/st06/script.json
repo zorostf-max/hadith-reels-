@@ -1,0 +1,146 @@
+{
+  "story": 6,
+  "part": 1,
+  "title": "سقى كلبًا عطشان (الجزء 1)",
+  "series_label": "قصص من صحيح البخاري · القصة ٦",
+  "hadith_ref": "صحيح البخاري ٢٣٦٣ و٢٤٦٦ (عن أبي هريرة رضي الله عنه)",
+  "sources": [
+    "صحيح البخاري، كتاب المساقاة (الشرب)، باب فضل سقي الماء، ح (٢٣٦٣) — عن أبي هريرة رضي الله عنه (sunnah.com/bukhari:2363)",
+    "صحيح البخاري، كتاب المظالم، باب الآبار على الطرق إذا لم يُتأذَّ بها، ح (٢٤٦٦) — «بينا رجلٌ بطريق… فوجد بئرًا… فقال الرجل: لقد بلغ هذا الكلبَ من العطش مثلُ الذي كان بلغ مني، فنزل البئر»",
+    "صحيح البخاري، كتاب الوضوء، ح (١٧٣) — «فأخذ الرجل خُفّه، فجعل يغرف له به حتى أرواه، فشكر الله له فأدخله الجنة»",
+    "صحيح البخاري، كتاب أحاديث الأنبياء، ح (٣٤٦٧) — قصة البغيّ من بني إسرائيل التي سقت كلبًا",
+    "فتح الباري لابن حجر العسقلاني — شرح ح (٢٣٦٣) ط السلفية ج ٥ ص ٤٠–٤٢، و(١٧٣) ج ١ ص ٢٧٧، و(٣٤٦٧) ج ٦: «يلهث: ارتفاع النفس من الإعياء… أخرج لسانه من العطش»، «يأكل الثرى: يكدم بفمه الأرض الندية»، «ثم أمسكه… لأنه كان يعالج بيديه ليصعد من البئر»، «رقي: صعد»، «فشكر الله له: أي أثنى عليه أو قبل عمله أو جازاه بفعله»، «في كل كبد رطبة: أي كل كبد حية»، «يطيف: يديم المرور حوله»، «ركية: البئر»، «موقها: الخف»"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "الراوي"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "well_noon": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An old round stone well alone in a wide sandy desert at midday, a frayed rope hanging over its rim, a few dry shrubs, strong white sunlight, heat shimmer over the dunes, a feeling of thirst and loneliness. Palette of sand, ochre, pale sky blue and warm white. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "desert_road": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A long empty sandy path winding through low desert hills under a blazing sun, one line of footprints walking along the path into the distance, heat haze, a few dry thorn bushes. Palette of sand, gold, ochre and faded blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "inside_well": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. View from deep inside an old stone well looking straight up at a small bright circle of blue sky, rough stone walls with footholds spiralling upward, a rope hanging down, dark cool water glinting at the bottom. Palette of slate grey, cool blue and bright sky light. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "thirsty_dog": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Beside an old stone well in the desert, a thin tired sandy-coloured dog lies panting with its tongue out, licking the damp dark earth near the well's base; gentle and sympathetic, not frightening. Palette of sand, warm brown, ochre and soft blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "khuff_water": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Close view on the stone rim of a desert well: a simple old brown leather shoe (a soft leather slipper of ancient Arabia) filled to the top with clear water, drops spilling over its edge and sparkling in the sun, a rope beside it. Palette of leather brown, sparkling blue, sand and warm light. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "well_noon",
+      "cam": "slow_push",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "father",
+          "tts": "رجلٌ نزلَ في بئرٍ عميقة… ثم صعِدَ منها، وخُفُّهُ مملوءٌ بالماء، يُمسِكُهُ بفَمِه! لماذا فعلَ ذلك؟ وماذا كانَ جزاؤه؟",
+          "caption": "صعد من البئر وخُفّه في فمه… لماذا؟"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "desert_road",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "حدَّثَ أبو هُرَيْرَةَ رضيَ اللهُ عنه، أنَّ رسولَ اللهِ صلّى اللهُ عليهِ وسلّم قال: بَيْنا رَجُلٌ يمشي، فاشْتَدَّ عليهِ العَطَش.",
+          "caption": "«بينا رجلٌ يمشي فاشتدّ عليه العطش»"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "inside_well",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فوجدَ بِئْرًا، فنَزَلَ فيها، فشَرِبَ منها، ثمَّ خَرَج.",
+          "caption": "فنزل بئرًا فشرب منها"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "thirsty_dog",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فإذا هوَ بكَلْبٍ يَلْهَث، يأكُلُ الثَّرى مِنَ العَطَش.",
+          "caption": "كلبٌ يلهث يأكل الثرى من العطش"
+        },
+        {
+          "who": "father",
+          "tts": "قالَ ابنُ حَجَرٍ في فتحِ الباري: يَلْهَثُ: أي يُخرِجُ لسانَهُ مِنَ العَطَش، ويرتفعُ نَفَسُهُ مِنَ التَّعَب. ويأكُلُ الثَّرى: أي يَكْدِمُ بفَمِهِ الأرضَ النَّدِيَّة، يَلعَقُ الترابَ المُبتلّ.",
+          "caption": "الثّرى: التراب النديّ"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "well_noon",
+      "cam": "pan_left",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فقالَ الرَّجُل: لقد بَلَغَ هذا الكلبَ مِنَ العَطَشِ، مِثْلُ الذي كانَ بَلَغَ مِنّي.",
+          "caption": "«بلغ هذا مثل الذي بلغ مني»"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "inside_well",
+      "cam": "tilt_down",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فنَزَلَ البِئْرَ، فمَلَأَ خُفَّهُ ماءً. والخُفُّ: ما يُلبَسُ في الرِّجْلِ مِنْ جِلْدٍ رقيق.",
+          "caption": "فملأ خُفّه ماءً (الخف: حذاء من جلد)"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "khuff_water",
+      "cam": "slow_push",
+      "end_card": "الجزء الثاني غدًا ٨ مساءً",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "ثمَّ أمْسَكَهُ بفِيه، أي بفَمِه. قالَ ابنُ حَجَر: لأنهُ كانَ يُعالِجُ بيدَيْهِ ليَصعَدَ مِنَ البِئْر، وكانَ الصُّعودُ منها عَسِيرًا.",
+          "caption": "ثم أمسكه بفِيه… والصعود عسير"
+        },
+        {
+          "who": "father",
+          "tts": "فماذا جَزاهُ اللهُ على ذلك؟ وماذا حدثَ بعدَ ذلك؟ تابِعنا غدًا الساعةَ الثامنةَ مساءً حتى لا يفوتَك الجزءُ الثاني.",
+          "caption": "وماذا جزاه الله؟ الجزء الثاني غدًا"
+        }
+      ]
+    }
+  ],
+  "notes_for_production": [
+    "No person shown at all: the well, the desert path with footprints, inside the well looking up, the dog, the leather shoe full of water.",
+    "Wording = Bukhari 2363 (يمشي… فنزل بئرًا فشرب منها ثم خرج… فإذا هو بكلب… فملأ خفه ثم أمسكه بفيه ثم رقي) with 2466 for «فوجد بئرًا» and «لقد بلغ هذا الكلبَ من العطش مثلُ الذي كان بلغ مني، فنزل البئر فملأ خفه ماءً». Explanations quoted from فتح الباري 5/40–41.",
+    "Names: «أبو هُرَيْرَة» (a). No name with u/i first vowel in this part.",
+    "Part 2 = stories/st06b, Sunday 20:00 Istanbul (stories/README.md, owner 2026-12-22)."
+  ],
+  "publish": {
+    "publish_date": "2027-01-02 (Saturday) 08:00 Europe/Istanbul",
+    "needs_owner_approval": true
+  }
+}

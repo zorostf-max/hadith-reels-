@@ -1,0 +1,146 @@
+{
+  "story": 6,
+  "part": 2,
+  "title": "سقى كلبًا عطشان (الجزء 2)",
+  "series_label": "قصص من صحيح البخاري · القصة ٦",
+  "hadith_ref": "صحيح البخاري ٢٣٦٣ و١٧٣ و٣٤٦٧ (عن أبي هريرة رضي الله عنه)",
+  "sources": [
+    "صحيح البخاري، كتاب المساقاة (الشرب)، باب فضل سقي الماء، ح (٢٣٦٣) — عن أبي هريرة رضي الله عنه (sunnah.com/bukhari:2363)",
+    "صحيح البخاري، كتاب المظالم، باب الآبار على الطرق إذا لم يُتأذَّ بها، ح (٢٤٦٦) — «بينا رجلٌ بطريق… فوجد بئرًا… فقال الرجل: لقد بلغ هذا الكلبَ من العطش مثلُ الذي كان بلغ مني، فنزل البئر»",
+    "صحيح البخاري، كتاب الوضوء، ح (١٧٣) — «فأخذ الرجل خُفّه، فجعل يغرف له به حتى أرواه، فشكر الله له فأدخله الجنة»",
+    "صحيح البخاري، كتاب أحاديث الأنبياء، ح (٣٤٦٧) — قصة البغيّ من بني إسرائيل التي سقت كلبًا",
+    "فتح الباري لابن حجر العسقلاني — شرح ح (٢٣٦٣) ط السلفية ج ٥ ص ٤٠–٤٢، و(١٧٣) ج ١ ص ٢٧٧، و(٣٤٦٧) ج ٦: «يلهث: ارتفاع النفس من الإعياء… أخرج لسانه من العطش»، «يأكل الثرى: يكدم بفمه الأرض الندية»، «ثم أمسكه… لأنه كان يعالج بيديه ليصعد من البئر»، «رقي: صعد»، «فشكر الله له: أي أثنى عليه أو قبل عمله أو جازاه بفعله»، «في كل كبد رطبة: أي كل كبد حية»، «يطيف: يديم المرور حوله»، «ركية: البئر»، «موقها: الخف»"
+  ],
+  "voices": {
+    "father": {
+      "voice_id": "YKGG8oefXIWbncG7wgoX",
+      "name": "الراوي"
+    }
+  },
+  "tts_model": "eleven_v4",
+  "images": {
+    "well_noon": {
+      "file": "../st06/img/well_noon.png",
+      "reuse": true
+    },
+    "inside_well": {
+      "file": "../st06/img/inside_well.png",
+      "reuse": true
+    },
+    "dog_drinking": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. Beside a desert well in soft afternoon light, a sandy-coloured dog happily drinking clear water from an old brown leather shoe placed on the ground, the dog relieved and calm, small puddle shining. Palette of warm gold, sand, brown and clear blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "light_sky": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A calm desert at golden sunset, soft rays of warm light pouring down from parting clouds over an old stone well, a sense of mercy, forgiveness and peace. Palette of gold, rose, soft orange and pale blue. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "animals_water": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. A peaceful stone water trough at an oasis with palm trees: small birds drinking at its edge, a camel lowering its head to drink, a cat and a goat nearby, clear water, morning light, a feeling of mercy to every living creature. Palette of green, turquoise, sand and soft gold. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    },
+    "town_well_dusk": {
+      "prompt": "Vertical 9:16 illustration, same warm soft flat storybook style as an Islamic children's story series. An ancient Middle-Eastern town at dusk with simple stone houses, an old stone well in a small square; a thin thirsty dog walking in a circle around the well; on the well's rim lies a small embroidered leather slipper; warm lamplight in distant windows. Palette of indigo, dusky purple, warm amber and sand. Absolutely no people, no figures, no humans, no wings, no angels at all. No faces visible. No text, no letters, no calligraphy, no watermark."
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "well_noon",
+      "cam": "slow_push",
+      "title_card": true,
+      "lines": [
+        {
+          "who": "father",
+          "tts": "في الجزءِ الأوّل: رأى رجلٌ كلبًا يَلْهَثُ مِنَ العَطَش، فنَزَلَ البِئْر، وملأَ خُفَّهُ ماءً، وأمسكَهُ بفَمِه. فماذا حدث؟",
+          "caption": "خُفٌّ مملوء بالماء… فماذا حدث؟"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "inside_well",
+      "cam": "slow_pull",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قالَ رسولُ اللهِ صلّى اللهُ عليهِ وسلّم: ثمَّ أمسَكَهُ بفِيه، ثمَّ رَقِيَ، أي صَعِدَ مِنَ البِئْر، فسَقى الكَلْب.",
+          "caption": "ثم رَقِيَ (صعد) فسقى الكلب"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "dog_drinking",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وفي روايةٍ أخرى عندَ البخاري: فأخَذَ الرَّجُلُ خُفَّه، فجعَلَ يَغْرِفُ لهُ بهِ حتّى أرْواه. أي حتّى شَرِبَ الكلبُ وارتَوى.",
+          "caption": "«يغرف له به حتى أرواه»"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "light_sky",
+      "cam": "wide",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "فشَكَرَ اللهُ لهُ، فغَفَرَ له. وفي الروايةِ الأخرى: فشَكَرَ اللهُ لهُ، فأدْخَلَهُ الجنّة.",
+          "caption": "فشكر الله له فغفر له"
+        },
+        {
+          "who": "father",
+          "tts": "قالَ ابنُ حَجَر: شَكَرَ اللهُ له: أي أثنى عليه، أو قَبِلَ عملَه، أو جازاهُ بفِعْلِه.",
+          "caption": "شكر الله له: أثنى عليه وقبِل عمله"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "animals_water",
+      "cam": "pan_right",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "قالوا: يا رسولَ الله، وإنَّ لنا في البهائمِ أجرًا؟ قال: في كُلِّ كَبِدٍ رَطْبَةٍ أجر. أي: في إرواءِ كُلِّ كَبِدٍ حَيّةٍ أجر.",
+          "caption": "«في كل كبدٍ رطبةٍ أجر»"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "town_well_dusk",
+      "cam": "slow_push",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "وحدَّثَ صلّى اللهُ عليهِ وسلّم بقِصّةٍ تُشبِهُها، قال: بينما كَلْبٌ يُطِيفُ برَكِيّة، أي يدورُ حولَ بِئْر، كادَ يقتُلُهُ العَطَش، إذْ رأتْهُ بَغِيٌّ مِنْ بَغايا بني إسرائيل، امرأةٌ مِنْ أهلِ المعاصي، فنَزَعَتْ مُوقَها، أي خُفَّها، فسَقَتْه، فغُفِرَ لها به.",
+          "caption": "نزعت مُوقها (خفّها) فسقته… فغُفر لها"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "light_sky",
+      "cam": "slow_pull",
+      "end_card": "قصة جديدة كل سبت",
+      "lines": [
+        {
+          "who": "father",
+          "tts": "شَرْبةُ ماءٍ لكلبٍ عطشان، غفرَ اللهُ بها الذنوب! فلا تستصغِرْ عملًا صالحًا أبدًا.",
+          "caption": "لا تستصغر عملًا صالحًا"
+        },
+        {
+          "who": "father",
+          "tts": "ما العملُ الصغيرُ الذي ستفعلُهُ اليومَ رحمةً بمخلوق؟ اكتُبْهُ في التعليقات، وتابِعنا لتصلَك قصةٌ جديدة كلَّ سبت.",
+          "caption": "ما العمل الذي ستفعله اليوم؟"
+        }
+      ]
+    }
+  ],
+  "notes_for_production": [
+    "No person shown: the well, the dog drinking from the shoe, light over the desert, animals at a trough, the town well at dusk with a slipper on its rim (the woman is not shown).",
+    "Wording = Bukhari 2363 (ثم أمسكه بفيه ثم رقي فسقى الكلب فشكر الله له فغفر له، قالوا… في كل كبد رطبة أجر), 173 (فأخذ الرجل خفه فجعل يغرف له به حتى أرواه فشكر الله له فأدخله الجنة), 3467 verbatim (بينما كلب يطيف بركية… فغفر لها به). Glosses from فتح الباري (رقي = صعد؛ شكر الله له؛ كل كبد حية؛ يطيف؛ ركية = البئر؛ موق = الخف). «بغيّ» is glossed gently as «امرأة من أهل المعاصي» (Ibn Hajar: الزانية) for a family audience.",
+    "Ibn Hajar on 3467: «يحتمل تعدد القصة» — so it is told as a second, similar story, not the same one."
+  ]
+}
