@@ -1,0 +1,11 @@
+{
+ "job": "20270101T165725-000-story-st06-reminder.json",
+ "ref": "story-st06-reminder",
+ "method": "sendMessage",
+ "ok": true,
+ "sent_at": "2027-01-01T16:59:41Z",
+ "message_id": 787,
+ "message_ids": null,
+ "error": null,
+ "fallback_used": false
+}
