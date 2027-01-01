@@ -157,6 +157,7 @@ The voice often ignores the tashkeel on the FIRST letter of a name. For every cl
 | ابن المُنَيِّر | Ibn al-Munayyir | u (after al-) |
 | ابن جُرَيْج | Ibn Jurayj | u |
 | القُرْطُبِيّ | al-Qurtubi | u (after al-) |
+| طَلْحَة بن عُبَيْد الله | Talhah ibn Ubaydillah | a, then u |
 
 Add every new name you voice to this table (same commit), so later runs reuse it.
 

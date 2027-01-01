@@ -1,5 +1,5 @@
 {
- "next_hadith": 46,
+ "next_hadith": 47,
  "published": [
   1,
   2,
@@ -48,48 +48,19 @@
   45
  ],
  "pending_batch": {
-  "publish_date": "2027-01-01",
+  "publish_date": "2027-01-04",
   "hadiths": [
-   45
+   46
   ],
-  "status": "done",
-  "approved": [
-   45
-  ],
+  "status": "awaiting",
+  "approved": [],
   "rejected": [],
-  "scheduled": {
-   "45": {
-    "slot": "2027-01-01T08:00:00+03:00",
-    "theme": "morning",
-    "media_commit": "15aeee48c0ca5398ebf858a9f3aaf8e4025bf41f",
-    "posts": {
-     "instagram_reel_youtube_short_facebook_reel": 497248141,
-     "tiktok": 497248148,
-     "threads": 497248157,
-     "facebook_story": 497248161
-    },
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7884161&openWithPostUuid=3533425829799742236",
-    "telegram_jobs": [
-     "20270101T043213-000-channel-bukhari-045.json",
-     "20270101T043213-001-channel-bukhari-045-text.json"
-    ]
-   }
-  },
-  "media_commit": "15aeee48c0ca5398ebf858a9f3aaf8e4025bf41f",
+  "scheduled": {},
   "theme": "morning",
-  "duration_s": 54.6,
+  "duration_s": 53.9,
   "notes": [
-   "2026-12-30 A: Bukhari 45 (Umar & the Jew, al-Ma'idah 3). Sharh: Ibn Uthaymeen, شرح صحيح البخاري (بدء الوحي والإيمان والعلم 05a, alathar.net coid=39369). Video mukhtasar: hook then verse then Umar's reply (the Jew's words are in the hook + full text in caption). Clips atempo 1.07 to fit 55 s. Umar vowel check reported 'a' on both clips; the one-time regeneration was blocked by auto mode, so the owner was asked to listen to the name.",
-   "Queued: 20261230T143222-001-preview-045.json, 20261230T143222-002-approval-045.json",
-   "Sent: msg 776 (video), 777 (approval text) at 2026-12-30 14:34 UTC.",
-   "2027-01-01 B: approved (Ok, msg 783); all 4 Metricool posts + Telegram channel scheduled for 08:00; summary job 20270101T043226-002-summary-045.json"
-  ],
-  "preview_message_ids": [
-   776,
-   777
-  ],
-  "messages": [
-   "2027-01-01T01:01:14Z msg 783 reply to 777: «Ok»"
+   "2027-01-01 A: Bukhari 46 (Talha, man from Najd, أفلح إن صدق). Sharh: Ibn Uthaymeen, شرح رياض الصالحين 69a (alathar.net coid=214541). Video mukhtasar (prayer exchange + ending); hook trimmed (dropped فماذا سأل), clips atempo 1.1 + trailing silence trimmed to fit 55 s. Ubaydillah vowel check inconclusive (F2~1100, borderline u) -> kept take, owner asked to listen.",
+   "Queued: 20270101T143303-000-preview-046.json, 20270101T143303-001-approval-046.json"
   ]
  },
  "rejected_notes": {},
