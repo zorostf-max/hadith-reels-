@@ -60,7 +60,12 @@
   "duration_s": 53.9,
   "notes": [
    "2027-01-01 A: Bukhari 46 (Talha, man from Najd, أفلح إن صدق). Sharh: Ibn Uthaymeen, شرح رياض الصالحين 69a (alathar.net coid=214541). Video mukhtasar (prayer exchange + ending); hook trimmed (dropped فماذا سأل), clips atempo 1.1 + trailing silence trimmed to fit 55 s. Ubaydillah vowel check inconclusive (F2~1100, borderline u) -> kept take, owner asked to listen.",
-   "Queued: 20270101T143303-000-preview-046.json, 20270101T143303-001-approval-046.json"
+   "Queued: 20270101T143303-000-preview-046.json, 20270101T143303-001-approval-046.json",
+   "Sent: msg 785 (video), 786 (approval text) at 2027-01-01 14:35 UTC."
+  ],
+  "preview_message_ids": [
+   785,
+   786
   ]
  },
  "rejected_notes": {},
